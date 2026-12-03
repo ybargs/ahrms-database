@@ -1,0 +1,9 @@
+﻿offense_type_id,name,description,severity_level
+1,Physical Abuse,"Beating, kicking, stabbing or otherwise physically injuring an animal.",5
+2,Neglect,"Failure to provide adequate food, water, shelter or veterinary care.",3
+3,Abandonment,"Leaving an animal without care or means of survival, including dumping in public areas.",3
+4,Illegal Animal Trade,"Buying, selling or transporting animals, including wildlife, without the required permits.",4
+5,Animal Fighting,"Organizing, hosting or participating in fights between animals (e.g. cockfighting outside permitted venues, dog fights).",5
+6,Poisoning,Deliberately feeding or exposing an animal to poison or toxic substances.,5
+7,Illegal Slaughter,Killing animals for meat or sale outside licensed slaughterhouses or in violation of the law.,4
+8,Hoarding,Keeping an excessive number of animals without the ability to provide minimal care.,2

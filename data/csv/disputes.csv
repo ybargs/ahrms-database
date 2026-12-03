@@ -1,0 +1,15 @@
+﻿dispute_id,incident_offender_id,submitted_by,reviewed_by,dispute_status,reason,resolution,submitted_at,reviewed_at
+1,1,2,14,Rejected,Subject disputes the narrative and says the injuries were from an accident.,Appeal rejected; no new evidence was provided.,2026-02-20 10:39:51,2026-03-04 12:46:40
+2,5,3,14,Amended,Barangay certification submitted showing subject was out of the city on the reported date.,Record amended: incident details corrected; association remains.,2026-02-22 08:18:45,2026-03-06 10:18:53
+3,13,1,13,Upheld,Subject asserts the evidence photos were taken at a different address.,Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.,2026-04-13 16:25:47,2026-04-23 13:51:08
+4,18,2,13,Upheld,Subject states the animal was already sick and received veterinary care.,Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.,2026-05-07 12:52:07,2026-05-19 09:36:01
+5,16,1,14,Amended,Subject disputes the narrative and says the injuries were from an accident.,Record amended: incident details corrected; association remains.,2026-05-24 10:11:13,2026-06-02 15:50:57
+6,24,3,13,Under Review,Subject states the animal belonged to a relative and was never under their care.,,2026-06-04 11:06:24,
+7,25,5,,Submitted,Subject claims mistaken identity and submitted an alibi statement.,,2026-06-20 11:15:40,
+8,33,3,,Submitted,Barangay certification submitted showing subject was out of the city on the reported date.,,2026-07-22 13:35:23,
+9,31,3,13,Under Review,Request to correct the recorded role; subject was only a bystander at the scene.,,2026-07-23 18:26:34,
+10,32,5,13,Under Review,Subject states the animal belonged to a relative and was never under their care.,,2026-07-26 08:09:11,
+11,35,3,14,Upheld,Barangay certification submitted showing subject was out of the city on the reported date.,Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.,2026-09-05 13:53:10,2026-09-11 09:17:34
+12,42,3,,Submitted,Subject states the animal belonged to a relative and was never under their care.,,2026-09-14 15:04:41,
+13,41,4,14,Rejected,Subject asserts the evidence photos were taken at a different address.,Appeal rejected; the evidence on file supports the verified record.,2026-09-15 13:18:43,2026-09-22 15:27:17
+14,42,1,14,Rejected,Subject asserts the evidence photos were taken at a different address.,Appeal rejected; no new evidence was provided.,2026-09-19 08:17:53,2026-09-24 11:39:14

@@ -24,6 +24,6 @@ All data in this repo is **synthetic (fictional)**. Demo password for every user
 
 ## Team rules
 
-- **Do not edit** `01_schema.sql` or `02_seed_data.sql` directly. Tell the group first.
+- Do **not** edit `01_schema.sql` or `02_seed_data.sql` directly. Tell the group first.
 - Put your own queries, procedures, triggers and views in `sql/03_queries.sql` (or your own file, e.g. `sql/03_renz.sql`).
 - Never re-run `01_schema.sql` after creating your own objects: it wipes the database.

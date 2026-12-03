@@ -1,0 +1,15 @@
+﻿user_id,role,organization_name,full_name,email,password_hash,is_active,created_at,updated_at,last_login_at
+1,ADMIN,AHRMS Central Office,Maria Teresa Villanueva,maria.villanueva@ahrms.test,$2y$10$lfYrtGDA3rcF9wEqkEepw.vQzipoPPUWr3nAkWcAgQZrlfE3qzmuu,1,2025-12-18 13:32:32,,2026-11-18 11:57:38
+2,ADMIN,AHRMS Central Office,Carlo Mendoza,carlo.mendoza@ahrms.test,$2y$10$z/T7dq2tjdQ2bDLk0vd1U..0HTKX4QKDSlrSJjh1OhDidm3tHlGKi,1,2026-01-01 14:50:36,2026-01-06 17:05:07,2026-11-30 17:28:15
+3,POLICE_OFFICER,Quezon City Police Station 10,PO3 Ricardo Santos,ricardo.santos@ahrms.test,$2y$10$j7TMC1tPeSh8yoX3ua2cLe2MQ2a2MQteYkQPLYQvCBZH9PzcUb2M.,1,2025-12-24 09:28:00,,2026-11-30 18:20:13
+4,POLICE_OFFICER,Manila Police Station 5,PO2 Angelica Ramos,angelica.ramos@ahrms.test,$2y$10$7G9cgRf54xmoVtr3F/eC1eizuMoFIJ87Ni.3N9OiCXi..o6e655SO,1,2025-12-27 12:22:59,,2026-11-26 14:47:32
+5,POLICE_OFFICER,Pasig City Police Station,SPO1 Noel Bautista,noel.bautista@ahrms.test,$2y$10$Gjg9Ndv9MMe/aLS.MXkj6..7TsGV8o6Gts1.M9jbPQb3kHn1fFEcq,1,2025-12-17 13:05:35,2026-04-13 18:45:45,2026-11-24 12:29:09
+6,POLICE_OFFICER,Taguig City Police Station,PO1 Jericho Aquino,jericho.aquino@ahrms.test,$2y$10$1cacswjc2mk2Jh7Ukm5oSuyNoL6zaiWC9TCnqepSQZjI9OMtvWBGC,1,2025-12-24 08:54:45,,2026-11-26 13:29:27
+7,POLICE_OFFICER,Makati City Police Station,PO2 Lorna Dizon,lorna.dizon@ahrms.test,$2y$10$tnukrFJcg.RKh5O5i6EL4uIIVXKDpSPtCuEVf15uW92sQUk2wkZLi,1,2025-12-17 14:57:37,,2026-11-30 09:27:32
+8,SHELTER_STAFF,Quezon City Animal Shelter,Bea Katrina Lopez,bea.lopez@ahrms.test,$2y$10$LTFiJQovHTXRA0SXjsLQ9.nC14xxzveJgLLhPcPMODsz7ifbLrLhS,1,2025-12-30 14:58:33,,2026-11-23 14:36:59
+9,SHELTER_STAFF,Marikina Animal Care Center,Mark Anthony Flores,mark.flores@ahrms.test,$2y$10$B26g0yOjAd3TKDDUEYMy7u/7yN8HnhASu6UpCK5mF/jTHUY8mJRgW,1,2025-12-30 16:33:51,2026-01-20 08:45:33,2026-11-15 17:14:49
+10,SHELTER_STAFF,Pasig Animal Welfare Center,Sheila Mae Cruz,sheila.cruz@ahrms.test,$2y$10$Hxys0qC/GWxSlFJBGZ884.zSdZUmRz2ggjrGSigYnXZXl6QXdIKLS,1,2025-12-18 17:27:30,,2026-11-19 15:56:14
+11,SHELTER_STAFF,Manila Animal Rescue Center,Paolo Navarro,paolo.navarro@ahrms.test,$2y$10$5unUQyLaFu305yRBzhXnPuM6OF.0uH.78ZnZyA.yb9HN.EWrIWEUG,1,2025-12-18 18:44:29,,2026-11-30 16:16:35
+12,SHELTER_STAFF,Taguig Animal Shelter,Kenneth Ortega,kenneth.ortega@ahrms.test,$2y$10$GwXf558LaDHfo.jd2s/LC.TBFTFyE9RXWn5UXNt64gazTQuaq8M3O,0,2025-12-27 18:19:35,2026-06-30 10:00:00,2026-06-24 16:05:12
+13,REVIEWER,AHRMS Review Board,Atty. Leticia Granado,leticia.granado@ahrms.test,$2y$10$J1E47QG9UbEMbEbF6aCfAeam1jknwnnvq348TPF4vwrdPNuvwbO7.,1,2025-12-19 18:56:38,,2026-11-29 16:59:31
+14,REVIEWER,AHRMS Review Board,Dr. Emmanuel Tolentino,emmanuel.tolentino@ahrms.test,$2y$10$9iyup47siPkOtCM6g9tIAOQQEo5xDXSb0BeW.wCMLOprqHyQzohRC,1,2025-12-26 11:16:44,,

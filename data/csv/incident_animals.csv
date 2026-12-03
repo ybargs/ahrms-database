@@ -1,0 +1,121 @@
+﻿incident_animal_id,incident_id,species,name,condition_outcome
+1,1,Dog,,Deceased
+2,1,Gamecock,Sagpro,Recovered - returned to rescuer
+3,2,Dog,Spike,Returned to owner
+4,2,Dog,Lucky,No injury found
+5,2,Cat,Mimi,
+6,3,Dog,Lucky,Rescued - shelter care
+7,4,Gamecock,,Recovered - returned to rescuer
+8,4,Gamecock,,Rescued - shelter care
+9,4,Gamecock,Bulik,
+10,4,Gamecock,Agila,Recovered - adopted
+11,5,Dog,Whitey,Recovered - adopted
+12,5,Cat,Oreo,Recovered - adopted
+13,7,Gamecock,,Recovered - returned to rescuer
+14,7,Gamecock,,Deceased
+15,8,Dog,,Recovered - adopted
+16,8,Cat,,
+17,8,Dog,,Deceased
+18,9,Cat,Snowy,Recovered - adopted
+19,9,Cat,Pusa,Recovered - returned to rescuer
+20,10,Carabao,Kulas,Recovered - returned to rescuer
+21,10,Dog,Kiko,Euthanized on veterinarian's advice
+22,11,Goat,Bining,Rescued - shelter care
+23,11,Cat,Snowy,Recovered - returned to rescuer
+24,12,Dog,Rocky,Recovered - adopted
+25,12,Dog,Whitey,Euthanized on veterinarian's advice
+26,13,Cat,Mimi,Recovered - returned to rescuer
+27,14,Carabao,Kulas,Recovered - returned to rescuer
+28,15,Dog,Rocky,
+29,15,Dog,Whitey,Deceased
+30,16,Dog,Brownie,Deceased
+31,17,Turtle,,Turned over to wildlife authority
+32,17,Monitor Lizard,,Under veterinary observation
+33,17,Long-tailed Macaque,,Deceased
+34,18,Dog,Choco,Euthanized on veterinarian's advice
+35,19,Dog,Choco,Under veterinary treatment
+36,20,Gamecock,Bulik,Returned to owner
+37,20,Gamecock,Sagpro,Returned to owner
+38,21,Parrot,,Deceased
+39,21,Python,,Under veterinary observation
+40,21,Long-tailed Macaque,,Under veterinary observation
+41,21,Turtle,,Deceased
+42,22,Goat,Bining,No injury found
+43,22,Goat,Bining,No injury found
+44,22,Dog,Kiko,Healthy - no action needed
+45,23,Dog,Brownie,Recovered - returned to rescuer
+46,23,Dog,Kiko,Recovered - returned to rescuer
+47,24,Pig,,Recovered - returned to rescuer
+48,24,Dog,Brownie,Euthanized on veterinarian's advice
+49,25,Dog,Rocky,Recovered - returned to rescuer
+50,25,Cat,,Euthanized on veterinarian's advice
+51,25,Cat,,Euthanized on veterinarian's advice
+52,26,Cat,Mingming,Returned to owner
+53,26,Dog,,Returned to owner
+54,27,Gamecock,Agila,Recovered - adopted
+55,27,Gamecock,Talisik,Rescued - shelter care
+56,28,Dog,Bantay,Recovered - adopted
+57,29,Monitor Lizard,,Released after rehabilitation
+58,29,Python,,Turned over to wildlife authority
+59,30,Dog,Bantay,Deceased
+60,30,Dog,Bella,Recovered - adopted
+61,31,Cat,Mimi,Deceased
+62,32,Dog,Lucky,Under veterinary treatment
+63,33,Pig,,Euthanized on veterinarian's advice
+64,34,Cat,Mingming,Recovered - returned to rescuer
+65,34,Cat,Mimi,Recovered - adopted
+66,35,Goat,,Euthanized on veterinarian's advice
+67,35,Goat,Bining,Euthanized on veterinarian's advice
+68,36,Parrot,,Under veterinary observation
+69,36,Turtle,,Released after rehabilitation
+70,36,Monitor Lizard,,Turned over to wildlife authority
+71,37,Python,,Turned over to wildlife authority
+72,37,Long-tailed Macaque,,Released after rehabilitation
+73,37,Python,,Released after rehabilitation
+74,37,Turtle,,Under veterinary observation
+75,38,Dog,Tagpi,Returned to owner
+76,38,Cat,,No injury found
+77,39,Cat,Pusa,Deceased
+78,39,Dog,,
+79,39,Dog,Rocky,Deceased
+80,41,Dog,Bella,Under veterinary treatment
+81,41,Cat,,Deceased
+82,41,Rabbit,,Under veterinary treatment
+83,42,Dog,Bruno,Returned to owner
+84,42,Horse,,No injury found
+85,42,Dog,Spike,Healthy - no action needed
+86,43,Cat,Oreo,Under veterinary observation
+87,43,Dog,,Rescued - temporary shelter care
+88,43,Dog,Whitey,
+89,44,Cat,,Rescued - temporary shelter care
+90,44,Cat,Mingming,Under veterinary observation
+91,45,Dog,,Awaiting assessment
+92,45,Horse,Kidlat,Awaiting assessment
+93,46,Goat,,Under veterinary observation
+94,46,Dog,,Under veterinary observation
+95,46,Dog,Max,Rescued - temporary shelter care
+96,47,Dog,Brownie,Awaiting assessment
+97,47,Cat,,Under veterinary observation
+98,47,Dog,Coco,Awaiting assessment
+99,48,Dog,,Under veterinary observation
+100,48,Dog,Coco,Rescued - temporary shelter care
+101,49,Dog,Bruno,Under veterinary observation
+102,50,Dog,,Under veterinary observation
+103,51,Dog,Tagpi,Under veterinary observation
+104,52,Cat,Oreo,Under veterinary treatment
+105,54,Cat,,Rescued - shelter care
+106,55,Dog,Choco,Rescued - shelter care
+107,55,Pig,,Under veterinary observation
+108,56,Goat,,Under veterinary treatment
+109,56,Dog,,Under veterinary observation
+110,57,Rabbit,,Under veterinary treatment
+111,57,Dog,,Under veterinary observation
+112,57,Dog,Bella,
+113,58,Dog,Rocky,Under veterinary treatment
+114,58,Dog,Whitey,Under veterinary observation
+115,59,Dog,,
+116,59,Cat,Mimi,Under veterinary observation
+117,59,Cat,Kitkat,Under veterinary treatment
+118,60,Cat,Mimi,Under veterinary observation
+119,60,Cat,Oreo,Under veterinary treatment
+120,60,Dog,Bruno,Rescued - shelter care
