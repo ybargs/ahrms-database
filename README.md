@@ -4,7 +4,7 @@ Group XI | Database Administration | PUP BSIT
 
 Members: A Jose, Justin Gabriel - Bajada, Michael - Murillo, Jan Manuel - Sajuela, Renz Kerby - Reyes, Danly
 
-All data in this repo is **synthetic (fictional)**. Demo password for every user: `Password123!`
+All data in this repo is **synthetic**. Demo password for every user: `Password123!`
 
 ## Repository layout
 
@@ -22,8 +22,3 @@ All data in this repo is **synthetic (fictional)**. Demo password for every user
 2. Open and run `sql/02_seed_data.sql`
 3. Check: `USE ahrms; SELECT COUNT(*) FROM incidents;` -> 60
 
-## Team rules
-
-- Do **not** edit `01_schema.sql` or `02_seed_data.sql` directly. Tell the group first.
-- Put your own queries, procedures, triggers and views in `sql/03_queries.sql` (or your own file, e.g. `sql/03_renz.sql`).
-- Never re-run `01_schema.sql` after creating your own objects: it wipes the database.
