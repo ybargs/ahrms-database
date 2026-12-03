@@ -1,138 +1,407 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíóM5N‹Z–‹­¦ëeŠw¬Ô´´€ôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôô(´´!I5L€´¹¥µ…°!…É…ÍÍµ•¹ÐI•½É‘Ì5…¹…•µ•¹ÐMåÍÑ•´€¡É½ÕÀa$¤(´´Må¹Ñ¡•Ñ¥ŒÍ••‘…Ñ„€ð€•¹•É…Ñ•™½ÈÑ¡”…Ñ…‰…Í”‘µ¥¹¥ÍÑÉ…Ñ¥½¸ÁÉ½©•Ð(´´IÕ¸QH€ÀÅ}Í¡•µ„¹ÍÅ°€€¡Ñ…É•Ðè5åME0€à¸À¸ÌÄ¬½È5…É¥…€ÄÀ¸Ô¬¤(´´±°¹…µ•Ì°…‘‘É•ÍÍ•Ì…¹…Í•Ì…É”%Q%=90¸•µ¼±½¥¸Á…ÍÍÝ½É™½È•Ù•Éä(´´ÕÍ•ÈèA…ÍÍÝ½ÉÄÈÌ„€€¡ÍÑ½É•…Ì‰ÉåÁÐ¡…Í¡•Ì¤(´´€ôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôôô)UM…¡ÉµÌì)MP95LÕÑ˜áµˆÐì)MP=I%9}-e}!-L€ô€Àì)QIU9QQ	1…Õ‘¥Ñ}±½Ìì)QIU9QQ	1‘¥ÍÁÕÑ•Ìì)QIU9QQ	1•Ù¥‘•¹”ì)QIU9QQ	1¥¹¥‘•¹Ñ}…¹¥µ…±Ìì)QIU9QQ	1¥¹¥‘•¹Ñ}½™™•¹‘•ÉÌì)QIU9QQ	1¥¹¥‘•¹ÑÌì)QIU9QQ	1½™™•¹‘•ÉÌì)QIU9QQ	1½™™•¹Í•}ÑåÁ•Ìì)QIU9QQ	1ÕÍ•ÉÌì)MP=I%9}-e}!-L€ô€Äì((´´€Ä¸ÕÍ•ÉÌ€ ÄÐ¤)%9MIP%9Q<ÕÍ•ÉÌ€¡ÕÍ•É}¥°É½±”°½É…¹¥é…Ñ¥½¹}¹…µ”°™Õ±±}¹…µ”°•µ…¥°°Á…ÍÍÝ½É‘}¡…Í °¥Í}…Ñ¥Ù”°É•…Ñ•‘}…Ð°ÕÁ‘…Ñ•‘}…Ð°±…ÍÑ}±½¥¹}…Ð¤Y1UL(€€ Ä°€5%8œ°€!I5L•¹ÑÉ…°=™™¥”œ°€5…É¥„Q•É•Í„Y¥±±…¹Õ•Ù„œ°€µ…É¥„¹Ù¥±±…¹Õ•Ù……¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘±™eÉÑÍÉåÝÅ­•ÁÜ¹ÙEé¥Á½AAU]ÈÍ¹­]EiÉ±™ÍÅéµÕÔœ°QIU°€œÈÀÈÔ´ÄÈ´Äà€ÄÌèÌÈèÌÈœ°9U10°€œÈÀÈØ´ÄÄ´Äà€ÄÄèÔÜèÌàœ¤°(€€ È°€5%8œ°€!I5L•¹ÑÉ…°=™™¥”œ°€…É±¼5•¹‘½é„œ°€…É±¼¹µ•¹‘½é……¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘è½PÝ‘ÄÉÑ©‘DÉ‰1¬ÁÙÅT¸¸Á!Q-`ÑE-M±ÉM)© Å=¡¥‘´ÍÑ!±-¤œ°QIU°€œÈÀÈØ´ÀÄ´ÀÄ€ÄÐèÔÀèÌØœ°€œÈÀÈØ´ÀÄ´ÀØ€ÄÜèÀÔèÀÜœ°€œÈÀÈØ´ÄÄ´ÌÀ€ÄÜèÈàèÄÔœ¤°(€€ Ì°€A=1%}=%Hœ°€EÕ•é½¸¥ÑäA½±¥”MÑ…Ñ¥½¸€ÄÀœ°€A<ÌI¥…É‘¼M…¹Ñ½Ìœ°€É¥…É‘¼¹Í…¹Ñ½Í…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘¨ÝQ5ÅÑA•M áå½`ÍÕ„É1”É5DÉ„É5EÑ•e­EA1eEÙ	i åAéUˆÉ4¸œ°QIU°€œÈÀÈÔ´ÄÈ´ÈÐ€ÀäèÈàèÀÀœ°9U10°€œÈÀÈØ´ÄÄ´ÌÀ€ÄàèÈÀèÄÌœ¤°(€€ Ð°€A=1%}=%Hœ°€5…¹¥±„A½±¥”MÑ…Ñ¥½¸€Ôœ°€A<È¹•±¥„I…µ½Ìœ°€…¹•±¥„¹É…µ½Í…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀÝåI˜ÔÑáµ½YÑÈÍ½•Å•¥éÕ5½%(àÝ9¤¸Í8å=¥a¤¸¹¼Ù”ØÔÕM<œ°QIU°€œÈÀÈÔ´ÄÈ´ÈÜ€ÄÈèÈÈèÔäœ°9U10°€œÈÀÈØ´ÄÄ´ÈØ€ÄÐèÐÜèÌÈœ¤°(€€ Ô°€A=1%}=%Hœ°€A…Í¥œ¥ÑäA½±¥”MÑ…Ñ¥½¸œ°€MA<Ä9½•°	…ÕÑ¥ÍÑ„œ°€¹½•°¹‰…ÕÑ¥ÍÑ……¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘©œå9‘Øå55”½…1L¹5a­¨Ø¸¸ÝQÍXá¼ÙÑÌÄ¹4å©‰AEˆÍ­!¸Å™Äœ°QIU°€œÈÀÈÔ´ÄÈ´ÄÜ€ÄÌèÀÔèÌÔœ°€œÈÀÈØ´ÀÐ´ÄÌ€ÄàèÐÔèÐÔœ°€œÈÀÈØ´ÄÄ´ÈÐ€ÄÈèÈäèÀäœ¤°(€€ Ø°€A=1%}=%Hœ°€Q…Õ¥œ¥ÑäA½±¥”MÑ…Ñ¥½¸œ°€A<Ä)•É¥¡¼ÅÕ¥¹¼œ°€©•É¥¡¼¹…ÅÕ¥¹½…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀÅ…ÍÝ©ŒÉµ¬É) ÝU­´Õ½MÕå9½0Ùé…¥]åQ¹Å•ÁMEi©$å=5ÑÙ]	œ°QIU°€œÈÀÈÔ´ÄÈ´ÈÐ€ÀàèÔÐèÐÔœ°9U10°€œÈÀÈØ´ÄÄ´ÈØ€ÄÌèÈäèÈÜœ¤°(€€ Ü°€A=1%}=%Hœ°€5…­…Ñ¤¥ÑäA½±¥”MÑ…Ñ¥½¸œ°€A<È1½É¹„¥é½¸œ°€±½É¹„¹‘¥é½¹…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘Ñ¹Õ­É)œ¹I- Õ<Õ¤Ù0ÑÕ%%Ya-ÁMAÑÕY˜ÄÕÕ\äÉÍEU¬ÉÝ­i1¤œ°QIU°€œÈÀÈÔ´ÄÈ´ÄÜ€ÄÐèÔÜèÌÜœ°9U10°€œÈÀÈØ´ÄÄ´ÌÀ€ÀäèÈÜèÌÈœ¤°(€€ à°€M!1QI}MQœ°€EÕ•é½¸¥Ñä¹¥µ…°M¡•±Ñ•Èœ°€	•„-…ÑÉ¥¹„1½Á•èœ°€‰•„¹±½Á•é…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘1Q¥)E½Ù!QaIÁMa©Í1Dä¹¹ÄÑááéÙ•)11¡AA5=ÍèÝ¥™‰1É1¡Lœ°QIU°€œÈÀÈÔ´ÄÈ´ÌÀ€ÄÐèÔàèÌÌœ°9U10°€œÈÀÈØ´ÄÄ´ÈÌ€ÄÐèÌØèÔäœ¤°(€€ ä°€M!1QI}MQœ°€5…É¥­¥¹„¹¥µ…°…É”•¹Ñ•Èœ°€5…É¬¹Ñ¡½¹ä±½É•Ìœ°€µ…É¬¹™±½É•Í…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘ÈÙœÁå=©ÍQ-Ue5äÝÔ¼Ýå8á!¹¡MÔÙUÁ,Õµ½©Q!Udáµ)I\œ°QIU°€œÈÀÈÔ´ÄÈ´ÌÀ€ÄØèÌÌèÔÄœ°€œÈÀÈØ´ÀÄ´ÈÀ€ÀàèÐÔèÌÌœ°€œÈÀÈØ´ÄÄ´ÄÔ€ÄÜèÄÐèÐäœ¤°(€€ ÄÀ°€M!1QI}MQœ°€A…Í¥œ¹¥µ…°]•±™…É”•¹Ñ•Èœ°€M¡•¥±„5…”ÉÕèœ°€Í¡•¥±„¹ÉÕé…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘!áåÌÁÅ½]áM±)	hààÐ¹éM‘iUµIèÉ©ÉM¥e¹aia°ÙEa‘%-1Lœ°QIU°€œÈÀÈÔ´ÄÈ´Äà€ÄÜèÈÜèÌÀœ°9U10°€œÈÀÈØ´ÄÄ´Ää€ÄÔèÔØèÄÐœ¤°(€€ ÄÄ°€M!1QI}MQœ°€5…¹¥±„¹¥µ…°I•ÍÕ”•¹Ñ•Èœ°€A…½±¼9…Ù…ÉÉ¼œ°€Á…½±¼¹¹…Ù…ÉÉ½…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀÕÕ¹UEå1…ÔÌÀÕåI	é¡a¹AÕ4Ù=¸ÁÕ ¸Üái¹iå¹åˆå!8¹]É%]Uœ°QIU°€œÈÀÈÔ´ÄÈ´Äà€ÄàèÐÐèÈäœ°9U10°€œÈÀÈØ´ÄÄ´ÌÀ€ÄØèÄØèÌÔœ¤°(€€ ÄÈ°€M!1QI}MQœ°€Q…Õ¥œ¹¥µ…°M¡•±Ñ•Èœ°€-•¹¹•Ñ =ÉÑ•„œ°€­•¹¹•Ñ ¹½ÉÑ•……¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘Ýa˜ÔÔá1…!™¼¹©ÉÌ½1¹Q	QååIa]¸ÕUa9ÐØÑ…éQEÕ…Äá4Í<œ°1M°€œÈÀÈÔ´ÄÈ´ÈÜ€ÄàèÄäèÌÔœ°€œÈÀÈØ´ÀØ´ÌÀ€ÄÀèÀÀèÀÀœ°€œÈÀÈØ´ÀØ´ÈÐ€ÄØèÀÔèÄÈœ¤°(€€ ÄÌ°€IY%]Hœ°€!I5LI•Ù¥•Ü	½…Éœ°€ÑÑä¸1•Ñ¥¥„É…¹…‘¼œ°€±•Ñ¥¥„¹É…¹…‘½…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀ‘(ÅÐÝEåU‰5‰‰Ù…™•…´Å©­¹Ý¹¹ÙÄÌÐáQAÑÙÝÉ‘A9ÕÙÝ‰<Ü¸œ°QIU°€œÈÀÈÔ´ÄÈ´Ää€ÄàèÔØèÌàœ°9U10°€œÈÀÈØ´ÄÄ´Èä€ÄØèÔäèÌÄœ¤°(€€ ÄÐ°€IY%]Hœ°€!I5LI•Ù¥•Ü	½…Éœ°€È¸µµ…¹Õ•°Q½±•¹Ñ¥¹¼œ°€•µµ…¹Õ•°¹Ñ½±•¹Ñ¥¹½…¡ÉµÌ¹Ñ•ÍÐœ°€œÉäÄÀå¥åÕÀÐÝÍ¥A­=Ñ4ÙœåÑ%=EE¼ÕáaMˆÁ	•\¹Ý51=ÁÉÅ!åEé½¡Iœ°QIU°€œÈÀÈÔ´ÄÈ´ÈØ€ÄÄèÄØèÐÐœ°9U10°9U10¤ì((´´€È¸½™™•¹Í•}ÑåÁ•Ì€ à¤€m!½…É‘¥¹œ¥¹Ñ•¹Ñ¥½¹…±±ä¡…Ì¹¼¥¹¥‘•¹ÑÍt)%9MIP%9Q<½™™•¹Í•}ÑåÁ•Ì€¡½™™•¹Í•}ÑåÁ•}¥°¹…µ”°‘•ÍÉ¥ÁÑ¥½¸°Í•Ù•É¥Ñå}±•Ù•°¤Y1UL(€€ Ä°€A¡åÍ¥…°‰ÕÍ”œ°€	•…Ñ¥¹œ°­¥­¥¹œ°ÍÑ…‰‰¥¹œ½È½Ñ¡•ÉÝ¥Í”Á¡åÍ¥…±±ä¥¹©ÕÉ¥¹œ…¸…¹¥µ…°¸œ°€Ô¤°(€€ È°€9•±•Ðœ°€…¥±ÕÉ”Ñ¼ÁÉ½Ù¥‘”…‘•ÅÕ…Ñ”™½½°Ý…Ñ•È°Í¡•±Ñ•È½ÈÙ•Ñ•É¥¹…Éä…É”¸œ°€Ì¤°(€€ Ì°€‰…¹‘½¹µ•¹Ðœ°€1•…Ù¥¹œ…¸…¹¥µ…°Ý¥Ñ¡½ÕÐ…É”½Èµ•…¹Ì½˜ÍÕÉÙ¥Ù…°°¥¹±Õ‘¥¹œ‘ÕµÁ¥¹œ¥¸ÁÕ‰±¥Œ…É•…Ì¸œ°€Ì¤°(€€ Ð°€%±±•…°¹¥µ…°QÉ…‘”œ°€	Õå¥¹œ°Í•±±¥¹œ½ÈÑÉ…¹ÍÁ½ÉÑ¥¹œ…¹¥µ…±Ì°¥¹±Õ‘¥¹œÝ¥±‘±¥™”°Ý¥Ñ¡½ÕÐÑ¡”É•ÅÕ¥É•Á•Éµ¥ÑÌ¸œ°€Ð¤°(€€ Ô°€¹¥µ…°¥¡Ñ¥¹œœ°€=É…¹¥é¥¹œ°¡½ÍÑ¥¹œ½ÈÁ…ÉÑ¥¥Á…Ñ¥¹œ¥¸™¥¡ÑÌ‰•ÑÝ••¸…¹¥µ…±Ì€¡”¹œ¸½­™¥¡Ñ¥¹œ½ÕÑÍ¥‘”Á•Éµ¥ÑÑ•Ù•¹Õ•Ì°‘½œ™¥¡ÑÌ¤¸œ°€Ô¤°(€€ Ø°€A½¥Í½¹¥¹œœ°€•±¥‰•É…Ñ•±ä™••‘¥¹œ½È•áÁ½Í¥¹œ…¸…¹¥µ…°Ñ¼Á½¥Í½¸½ÈÑ½á¥ŒÍÕ‰ÍÑ…¹•Ì¸œ°€Ô¤°(€€ Ü°€%±±•…°M±…Õ¡Ñ•Èœ°€-¥±±¥¹œ…¹¥µ…±Ì™½Èµ•…Ð½ÈÍ…±”½ÕÑÍ¥‘”±¥•¹Í•Í±…Õ¡Ñ•É¡½ÕÍ•Ì½È¥¸Ù¥½±…Ñ¥½¸½˜Ñ¡”±…Ü¸œ°€Ð¤°(€€ à°€!½…É‘¥¹œœ°€-••Á¥¹œ…¸•á•ÍÍ¥Ù”¹Õµ‰•È½˜…¹¥µ…±ÌÝ¥Ñ¡½ÕÐÑ¡”…‰¥±¥ÑäÑ¼ÁÉ½Ù¥‘”µ¥¹¥µ…°…É”¸œ°€È¤ì((´´€Ì¸½™™•¹‘•ÉÌ€ ÌÀ¤€lŒÈä¥Ì„Á½ÍÍ¥‰±”‘ÕÁ±¥…Ñ”½˜€ŒÄì€ŒÈÜ´ŒÌÀ¡…Ù”¹¼¥¹¥‘•¹ÑÍt)%9MIP%9Q<½™™•¹‘•ÉÌ€¡½™™•¹‘•É}¥°™¥ÉÍÑ}¹…µ”°µ¥‘‘±•}¹…µ”°±…ÍÑ}¹…µ”°…±¥…Ì°‰¥ÉÑ¡}‘…Ñ”°Í•à°…‘‘É•ÍÌ¤Y1UL(€€ Ä°€I½•±¥¼œ°€M…¹Ñ½Ìœ°€5•É…‘¼œ°€I½•Èœ°€œÄäÜà´ÀÌ´ÄÐœ°€4œ°€œÄÀØ…¡±¥„MÐ¸°	Éä¸A…å…Ñ…Ì°EÕ•é½¸¥Ñäœ¤°(€€ È°€•¹¹¥Ìœ°€±Ù…É•èœ°€A…‘¥±±„œ°€	½¹œœ°€œÄäàÔ´ÀÜ´ÈÈœ°€4œ°€œÜÈM…µÁ…Õ¥Ñ„MÐ¸°A…¼°5…¹¥±„œ¤°(€€ Ì°€‘Õ…É‘¼œ°€I•å•Ìœ°€5…Í…åÍ…äœ°€‘‘¥”œ°€œÄäØä´ÄÄ´ÀÈœ°€4œ°€œÐÄ…¡±¥„MÐ¸°	Éä¸I½Í…É¥¼°A…Í¥œœ¤°(€€ Ð°€5…É±½¸œ°€ÉÕèœ°€Y¥±±…É•…°œ°9U10°€œÄääÀ´ÀÔ´ÌÀœ°€4œ°€œÔÜ•°A¥±…ÈMÐ¸°	Éä¸]•ÍÑ•É¸	¥ÕÑ…¸°Q…Õ¥œœ¤°(€€ Ô°€É¹•ÍÑ¼œ°€	…ÕÑ¥ÍÑ„œ°€M…±…é…Èœ°€Q¥Í½äœ°€œÄäÜÐ´ÀÄ´Ääœ°€4œ°€œÔà5…‰¥¹¤MÐ¸°	Éä¸	…½¹œM¥±…¹œ°…±½½…¸œ¤°(€€ Ø°ƒ4ÖÚ$z{-®éÜj×6–væÂf–ÆÆvRÂFwV–rrÂu76W'2Ö'’&V6÷&FVBW'6öâ7G&–¶–ærFörv—F‚ÖWFÂ&öBâF†Rfö÷FvRv27V&Ö—GFVBFòF†R&&æv’ârÂtD•4Ô•54TBrÂs##bÓ‚Órƒ£C#£3"rÂs##bÓ‚Ó#’#£C#£3"r’À¢ƒ3’Ât”ä2Ó##bÓ3’rÂBÂ2Âs##bÓ‚ÓRrÂt'&w’âwVFÇWRçVWfòÂÖ¶F’rÂt6Bv2ÆVgB&V†–æB–âf6FVB&VçFVBVæ—BâF†RÆæFÆ÷&B&W÷'FVBF†RÖGFW"FòF†R&&æv’ârÂudU$”d”TBrÂs##bÓ‚Ó‚3£C#£#rÂs##bÓ’Ó2C£C#£#r’À¢ƒCÂt”ä2Ó##bÓCrÂÂ2Âs##bÓ‚ÓbrÂu6òÂÖæ–ÆrÂu&W6–FVçG2&W÷'FVBæ–ÖÂÆVgB–ç6–FR6VÆVB&÷‚&W6–FRV&Æ–2&öBâF†Ræ–ÖÂv2&W67VVB'’76W'2Ö'’ârÂudU$”d”TBrÂs##bÓ‚Ó’ƒ£c£S’rÂs##bÓ’Ó"“£c£S’r’À¢ƒCÂt”ä2Ó##bÓCrÂÂ2Âs##bÓ‚Ó#rÂt'&w’â&Ö&ærÂ6–rrÂtFörv2f÷VæB&æFöæVB–âf6çBÆ÷BgFW"—G2÷væW'2Ö÷fVB÷WBöbF†R&VârÂudU$”d”TBrÂs##bÓ‚Ó#"c£3£SrÂs##bÓ’ÓB#£3£Sr’À¢ƒC"Ât”ä2Ó##bÓC"rÂRÂ"Âs##bÓ‚Ó#RrÂt'&w’âÖævv†âÂ6–rrÂtFörv2ö'6W'fVBv÷&¶–ær–âW‡G&VÖR†VBv—F†÷WB&W7B÷"vFW"âF†R÷væW"v2Gf—6VBæBF†R66Rv2ÆövvVBârÂtD•4Ô•54TBrÂs##bÓ‚Ó#rƒ£#S£3BrÂs##bÓ’Ó##3£#S£3Br’À¢ƒC2Ât”ä2Ó##bÓC2rÂbÂbÂs##bÓ‚Ó#‚rÂt'&w’â–æw6ÖÂFwV–rrÂt6Bv2&W67VVBv—F‚7–×Fö×2öbö—6öæ–ærâæò7W7V7B†2&VVâ–FVçF–f–VBârÂu$Uõ%DTBrÂs##bÓ‚Ó#’£S£S"rÂåTÄÂ’À¢ƒCBÂt”ä2Ó##bÓCBrÂ2ÂbÂs##bÓ’ÓrÂt'&w’â†öÇ’7—&—BÂVW¦öâ6—G’rÂtWB6BF–VBgFW"VF–ær&—BF‡&÷vâ÷fW"fVæ6RâF†R÷væW"7W7V7G2æV–v†&÷"ârÂu$Uõ%DTBrÂs##bÓ’Ó2£ƒ£rrÂåTÄÂ’À¢ƒCRÂt”ä2Ó##bÓCRrÂÂ"Âs##bÓ’ÓRrÂuFöæFòÂÖæ–ÆrÂu&W7öæFW'2f÷VæBâVÖ6–FVBFörÆVgBv—F†÷WBfööBâF†R¶VWW"FÖ—GFVBF†Ræ–ÖÂ†Bæ÷B&VVâfVB&VwVÆ&Ç’ârÂu$Uõ%DTBrÂs##bÓ’Ó‚££CBrÂåTÄÂ’À¢ƒCbÂt”ä2Ó##bÓCbrÂ2ÂrÂs##bÓ’Ó#rÂt'&w’âGVÖæÂÖ&–¶–ærÂtvöBv26öæf—66FVBg&öÒfVæF÷"6VÆÆ–ærVæÆ–6Vç6VBÖVBârÂu$Uõ%DTBrÂs##bÓ’Ó#Bƒ£3“£3rÂåTÄÂ’À¢ƒCrÂt”ä2Ó##bÓCrrÂÂ2Âs##bÓ’Ó#"rÂt'&w’â6çFöÆâÂ6–rrÂtFörv2GV×VBæV"Ö&¶WBâv—FæW76W2FW67&–&VBF†RfV†–6ÆRæBF†RW'6öâv†òÆVgB—BârÂu$Uõ%DTBrÂs##bÓ’Ó#Bc£S£#’rÂåTÄÂ’À¢ƒC‚Ât”ä2Ó##bÓC‚rÂ’Â2Âs##bÓ’Ó#2rÂt'&w’â&ærÂÖ&–¶–ærÂtFörv2GV×VBæV"Ö&¶WBâv—FæW76W2FW67&–&VBF†RfV†–6ÆRæBF†RW'6öâv†òÆVgB—BârÂu$Uõ%DTBrÂs##bÓ’Ó#Bc£#£3rÂåTÄÂ’À¢ƒC’Ât”ä2Ó##bÓC’rÂ2Â"Âs##bÓ’Ó#’rÂt'&w’â†öÇ’7—&—BÂVW¦öâ6—G’rÂu&W7öæFW'2f÷VæBâVÖ6–FVBFörÆVgBv—F†÷WBfööBâF†R¶VWW"FÖ—GFVBF†Ræ–ÖÂ†Bæ÷B&VVâfVB&VwVÆ&Ç’ârÂu$Uõ%DTBrÂs##bÓÓ3£Cƒ£rÂåTÄÂ’À¢ƒSÂt”ä2Ó##bÓSrÂRÂbÂs##bÓÓrrÂt'&w’â&÷6&–òÂ6–rrÂtWBFörF–VBgFW"VF–ær&—BF‡&÷vâ÷fW"fVæ6RâF†R÷væW"7W7V7G2æV–v†&÷"ârÂu$Uõ%DTBrÂs##bÓÓƒ£#s£"rÂåTÄÂ’À¢ƒSÂt”ä2Ó##bÓSrÂRÂ"Âs##bÓÓrrÂt'&w’â&Ö&ærÂ6–rrÂtFörv2f÷VæB6†–æVB÷WFFö÷'2v—F†÷WBvFW"÷"6†VÇFW"f÷"6WfW&ÂF—2Â66÷&F–ærFòæV–v†&÷'2ârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ‚3££3BrÂs##bÓÓ#Rƒ££3Br’À¢ƒS"Ât”ä2Ó##bÓS"rÂÂÂs##bÓÓrrÂt'&w’âGVÖæÂÖ&–¶–ærÂt6ö×Æ–æçBv—FæW76VBW'6öâ¶–6¶–æræB†—GF–ær6BæV"'&w’âGVÖæÂÖ&–¶–æâF†Ræ–ÖÂv2F¶Vâ–âf÷"W†Ö–æF–öâârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ’ƒ£Cs£#‚rÂs##bÓÓ#‚##£Cs£#‚r’À¢ƒS2Ât”ä2Ó##bÓS2rÂBÂ"Âs##bÓÓ#brÂt&–æöæFòÂÖæ–ÆrÂt6ö×Æ–çB&V6V—fVB&÷WBæ–ÖÂ¶WB–â7&×VBÂVç6æ—F'’Væ6Æ÷7W&Rv—F‚VçG&VFVB6¶–â–æfV7F–öâârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ#r“£Cƒ£RrÂs##bÓÓ"C£Cƒ£Rr’À¢ƒSBÂt”ä2Ó##bÓSBrÂRÂ"Âs##bÓÓ#’rÂt'&w’â6çFöÆâÂ6–rrÂu&W7öæFW'2f÷VæBâVÖ6–FVB6BÆVgBv—F†÷WBfööBâF†R¶VWW"FÖ—GFVBF†Ræ–ÖÂ†Bæ÷B&VVâfVB&VwVÆ&Ç’ârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ£Ss£#rrÂs##bÓÓ"S£Ss£#rr’À¢ƒSRÂt”ä2Ó##bÓSRrÂrÂÂs##bÓÓ#’rÂt'&w’âwVFÇWRçVWfòÂÖ¶F’rÂtæV–v†&÷'2&W÷'FVBF†BFörv2&WVFVFÇ’&VFVâv—F‚7F–6²'’—G2¶VWW"â&W7öæFW'2ö'6W'fVBf—6–&ÆRv÷VæG2öâF†Ræ–ÖÂârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓƒ£3£32rÂs##bÓÓ’£3£32r’À¢ƒSbÂt”ä2Ó##bÓSbrÂÂrÂs##bÓÓRrÂt'&w’â6öÖÖöçvVÇF‚ÂVW¦öâ6—G’rÂtvöBv26öæf—66FVBg&öÒfVæF÷"6VÆÆ–ærVæÆ–6Vç6VBÖVBârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓb3£#“£#BrÂs##bÓÓbƒ£#“£#Br’À¢ƒSrÂt”ä2Ó##bÓSrrÂ2Â2Âs##bÓÓbrÂt'&w’â&ærÂÖ&–¶–ærÂu&W6–FVçG2&W÷'FVB&&&—BÆVgB–ç6–FR6VÆVB&÷‚&W6–FRV&Æ–2&öBâF†Ræ–ÖÂv2&W67VVB'’76W'2Ö'’ârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ‚ƒ£S£#’rÂs##bÓÓb#£S£#’r’À¢ƒS‚Ât”ä2Ó##bÓS‚rÂÂ2Âs##bÓÓbrÂt'&w’â†öÇ’7—&—BÂVW¦öâ6—G’rÂu&W6–FVçG2&W÷'FVBFörÆVgB–ç6–FR6VÆVB&÷‚&W6–FRV&Æ–2&öBâF†Ræ–ÖÂv2&W67VVB'’76W'2Ö'’ârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ‚ƒ£S£3rrÂs##bÓÓ’ƒ£S£3rr’À¢ƒS’Ât”ä2Ó##bÓS’rÂÂ2Âs##bÓÓ2rÂt'&w’â&Ö&ærÂ6–rrÂu&W6–FVçG2&W÷'FVBFörÆVgB–ç6–FR6VÆVB&÷‚&W6–FRV&Æ–2&öBâF†Ræ–ÖÂv2&W67VVB'’76W'2Ö'’ârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓbs£3£3BrÂs##bÓÓrƒ£3£3Br’À¢ƒcÂt”ä2Ó##bÓcrÂRÂ"Âs##bÓÓ#"rÂt'&w’â&Ö&ærÂ6–rrÂt6ö×Æ–çB&V6V—fVB&÷WB6B¶WB–â7&×VBÂVç6æ—F'’Væ6Æ÷7W&Rv—F‚VçG&VFVB6¶–â–æfV7F–öâârÂuTäDU%ô”ådU5D”tD”ôârÂs##bÓÓ#"£3C£SRrÂs##bÓÓ#r£3C£SRr“° ¢ÒÒRâ–æ6–FVçEööffVæFW'2ƒc‚¤”å4U%B”åDò–æ6–FVçEööffVæFW'2†–æ6–FVçEööffVæFW%ö–BÂ–æ6–FVçEö–BÂöffVæFW%ö–BÂ&öÆRÂ÷WF6öÖR’dÅTU0¢ƒÂÂBÂtÄÄTtTEôôddTäDU"rÂuVæF–ær&÷6V7WF–öâr’À¢ƒ"Â"ÂrÂtÄÄTtTEôôddTäDU"rÂt66RF—6Ö—76VBÒ–ç7Vff–6–VçBWf–FVæ6Rr’À¢ƒ2ÂBÂ#"ÂtÄÄTtTEôôddTäDU"rÂt6†&vW2f–ÆVBr’À¢ƒBÂBÂrÂt44ôÕÄ”4RrÂuVæF–ær&÷6V7WF–öâr’À¢ƒRÂRÂ’ÂtÄÄTtTEôôddTäDU"rÂtÖVæFVBgFW"&Wf–Wrr’À¢ƒbÂRÂBÂt44ôÕÄ”4RrÂuVæF–ær&÷6V7WF–öâr’À¢ƒrÂbÂ2ÂtÄÄTtTEôôddTäDU"rÂtf–æVBr’À¢ƒ‚ÂrÂrÂtÄÄTtTEôôddTäDU"rÂu6WGFÆVBF‡&÷Vv‚ÖVF–F–öâr’À¢ƒ’Â’ÂÂtÄÄTtTEôôddTäDU"rÂu6WGFÆVBF‡&÷Vv‚ÖVF–F–öâr’À¢ƒÂÂ‚ÂtÄÄTtTEôôddTäDU"rÂuv&æ–ær—77VVBr’À¢ƒÂÂÂtÅš®x§‚ÚîÆ­yÚ.¶›­¢¸ Šv¥¶‰Ê.žß4ÓTèµ©hºÚn¶X§zÍSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-L‹L‹Ë	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-LËL‹NK	ÐPÐÓÓTPÑIË	ÐÛX\™YÛˆ\X[	ÊKˆ
-MLËK	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-MKMK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÚ\™Ù\Èš[Y	ÊKˆ
-M‹MK‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ð[Y[™YY\ˆ™]šY]ÉÊKˆ
-MËMKŒK	ÐPÐÓÓTPÑIË	Ñš[™Y	ÊKˆ
-NM‹K	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÛX\™YÛˆ\X[	ÊKˆ
-NKMËK	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-ŒMËN	ÐPÐÓÓTPÑIË	Ô[™[™È›ÜÙXÝ][Û‰ÊKˆ
-ŒKŒ‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-Œ‹ŒK‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-ŒËŒ‹ŒK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-ŒËNK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÚ\™Ù\Èš[Y	ÊKˆ
-K	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-‹‹LË	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-ËËM	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÚ\™Ù\Èš[Y	ÊKˆ
-ŽŽK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÕØ\›š[™È\ÜÝYY	ÊKˆ
-ŽKÌK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÛÛšXÝY	ÊKˆ
-ÌÌË	ÐPÐÓÓTPÑIË	Ñš[™Y	ÊKˆ
-ÌKÌKM	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÚ\™Ù\Èš[Y	ÊKˆ
-Ì‹Ì‹Ë	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÚ\™Ù\Èš[Y	ÊKˆ
-ÌËÌËK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÕØ\›š[™È\ÜÝYY	ÊKˆ
-ÍÍL	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ô[™[™È›ÜÙXÝ][Û‰ÊKˆ
-ÍKÍK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐÛX\™YÛˆ\X[	ÊKˆ
-Í‹ÍKLK	ÐPÐÓÓTPÑIË	ÔÙ]Y›ÝYÚYYX][Û‰ÊKˆ
-ÍËÍ‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÔÙ]Y›ÝYÚYYX][Û‰ÊKˆ
-ÎÍËË	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ô[™[™È›ÜÙXÝ][Û‰ÊKˆ
-ÎKÎK	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-ÎŒK	ÐPÐÓÓTPÑIË	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-KÎKLK	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-‹L‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ñš[™Y	ÊKˆ
-ËK‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	Ô[™[™È›ÜÙXÝ][Û‰ÊKˆ
-‹Ë	ÐSQÑQÓÑ‘‘S‘T‰Ë	ÐØ\ÙH\ÛZ\ÜÙYH[œÝY™šXÚY[]šY[˜ÙIÊKˆ
-KËK	ÔÕTÔPÕ	Ë•S
-Kˆ
-‹‹	ÔÕTÔPÕ	Ë•S
-Kˆ
-ËK‹	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-KŒ	ÐPÐÓÓTPÑIË•S
-Kˆ
-K‹‹	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-LËM‹	ÔÕTÔPÕ	Ë•S
-Kˆ
-LK‹	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-L‹KË	ÔÕTÔPÕ	Ë•S
-Kˆ
-LËLK	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-MLM	ÐPÐÓÓTPÑIË•S
-Kˆ
-MKLKN	ÔÕTÔPÕ	Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-M‹L‹	ÐSQÑQÓÑ‘‘S‘T‰Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-MËLËŒ	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-NMË	ÔÕTÔPÕ	Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-NKMKMK	ÔÕTÔPÕ	Ë•S
-Kˆ
-ŒMKŒK	ÐPÐÓÓTPÑIË	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-ŒKM‹M‹	ÔÕTÔPÕ	Ë•S
-Kˆ
-Œ‹M‹‹	ÐPÐÓÓTPÑIË•S
-Kˆ
-ŒËMËMK	ÔÕTÔPÕ	Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-MË	ÐPÐÓÓTPÑIË	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-KNŒË	ÔÕTÔPÕ	Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-‹NKL‹	ÔÕTÔPÕ	Ë	Õ[™\ˆ[™\ÝYØ][Û‰ÊKˆ
-ËŒLK	ÐSQÑQÓÑ‘‘S‘T‰Ë•S
-Kˆ
-ŽŒ	ÐPÐÓÓTPÑIË	Õ[™\ˆ[™\ÝYØ][Û‰ÊNÂ‚‹KH‹ˆ[˜ÚY[Ø[š[X[È
-LŒ
-B’S”ÑT•S•È[˜ÚY[Ø[š[X[È
-[˜ÚY[Ø[š[X[ÚY[˜ÚY[ÚYÜXÚY\Ë˜[YKÛÛ™][Û—ÛÝ]ÛÛYJHSQTÂˆ
-KK	ÑÙÉË•S	ÑXÙX\ÙY	ÊKˆ
-‹K	ÑØ[YXÛØÚÉË	ÔØYÜ›ÉË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-Ë‹	ÑÙÉË	ÔÜZÙIË	Ô™]\›™YÈÝÛ™\‰ÊKˆ
-‹	ÑÙÉË	ÓXÚÞIË	Ó›È[š\žH›Ý[™	ÊKˆ
-K‹	ÐØ]	Ë	ÓZ[ZIË•S
-Kˆ
-‹Ë	ÑÙÉË	ÓXÚÞIË	Ô™\ØÝYYHÚ[\ˆØ\™IÊKˆ
-Ë	ÑØ[YXÛØÚÉË•S	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-	ÑØ[YXÛØÚÉË•S	Ô™\ØÝYYHÚ[\ˆØ\™IÊKˆ
-K	ÑØ[YXÛØÚÉË	Ð[ZÉË•S
-Kˆ
-L	ÑØ[YXÛØÚÉË	ÐYÚ[IË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-LKK	ÑÙÉË	ÕÚ]^IË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-L‹K	ÐØ]	Ë	ÓÜ™[ÉË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-LËË	ÑØ[YXÛØÚÉË•S	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-MË	ÑØ[YXÛØÚÉË•S	ÑXÙX\ÙY	ÊKˆ
-MK	ÑÙÉË•S	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-M‹	ÐØ]	Ë•S•S
-Kˆ
-MË	ÑÙÉË•S	ÑXÙX\ÙY	ÊKˆ
-NK	ÐØ]	Ë	ÔÛ›ÝÞIË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-NKK	ÐØ]	Ë	Ô\ØIË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-ŒL	ÐØ\˜X˜[ÉË	ÒÝ[\ÉË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-ŒKL	ÑÙÉË	ÒÚZÛÉË	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-Œ‹LK	ÑÛØ]	Ë	Ðš[š[™ÉË	Ô™\ØÝYYHÚ[\ˆØ\™IÊKˆ
-ŒËLK	ÐØ]	Ë	ÔÛ›ÝÞIË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-L‹	ÑÙÉË	Ô›ØÚÞIË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-KL‹	ÑÙÉË	ÕÚ]^IË	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-‹LË	ÐØ]	Ë	ÓZ[ZIË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-ËM	ÐØ\˜X˜[ÉË	ÒÝ[\ÉË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-ŽMK	ÑÙÉË	Ô›ØÚÞIË•S
-Kˆ
-ŽKMK	ÑÙÉË	ÕÚ]^IË	ÑXÙX\ÙY	ÊKˆ
-ÌM‹	ÑÙÉË	Ðœ›ÝÛšYIË	ÑXÙX\ÙY	ÊKˆ
-ÌKMË	Õ\IË•S	Õ\›™YÝ™\ˆÈÚ[Y™H]]Üš]IÊKˆ
-Ì‹MË	Ó[Ûš]Üˆ^˜\™	Ë•S	Õ[™\ˆ™]\š[˜\žHØœÙ\˜][Û‰ÊKˆ
-ÌËMË	ÓÛ™Ë]Z[YXXØ\]YIË•S	ÑXÙX\ÙY	ÊKˆ
-ÍN	ÑÙÉË	ÐÚØÛÉË	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-ÍKNK	ÑÙÉË	ÐÚØÛÉË	Õ[™\ˆ™]\š[˜\žH™X]Y[	ÊKˆ
-Í‹Œ	ÑØ[YXÛØÚÉË	Ð[ZÉË	Ô™]\›™YÈÝÛ™\‰ÊKˆ
-ÍËŒ	ÑØ[YXÛØÚÉË	ÔØYÜ›ÉË	Ô™]\›™YÈÝÛ™\‰ÊKˆ
-ÎŒK	Ô\œ›Ý	Ë•S	ÑXÙX\ÙY	ÊKˆ
-ÎKŒK	Ô]Û‰Ë•S	Õ[™\ˆ™]\š[˜\žHØœÙ\˜][Û‰ÊKˆ
-ŒK	ÓÛ™Ë]Z[YXXØ\]YIË•S	Õ[™\ˆ™]\š[˜\žHØœÙ\˜][Û‰ÊKˆ
-KŒK	Õ\IË•S	ÑXÙX\ÙY	ÊKˆ
-‹Œ‹	ÑÛØ]	Ë	Ðš[š[™ÉË	Ó›È[š\žH›Ý[™	ÊKˆ
-ËŒ‹	ÑÛØ]	Ë	Ðš[š[™ÉË	Ó›È[š\žH›Ý[™	ÊKˆ
-Œ‹	ÑÙÉË	ÒÚZÛÉË	ÒX[HH›ÈXÝ[Ûˆ™YYY	ÊKˆ
-KŒË	ÑÙÉË	Ðœ›ÝÛšYIË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-‹ŒË	ÑÙÉË	ÒÚZÛÉË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-Ë	ÔYÉË•S	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-	ÑÙÉË	Ðœ›ÝÛšYIË	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-KK	ÑÙÉË	Ô›ØÚÞIË	Ô™XÛÝ™\™YH™]\›™YÈ™\ØÝY\‰ÊKˆ
-LK	ÐØ]	Ë•S	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-LKK	ÐØ]	Ë•S	Ñ]][š^™YÛˆ™]\š[˜\šX[‰ÉÜÈYšXÙIÊKˆ
-L‹‹	ÐØ]	Ë	ÓZ[™ÛZ[™ÉË	Ô™]\›™YÈÝÛ™\‰ÊKˆ
-LË‹	ÑÙÉË•S	Ô™]\›™YÈÝÛ™\‰ÊKˆ
-MË	ÑØ[YXÛØÚÉË	ÐYÚ[IË	Ô™XÛÝ™\™YHYÜY	ÊKˆ
-MKË	ÑØ[YXÛØÚÉË	Õ[\ÚZÉË	Ô™\ØÝYYHÚ[\ˆØ\™IÊxÓMm¢G§²ÚîÆ­yÑ, 'private/evidence/INC-2026-0040/EV-0063.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-08-20 03:04:59'),
+-- ============================================================================
+-- AHRMS - Animal Harassment Records Management System (Group XI)
+-- Synthetic seed data  |  generated for the Database Administration project
+-- Run AFTER 01_schema.sql  (target: MySQL 8.0.31+ or MariaDB 10.5+)
+-- All names, addresses and cases are FICTIONAL. Demo login password for every
+-- user: Password123!  (stored as bcrypt hashes)
+-- ============================================================================
+USE ahrms;
+SET NAMES utf8mb4;
+SET FOREIGN_KEY_CHECKS = 0;
+TRUNCATE TABLE audit_logs;
+TRUNCATE TABLE disputes;
+TRUNCATE TABLE evidence;
+TRUNCATE TABLE incident_animals;
+TRUNCATE TABLE incident_offenders;
+TRUNCATE TABLE incidents;
+TRUNCATE TABLE offenders;
+TRUNCATE TABLE offense_types;
+TRUNCATE TABLE users;
+SET FOREIGN_KEY_CHECKS = 1;
+
+-- 1. users (14)
+INSERT INTO users (user_id, role, organization_name, full_name, email, password_hash, is_active, created_at, updated_at, last_login_at) VALUES
+  (1, 'ADMIN', 'AHRMS Central Office', 'Maria Teresa Villanueva', 'maria.villanueva@ahrms.test', '$2y$10$lfYrtGDA3rcF9wEqkEepw.vQzipoPPUWr3nAkWcAgQZrlfE3qzmuu', TRUE, '2025-12-18 13:32:32', NULL, '2026-11-18 11:57:38'),
+  (2, 'ADMIN', 'AHRMS Central Office', 'Carlo Mendoza', 'carlo.mendoza@ahrms.test', '$2y$10$z/T7dq2tjdQ2bDLk0vd1U..0HTKX4QKDSlrSJjh1OhDidm3tHlGKi', TRUE, '2026-01-01 14:50:36', '2026-01-06 17:05:07', '2026-11-30 17:28:15'),
+  (3, 'POLICE_OFFICER', 'Quezon City Police Station 10', 'PO3 Ricardo Santos', 'ricardo.santos@ahrms.test', '$2y$10$j7TMC1tPeSh8yoX3ua2cLe2MQ2a2MQteYkQPLYQvCBZH9PzcUb2M.', TRUE, '2025-12-24 09:28:00', NULL, '2026-11-30 18:20:13'),
+  (4, 'POLICE_OFFICER', 'Manila Police Station 5', 'PO2 Angelica Ramos', 'angelica.ramos@ahrms.test', '$2y$10$7G9cgRf54xmoVtr3F/eC1eizuMoFIJ87Ni.3N9OiCXi..o6e655SO', TRUE, '2025-12-27 12:22:59', NULL, '2026-11-26 14:47:32'),
+  (5, 'POLICE_OFFICER', 'Pasig City Police Station', 'SPO1 Noel Bautista', 'noel.bautista@ahrms.test', '$2y$10$Gjg9Ndv9MMe/aLS.MXkj6..7TsGV8o6Gts1.M9jbPQb3kHn1fFEcq', TRUE, '2025-12-17 13:05:35', '2026-04-13 18:45:45', '2026-11-24 12:29:09'),
+  (6, 'POLICE_OFFICER', 'Taguig City Police Station', 'PO1 Jericho Aquino', 'jericho.aquino@ahrms.test', '$2y$10$1cacswjc2mk2Jh7Ukm5oSuyNoL6zaiWC9TCnqepSQZjI9OMtvWBGC', TRUE, '2025-12-24 08:54:45', NULL, '2026-11-26 13:29:27'),
+  (7, 'POLICE_OFFICER', 'Makati City Police Station', 'PO2 Lorna Dizon', 'lorna.dizon@ahrms.test', '$2y$10$tnukrFJcg.RKh5O5i6EL4uIIVXKDpSPtCuEVf15uW92sQUk2wkZLi', TRUE, '2025-12-17 14:57:37', NULL, '2026-11-30 09:27:32'),
+  (8, 'SHELTER_STAFF', 'Quezon City Animal Shelter', 'Bea Katrina Lopez', 'bea.lopez@ahrms.test', '$2y$10$LTFiJQovHTXRA0SXjsLQ9.nC14xxzveJgLLhPcPMODsz7ifbLrLhS', TRUE, '2025-12-30 14:58:33', NULL, '2026-11-23 14:36:59'),
+  (9, 'SHELTER_STAFF', 'Marikina Animal Care Center', 'Mark Anthony Flores', 'mark.flores@ahrms.test', '$2y$10$B26g0yOjAd3TKDDUEYMy7u/7yN8HnhASu6UpCK5mF/jTHUY8mJRgW', TRUE, '2025-12-30 16:33:51', '2026-01-20 08:45:33', '2026-11-15 17:14:49'),
+  (10, 'SHELTER_STAFF', 'Pasig Animal Welfare Center', 'Sheila Mae Cruz', 'sheila.cruz@ahrms.test', '$2y$10$Hxys0qC/GWxSlFJBGZ884.zSdZUmRz2ggjrGSigYnXZXl6QXdIKLS', TRUE, '2025-12-18 17:27:30', NULL, '2026-11-19 15:56:14'),
+  (11, 'SHELTER_STAFF', 'Manila Animal Rescue Center', 'Paolo Navarro', 'paolo.navarro@ahrms.test', '$2y$10$5unUQyLaFu305yRBzhXnPuM6OF.0uH.78ZnZyA.yb9HN.EWrIWEUG', TRUE, '2025-12-18 18:44:29', NULL, '2026-11-30 16:16:35'),
+  (12, 'SHELTER_STAFF', 'Taguig Animal Shelter', 'Kenneth Ortega', 'kenneth.ortega@ahrms.test', '$2y$10$GwXf558LaDHfo.jd2s/LC.TBFTFyE9RXWn5UXNt64gazTQuaq8M3O', FALSE, '2025-12-27 18:19:35', '2026-06-30 10:00:00', '2026-06-24 16:05:12'),
+  (13, 'REVIEWER', 'AHRMS Review Board', 'Atty. Leticia Granado', 'leticia.granado@ahrms.test', '$2y$10$J1E47QG9UbEMbEbF6aCfAeam1jknwnnvq348TPF4vwrdPNuvwbO7.', TRUE, '2025-12-19 18:56:38', NULL, '2026-11-29 16:59:31'),
+  (14, 'REVIEWER', 'AHRMS Review Board', 'Dr. Emmanuel Tolentino', 'emmanuel.tolentino@ahrms.test', '$2y$10$9iyup47siPkOtCM6g9tIAOQQEo5xDXSb0BeW.wCMLOprqHyQzohRC', TRUE, '2025-12-26 11:16:44', NULL, NULL);
+
+-- 2. offense_types (8)  [Hoarding intentionally has no incidents]
+INSERT INTO offense_types (offense_type_id, name, description, severity_level) VALUES
+  (1, 'Physical Abuse', 'Beating, kicking, stabbing or otherwise physically injuring an animal.', 5),
+  (2, 'Neglect', 'Failure to provide adequate food, water, shelter or veterinary care.', 3),
+  (3, 'Abandonment', 'Leaving an animal without care or means of survival, including dumping in public areas.', 3),
+  (4, 'Illegal Animal Trade', 'Buying, selling or transporting animals, including wildlife, without the required permits.', 4),
+  (5, 'Animal Fighting', 'Organizing, hosting or participating in fights between animals (e.g. cockfighting outside permitted venues, dog fights).', 5),
+  (6, 'Poisoning', 'Deliberately feeding or exposing an animal to poison or toxic substances.', 5),
+  (7, 'Illegal Slaughter', 'Killing animals for meat or sale outside licensed slaughterhouses or in violation of the law.', 4),
+  (8, 'Hoarding', 'Keeping an excessive number of animals without the ability to provide minimal care.', 2);
+
+-- 3. offenders (30)  [#29 is a possible duplicate of #1; #27-#30 have no incidents]
+INSERT INTO offenders (offender_id, first_name, middle_name, last_name, alias, birth_date, sex, address) VALUES
+  (1, 'Rogelio', 'Santos', 'Mercado', 'Roger', '1978-03-14', 'M', '106 Dahlia St., Brgy. Payatas, Quezon City'),
+  (2, 'Dennis', 'Alvarez', 'Padilla', 'Bong', '1985-07-22', 'M', '72 Sampaguita St., Paco, Manila'),
+  (3, 'Eduardo', 'Reyes', 'Magsaysay', 'Eddie', '1969-11-02', 'M', '41 Dahlia St., Brgy. Rosario, Pasig'),
+  (4, 'Marlon', 'Cruz', 'Villareal', NULL, '1990-05-30', 'M', '57 Del Pilar St., Brgy. Western Bicutan, Taguig'),
+  (5, 'Ernesto', 'Bautista', 'Salazar', 'Tisoy', '1974-01-19', 'M', '58 Mabini St., Brgy. Bagong Silang, Caloocan'),
+  (6, 'Gloria', 'Dimaculangan', 'Evangelista', NULL, '1966-09-08', 'F', '108 Dahlia St., Brgy. Bangkal, Makati'),
+  (7, 'Arnel', 'Domingo', 'Castillo', 'Jun-jun', '1988-12-11', 'M', '84 Bonifacio St., Brgy. Nangka, Marikina'),
+  (8, 'Josefina', 'Lacson', 'Ibarra', 'Pina', '1972-04-25', 'F', '48 Rizal Ave., Brgy. Commonwealth, Quezon City'),
+  (9, 'Renato', 'Gonzales', 'Tamayo', 'Nato', '1981-08-03', 'M', '96 Mangga St., Brgy. San Roque, Antipolo'),
+  (10, 'Cesar', 'Francisco', 'Delos Reyes', NULL, NULL, 'M', '58 Sampaguita St., Sampaloc, Manila'),
+  (11, 'Liza', 'Manalo', 'Pascual', 'Lizzy', '1987-06-29', 'F', '1 Dahlia St., Brgy. Sagad, Pasig'),
+  (12, 'Benjamin', 'Aguilar', 'Soriano', 'Benjo', '1963-10-05', 'M', '70 Rizal Ave., Brgy. Don Bosco, ParaÃ±aque'),
+  (13, 'Joselito', 'Ramos', 'Fernandez', 'Lito', '1979-03-27', 'M', '102 Narra St., Brgy. Commonwealth, Quezon City'),
+  (14, 'Norma', 'Torres', 'Cabrera', NULL, '1970-12-14', 'F', '16 Luna St., Brgy. Ususan, Taguig'),
+  (15, 'Alvin', 'Mendoza', 'Navarro', 'Alvs', '1995-09-21', 'M', '97 Del Pilar St., Brgy. Guadalupe Nuevo, Makati'),
+  (16, 'Teodoro', 'Villanueva', 'Zamora', 'Doro', '1958-05-09', NULL, '86 Acacia Lane, Brgy. Tumana, Marikina'),
+  (17, 'Jonathan', 'Pineda', 'Lim', 'JP', '1991-01-31', 'M', '1 Acacia Lane, Brgy. Sangandaan, Caloocan'),
+  (18, 'Rosalinda', 'Perez', 'Macaraeg', 'Linda', '1983-11-17', 'F', '75 Luna St., Malate, Manila'),
+  (19, 'Danilo', 'Ocampo', 'Espiritu', 'Dan', '1976-07-07', 'M', '89 Mabini St., Brgy. Sagad, Pasig'),
+  (20, 'Fernando', 'Legaspi', 'Robles', NULL, NULL, 'M', '29 Dahlia St., Brgy. Culiat, Quezon City'),
+  (21, 'Cristina', 'Valdez', 'Montemayor', 'Tina', '1992-08-26', 'F', '17 Luna St., Brgy. Western Bicutan, Taguig'),
+  (22, 'Samuel', 'De Guzman', 'Abad', 'Sam', '2001-10-10', 'M', '11 Mangga St., Brgy. Mayamot, Antipolo'),
+  (23, 'Virgilio', 'Hernandez', 'Quiambao', 'Gil', '1961-02-23', 'M', '21 Mabini St., Sta. Ana, Manila'),
+  (24, 'Kristoffer', 'Bernardo', 'Sy', 'Kris', '1998-06-15', 'M', '40 Del Pilar St., Brgy. San Antonio, Makati'),
+  (25, 'Imelda', 'Corpuz', 'Jacinto', NULL, '1975-12-02', 'F', '50 Mabini St., Brgy. Tumana, Marikina'),
+  (26, 'Rodel', 'Sarmiento', 'Tolentino', 'Dodong', '1986-03-08', 'M', '49 Sampaguita St., Brgy. 171, Caloocan'),
+  (27, 'Mylene', 'Aquino', 'Bustamante', 'Myle', '1994-05-19', 'F', '50 Rizal Ave., Brgy. Batasan Hills, Quezon City'),
+  (28, 'Harold', 'Flores', 'Guevarra', 'Harry', '2004-09-01', 'M', '107 Acacia Lane, Brgy. Don Bosco, ParaÃ±aque'),
+  (29, 'Rogelio', NULL, 'Mercado', NULL, '1978-03-14', 'M', '46 Sampaguita St., Brgy. 171, Caloocan'),
+  (30, 'Alex', 'Lazaro', 'Dumalagan', 'Lex', NULL, 'O', '66 Dahlia St., Brgy. Manggahan, Pasig');
+
+-- 4. incidents (60)
+INSERT INTO incidents (incident_id, incident_no, reported_by, offense_type_id, incident_date, location, description, status, created_at, updated_at) VALUES
+  (1, 'INC-2026-0001', 12, 5, '2026-01-10', 'Brgy. Signal Village, Taguig', 'Neighbors reported a gathering where caged animals, including a dog, were used for illegal fighting at Brgy. Signal Village, Taguig.', 'VERIFIED', '2026-01-13 18:56:07', '2026-02-08 20:56:07'),
+  (2, 'INC-2026-0002', 7, 2, '2026-01-11', 'Brgy. Guadalupe Nuevo, Makati', 'A dog was found chained outdoors without water or shelter for several days, according to neighbors.', 'DISMISSED', '2026-01-11 14:56:01', '2026-01-25 19:56:01'),
+  (3, 'INC-2026-0003', 7, 6, '2026-01-15', 'Brgy. Bangkal, Makati', 'A dog was rescued with symptoms of poisoning. No suspect has been identified.', 'VERIFIED', '2026-01-17 14:20:37', '2026-01-22 18:20:37'),
+  (4, 'INC-2026-0004', 6, 5, '2026-01-22', 'Brgy. Ususan, Taguig', 'Residents noticed repeated crowds and noise from a compound. A gamecock with scars consistent with fighting was recovered.', 'VERIFIED', '2026-01-23 17:07:07', '2026-01-29 18:07:07'),
+  (5, 'INC-2026-0005', 8, 1, '2026-02-04', 'Brgy. Novaliches Proper, Quezon City', 'Neighbors reported that a dog was repeatedly beaten with a stick by its keeper. Responders observed visible wounds on the animal.', 'VERIFIED', '2026-02-06 08:27:37', '2026-02-15 10:27:37'),
+  (6, 'INC-2026-0006', 9, 4, '2026-02-15', 'Brgy. Nangka, Marikina', 'Authorities intercepted a animal being sold online without the required permits. The seller was identified at Brgy. Nangka, Marikina.', 'CLOSED', '2026-02-16 10:11:34', '2026-03-09 15:11:34'),
+  (7, 'INC-2026-0007', 11, 5, '2026-02-16', 'Malate, Manila', 'Residents noticed repeated crowds and noise from a compound. A gamecock with scars consistent with fighting was recovered.', 'CLOSED', '2026-02-18 10:14:01', '2026-03-11 12:14:01'),
+  (8, 'INC-2026-0008', 10, 6, '2026-02-19', 'Brgy. Manggahan, Pasig', 'Multiple stray animals including a dog were found sick in the area. Poison-laced food was reported by residents.', 'CLOSED', '2026-02-20 18:37:05', '2026-03-23 22:37:05'),
+  (9, 'INC-2026-0009', 11, 1, '2026-02-20', 'Brgy. Sagad, Pasig', 'Passers-by recorded a person striking a cat with a metal rod. The footage was submitted to the barangay.', 'CLOSED', '2026-02-22 08:42:53', '2026-03-14 13:42:53'),
+  (10, 'INC-2026-0010', 10, 2, '2026-03-05', 'Brgy. Santolan, Pasig', 'A carabao was observed working in extreme heat without rest or water. The owner was advised and the case was logged.', 'CLOSED', '2026-03-06 14:45:23', '2026-04-09 18:45:23'),
+  (11, 'INC-2026-0011', 8, 7, '2026-03-06', 'Brgy. Manggahan, Pasig', 'Residents reported the slaughter of a goat in a backyard without any license. The meat was being sold to neighbors.', 'VERIFIED', '2026-03-09 18:29:35', '2026-04-08 21:29:35'),
+  (12, 'INC-2026-0012', 12, 1, '2026-03-17', 'Brgy. Pinagsama, Taguig', 'A resident reported hearing yelping at night. Upon inspection, a dog with bruises and open wounds was found tied in a yard.', 'CLOSED', '2026-03-20 10:31:57', '2026-04-09 12:31:57'),
+  (13, 'INC-2026-0013', 9, 1, '2026-03-19', 'Brgy. Tumana, Marikina', 'Neighbors reported that a cat was repeatedly beaten with a stick by its keeper. Responders observed visible wounds on the animal.', 'CLOSED', '2026-03-19 12:23:34', '2026-04-24 13:23:34'),
+  (14, 'INC-2026-0014', 4, 2, '2026-03-26', 'Brgy. Culiat, Quezon City', 'Complaint received about a carabao kept in a cramped, unsanitary enclosure with untreated skin infection.', 'VERIFIED', '2026-03-27 17:19:36', '2026-04-02 20:19:36'),
+  (15, 'INC-2026-0015', 11, 1, '2026-04-07', 'Brgy. Pio del Pilar, Makati', 'Neighbors reported that a dog was repeatedly beaten with a stick by its keeper. Responders observed visible wounds on the animal.', 'CLOSED', '2026-04-07 09:09:46', '2026-05-21 11:09:46'),
+  (16, 'INC-2026-0016', 7, 1, '2026-04-11', 'Brgy. Pio del Pilar, Makati', 'Complainant witnessed a person kicking and hitting a dog near Brgy. Pio del Pilar, Makati. The animal was taken in for examination.', 'VERIFIED', '2026-04-12 12:18:34', '2026-04-26 14:18:34'),
+  (17, 'INC-2026-0017', 9, 4, '2026-04-14', 'Brgy. Concepcion Uno, Marikina', 'A turtle was discovered during a routine inspection of a pet shop. The supplier could not present any documents.', 'VERIFIED', '2026-04-17 14:22:51', '2026-05-16 18:22:51'),
+  (18, 'INC-2026-0018', 11, 6, '2026-04-15', 'Paco, Manila', 'Multiple stray animals including a dog were found sick in the area. Poison-laced food was reported by residents.', 'CLOSED', '2026-04-16 10:01:56', '2026-05-13 14:01:56'),
+  (19, 'INC-2026-0019', 3, 6, '2026-04-20', 'Brgy. Holy Spirit, Quezon City', 'Multiple stray animals including a dog were found sick in the area. Poison-laced food was reported by residents.', 'VERIFIED', '2026-04-22 11:34:09', '2026-05-16 15:34:09'),
+  (20, 'INC-2026-0020', 5, 5, '2026-04-20', 'Brgy. Manggahan, Pasig', 'A complainant submitted photos of a scheduled fight involving a gamecock in a private property. Responders confirmed the activity.', 'DISMISSED', '2026-04-23 09:55:53', '2026-04-30 12:55:53'),
+  (21, 'INC-2026-0021', 12, 4, '2026-05-03', 'Brgy. Ususan, Taguig', 'Several wildlife animals including a parrot were found in cages at a roadside stall without documentation.', 'CLOSED', '2026-05-05 15:58:31', '2026-06-01 19:58:31'),
+  (22, 'INC-2026-0022', 6, 7, '2026-05-08', 'Brgy. Nangka, Marikina', 'A goat was confiscated from a vendor selling unlicensed meat.', 'DISMISSED', '2026-05-10 09:04:49', '2026-05-17 12:04:49'),
+  (23, 'INC-2026-0023', 7, 2, '2026-05-13', 'Tondo, Manila', 'A dog was found chained outdoors without water or shelter for several days, according to neighbors.', 'VERIFIED', '2026-05-15 14:32:35', '2026-05-30 16:32:35'),
+  (24, 'INC-2026-0024', 10, 7, '2026-05-18', 'Brgy. Santolan, Pasig', 'Residents reported the slaughter of a pig in a backyard without any license. The meat was being sold to neighbors.', 'VERIFIED', '2026-05-19 15:14:55', '2026-06-15 17:14:55'),
+  (25, 'INC-2026-0025', 9, 3, '2026-05-22', 'Brgy. San Antonio, Makati', 'A dog was found abandoned in a vacant lot after its owners moved out of the area.', 'VERIFIED', '2026-05-23 10:28:47', '2026-06-15 15:28:47'),
+  (26, 'INC-2026-0026', 5, 1, '2026-05-23', 'Brgy. Manggahan, Pasig', 'Passers-by recorded a person striking a cat with a metal rod. The footage was submitted to the barangay.', 'DISMISSED', '2026-05-23 13:17:53', '2026-06-11 15:17:53'),
+  (27, 'INC-2026-0027', 11, 5, '2026-06-02', 'Tondo, Manila', 'A complainant submitted photos of a scheduled fight involving a gamecock in a private property. Responders confirmed the activity.', 'VERIFIED', '2026-06-04 10:35:49', '2026-06-12 12:35:49'),
+  (28, 'INC-2026-0028', 12, 6, '2026-06-06', 'Brgy. Signal Village, Taguig', 'Multiple stray animals including a dog were found sick in the area. Poison-laced food was reported by residents.', 'VERIFIED', '2026-06-09 08:35:45', '2026-06-24 13:35:45'),
+  (29, 'INC-2026-0029', 8, 4, '2026-06-07', 'Brgy. Payatas, Quezon City', 'A monitor lizard was discovered during a routine inspection of a pet shop. The supplier could not present any documents.', 'CLOSED', '2026-06-08 14:22:41', '2026-07-19 14:22:41'),
+  (30, 'INC-2026-0030', 5, 1, '2026-06-21', 'Brgy. Sagad, Pasig', 'Complainant witnessed a person kicking and hitting a dog near Brgy. Sagad, Pasig. The animal was taken in for examination.', 'CLOSED', '2026-06-23 10:21:37', '2026-08-21 13:21:37'),
+  (31, 'INC-2026-0031', 10, 1, '2026-06-30', 'Brgy. Rosario, Pasig', 'Complainant witnessed a person kicking and hitting a cat near Brgy. Rosario, Pasig. The animal was taken in for examination.', 'VERIFIED', '2026-07-01 18:07:42', '2026-07-14 20:07:42'),
+  (32, 'INC-2026-0032', 6, 2, '2026-07-02', 'Brgy. Guadalupe Nuevo, Makati', 'Complaint received about a dog kept in a cramped, unsanitary enclosure with untreated skin infection.', 'VERIFIED', '2026-07-04 09:35:44', '2026-07-15 13:35:44'),
+  (33, 'INC-2026-0033', 4, 1, '2026-07-02', 'Tondo, Manila', 'Complainant witnessed a person kicking and hitting a pig near Tondo, Manila. The animal was taken in for examination.', 'VERIFIED', '2026-07-05 11:38:43', '2026-07-15 16:38:43'),
+  (34, 'INC-2026-0034', 4, 1, '2026-07-18', 'Binondo, Manila', 'A resident reported hearing yelping at night. Upon inspection, a cat with bruises and open wounds was found tied in a yard.', 'VERIFIED', '2026-07-19 09:01:17', '2026-08-06 09:01:17'),
+  (35, 'INC-2026-0035', 11, 7, '2026-07-21', 'Tondo, Manila', 'A goat was confiscated from a vendor selling unlicensed meat.', 'CLOSED', '2026-07-24 18:42:21', '2026-09-03 20:42:21'),
+  (36, 'INC-2026-0036', 10, 4, '2026-07-27', 'Brgy. Manggahan, Pasig', 'A tip led responders to a house keeping a parrot for sale. No transport or possession permits were presented.', 'CLOSED', '2026-07-29 08:41:31', '2026-08-26 08:41:31'),
+  (37, 'INC-2026-0037', 8, 4, '2026-07-30', 'Brgy. Payatas, Quezon City', 'A python was discovered during a routine inspection of a pet shop. The supplier could not present any documents.', 'VERIFIED', '2026-07-31 13:17:32', '2026-08-28 16:17:32'),
+  (38, 'INC-2026-0038', 6, 1, '2026-08-07', 'Brgy. Signal Village, Taguig', 'Passers-by recorded a person striking a dog with a metal rod. The footage was submitted to the barangay.', 'DISMISSED', '2026-08-07 18:42:32', '2026-08-29 20:42:32'),
+  (39, 'INC-2026-0039', 4, 3, '2026-08-15', 'Brgy. Guadalupe Nuevo, Makati', 'A cat was left behind in a vacated rented unit. The landlord reported the matter to the barangay.', 'VERIFIED', '2026-08-18 13:42:21', '2026-09-03 14:42:21'),
+  (40, 'INC-2026-0040', 11, 3, '2026-08-16', 'Paco, Manila', 'Residents reported a animal left inside a sealed box beside a public road. The animal was rescued by passers-by.', 'VERIFIED', '2026-08-19 18:06:59', '2026-09-12 19:06:59'),
+  (41, 'INC-2026-0041', 10, 3, '2026-08-21', 'Brgy. Bambang, Pasig', 'A dog was found abandoned in a vacant lot after its owners moved out of the area.', 'VERIFIED', '2026-08-22 16:13:50', '2026-09-04 21:13:50'),
+  (42, 'INC-2026-0042', 5, 2, '2026-08-25', 'Brgy. Manggahan, Pasig', 'A dog was observed working in extreme heat without rest or water. The owner was advised and the case was logged.', 'DISMISSED', '2026-08-27 18:25:34', '2026-09-20 23:25:34'),
+  (43, 'INC-2026-0043', 6, 6, '2026-08-28', 'Brgy. Pinagsama, Taguig', 'A cat was rescued with symptoms of poisoning. No suspect has been identified.', 'REPORTED', '2026-08-29 10:51:52', NULL),
+  (44, 'INC-2026-0044', 3, 6, '2026-09-01', 'Brgy. Holy Spirit, Quezon City', 'A pet cat died after eating bait thrown over a fence. The owner suspects a neighbor.', 'REPORTED', '2026-09-03 10:08:17', NULL),
+  (45, 'INC-2026-0045', 11, 2, '2026-09-05', 'Tondo, Manila', 'Responders found an emaciated dog left without food. The keeper admitted the animal had not been fed regularly.', 'REPORTED', '2026-09-08 10:11:44', NULL),
+  (46, 'INC-2026-0046', 3, 7, '2026-09-21', 'Brgy. Tumana, Marikina', 'A goat was confiscated from a vendor selling unlicensed meat.', 'REPORTED', '2026-09-24 18:39:31', NULL),
+  (47, 'INC-2026-0047', 11, 3, '2026-09-22', 'Brgy. Santolan, Pasig', 'A dog was dumped near a market. Witnesses described the vehicle and the person who left it.', 'REPORTED', '2026-09-24 16:05:29', NULL),
+  (48, 'INC-2026-0048', 9, 3, '2026-09-23', 'Brgy. Parang, Marikina', 'A dog was dumped near a market. Witnesses described the vehicle and the person who left it.', 'REPORTED', '2026-09-24 16:02:30', NULL),
+  (49, 'INC-2026-0049', 3, 2, '2026-09-29', 'Brgy. Holy Spirit, Quezon City', 'Responders found an emaciated dog left without food. The keeper admitted the animal had not been fed regularly.', 'REPORTED', '2026-10-01 13:48:01', NULL),
+  (50, 'INC-2026-0050', 5, 6, '2026-10-07', 'Brgy. Rosario, Pasig', 'A pet dog died after eating bait thrown over a fence. The owner suspects a neighbor.', 'REPORTED', '2026-10-10 18:27:12', NULL),
+  (51, 'INC-2026-0051', 5, 2, '2026-10-17', 'Brgy. Bambang, Pasig', 'A dog was found chained outdoors without water or shelter for several days, according to neighbors.', 'UNDER_INVESTIGATION', '2026-10-18 13:10:34', '2026-10-25 18:10:34'),
+  (52, 'INC-2026-0052', 10, 1, '2026-10-17', 'Brgy. Tumana, Marikina', 'Complainant witnessed a person kicking and hitting a cat near Brgy. Tumana, Marikina. The animal was taken in for examination.', 'UNDER_INVESTIGATION', '2026-10-19 18:47:28', '2026-10-28 22:47:28'),
+  (53, 'INC-2026-0053', 4, 2, '2026-10-26', 'Binondo, Manila', 'Complaint received about a animal kept in a cramped, unsanitary enclosure with untreated skin infection.', 'UNDER_INVESTIGATION', '2026-10-27 09:48:05', '2026-11-02 14:48:05'),
+  (54, 'INC-2026-0054', 5, 2, '2026-10-29', 'Brgy. Santolan, Pasig', 'Responders found an emaciated cat left without food. The keeper admitted the animal had not been fed regularly.', 'UNDER_INVESTIGATION', '2026-11-01 11:57:27', '2026-11-02 15:57:27'),
+  (55, 'INC-2026-0055', 7, 1, '2026-10-29', 'Brgy. Guadalupe Nuevo, Makati', 'Neighbors reported that a dog was repeatedly beaten with a stick by its keeper. Responders observed visible wounds on the animal.', 'UNDER_INVESTIGATION', '2026-11-01 08:30:33', '2026-11-09 10:30:33'),
+  (56, 'INC-2026-0056', 10, 7, '2026-11-05', 'Brgy. Commonwealth, Quezon City', 'A goat was confiscated from a vendor selling unlicensed meat.', 'UNDER_INVESTIGATION', '2026-11-06 13:29:24', '2026-11-16 18:29:24'),
+  (57, 'INC-2026-0057', 3, 3, '2026-11-06', 'Brgy. Parang, Marikina', 'Residents reported a rabbit left inside a sealed box beside a public road. The animal was rescued by passers-by.', 'UNDER_INVESTIGATION', '2026-11-08 18:05:29', '2026-11-16 20:05:29'),
+  (58, 'INC-2026-0058', 11, 3, '2026-11-06', 'Brgy. Holy Spirit, Quezon City', 'Residents reported a dog left inside a sealed box beside a public road. The animal was rescued by passers-by.', 'UNDER_INVESTIGATION', '2026-11-08 08:05:37', '2026-11-09 08:05:37'),
+  (59, 'INC-2026-0059', 10, 3, '2026-11-13', 'Brgy. Bambang, Pasig', 'Residents reported a dog left inside a sealed box beside a public road. The animal was rescued by passers-by.', 'UNDER_INVESTIGATION', '2026-11-16 17:30:34', '2026-11-17 18:30:34'),
+  (60, 'INC-2026-0060', 5, 2, '2026-11-22', 'Brgy. Bambang, Pasig', 'Complaint received about a cat kept in a cramped, unsanitary enclosure with untreated skin infection.', 'UNDER_INVESTIGATION', '2026-11-22 10:34:55', '2026-11-27 10:34:55');
+
+-- 5. incident_offenders (68)
+INSERT INTO incident_offenders (incident_offender_id, incident_id, offender_id, role, outcome) VALUES
+  (1, 1, 4, 'ALLEGED_OFFENDER', 'Pending prosecution'),
+  (2, 2, 7, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (3, 4, 22, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (4, 4, 17, 'ACCOMPLICE', 'Pending prosecution'),
+  (5, 5, 9, 'ALLEGED_OFFENDER', 'Amended after review'),
+  (6, 5, 14, 'ACCOMPLICE', 'Pending prosecution'),
+  (7, 6, 13, 'ALLEGED_OFFENDER', 'Fined'),
+  (8, 7, 17, 'ALLEGED_OFFENDER', 'Settled through mediation'),
+  (9, 9, 1, 'ALLEGED_OFFENDER', 'Settled through mediation'),
+  (10, 10, 8, 'ALLEGED_OFFENDER', 'Warning issued'),
+  (11, 11, 10, 'ALLEGED_OFFENDER', 'Fined'),
+  (12, 12, 3, 'ALLEGED_OFFENDER', 'Fined'),
+  (13, 12, 19, 'ACCOMPLICE', 'Cleared on appeal'),
+  (14, 13, 5, 'ALLEGED_OFFENDER', 'Fined'),
+  (15, 14, 1, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (16, 15, 2, 'ALLEGED_OFFENDER', 'Amended after review'),
+  (17, 15, 21, 'ACCOMPLICE', 'Fined'),
+  (18, 16, 1, 'ALLEGED_OFFENDER', 'Cleared on appeal'),
+  (19, 17, 1, 'ALLEGED_OFFENDER', 'Fined'),
+  (20, 17, 18, 'ACCOMPLICE', 'Pending prosecution'),
+  (21, 20, 2, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (22, 21, 6, 'ALLEGED_OFFENDER', 'Fined'),
+  (23, 22, 21, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (24, 23, 19, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (25, 24, 4, 'ALLEGED_OFFENDER', 'Fined'),
+  (26, 26, 13, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (27, 27, 14, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (28, 29, 8, 'ALLEGED_OFFENDER', 'Warning issued'),
+  (29, 30, 5, 'ALLEGED_OFFENDER', 'Convicted'),
+  (30, 30, 7, 'ACCOMPLICE', 'Fined'),
+  (31, 31, 14, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (32, 32, 3, 'ALLEGED_OFFENDER', 'Charges filed'),
+  (33, 33, 25, 'ALLEGED_OFFENDER', 'Warning issued'),
+  (34, 34, 10, 'ALLEGED_OFFENDER', 'Pending prosecution'),
+  (35, 35, 4, 'ALLEGED_OFFENDER', 'Cleared on appeal'),
+  (36, 35, 11, 'ACCOMPLICE', 'Settled through mediation'),
+  (37, 36, 24, 'ALLEGED_OFFENDER', 'Settled through mediation'),
+  (38, 37, 7, 'ALLEGED_OFFENDER', 'Pending prosecution'),
+  (39, 38, 1, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (40, 38, 21, 'ACCOMPLICE', 'Case dismissed - insufficient evidence'),
+  (41, 39, 11, 'ALLEGED_OFFENDER', 'Fined'),
+  (42, 40, 12, 'ALLEGED_OFFENDER', 'Fined'),
+  (43, 41, 6, 'ALLEGED_OFFENDER', 'Pending prosecution'),
+  (44, 42, 3, 'ALLEGED_OFFENDER', 'Case dismissed - insufficient evidence'),
+  (45, 43, 5, 'SUSPECT', NULL),
+  (46, 44, 2, 'SUSPECT', NULL),
+  (47, 45, 6, 'ALLEGED_OFFENDER', NULL),
+  (48, 45, 20, 'ACCOMPLICE', NULL),
+  (49, 46, 26, 'ALLEGED_OFFENDER', NULL),
+  (50, 47, 16, 'SUSPECT', NULL),
+  (51, 48, 2, 'ALLEGED_OFFENDER', NULL),
+  (52, 49, 3, 'SUSPECT', NULL),
+  (53, 50, 9, 'ALLEGED_OFFENDER', NULL),
+  (54, 50, 14, 'ACCOMPLICE', NULL),
+  (55, 51, 18, 'SUSPECT', 'Under investigation'),
+  (56, 52, 8, 'ALLEGED_OFFENDER', 'Under investigation'),
+  (57, 53, 20, 'ALLEGED_OFFENDER', NULL),
+  (58, 54, 7, 'SUSPECT', 'Under investigation'),
+  (59, 55, 15, 'SUSPECT', NULL),
+  (60, 55, 21, 'ACCOMPLICE', 'Under investigation'),
+  (61, 56, 16, 'SUSPECT', NULL),
+  (62, 56, 6, 'ACCOMPLICE', NULL),
+  (63, 57, 15, 'SUSPECT', 'Under investigation'),
+  (64, 57, 8, 'ACCOMPLICE', 'Under investigation'),
+  (65, 58, 23, 'SUSPECT', 'Under investigation'),
+  (66, 59, 12, 'SUSPECT', 'Under investigation'),
+  (67, 60, 11, 'ALLEGED_OFFENDER', NULL),
+  (68, 60, 8, 'ACCOMPLICE', 'Under investigation');
+
+-- 6. incident_animals (120)
+INSERT INTO incident_animals (incident_animal_id, incident_id, species, name, condition_outcome) VALUES
+  (1, 1, 'Dog', NULL, 'Deceased'),
+  (2, 1, 'Gamecock', 'Sagpro', 'Recovered - returned to rescuer'),
+  (3, 2, 'Dog', 'Spike', 'Returned to owner'),
+  (4, 2, 'Dog', 'Lucky', 'No injury found'),
+  (5, 2, 'Cat', 'Mimi', NULL),
+  (6, 3, 'Dog', 'Lucky', 'Rescued - shelter care'),
+  (7, 4, 'Gamecock', NULL, 'Recovered - returned to rescuer'),
+  (8, 4, 'Gamecock', NULL, 'Rescued - shelter care'),
+  (9, 4, 'Gamecock', 'Bulik', NULL),
+  (10, 4, 'Gamecock', 'Agila', 'Recovered - adopted'),
+  (11, 5, 'Dog', 'Whitey', 'Recovered - adopted'),
+  (12, 5, 'Cat', 'Oreo', 'Recovered - adopted'),
+  (13, 7, 'Gamecock', NULL, 'Recovered - returned to rescuer'),
+  (14, 7, 'Gamecock', NULL, 'Deceased'),
+  (15, 8, 'Dog', NULL, 'Recovered - adopted'),
+  (16, 8, 'Cat', NULL, NULL),
+  (17, 8, 'Dog', NULL, 'Deceased'),
+  (18, 9, 'Cat', 'Snowy', 'Recovered - adopted'),
+  (19, 9, 'Cat', 'Pusa', 'Recovered - returned to rescuer'),
+  (20, 10, 'Carabao', 'Kulas', 'Recovered - returned to rescuer'),
+  (21, 10, 'Dog', 'Kiko', 'Euthanized on veterinarian''s advice'),
+  (22, 11, 'Goat', 'Bining', 'Rescued - shelter care'),
+  (23, 11, 'Cat', 'Snowy', 'Recovered - returned to rescuer'),
+  (24, 12, 'Dog', 'Rocky', 'Recovered - adopted'),
+  (25, 12, 'Dog', 'Whitey', 'Euthanized on veterinarian''s advice'),
+  (26, 13, 'Cat', 'Mimi', 'Recovered - returned to rescuer'),
+  (27, 14, 'Carabao', 'Kulas', 'Recovered - returned to rescuer'),
+  (28, 15, 'Dog', 'Rocky', NULL),
+  (29, 15, 'Dog', 'Whitey', 'Deceased'),
+  (30, 16, 'Dog', 'Brownie', 'Deceased'),
+  (31, 17, 'Turtle', NULL, 'Turned over to wildlife authority'),
+  (32, 17, 'Monitor Lizard', NULL, 'Under veterinary observation'),
+  (33, 17, 'Long-tailed Macaque', NULL, 'Deceased'),
+  (34, 18, 'Dog', 'Choco', 'Euthanized on veterinarian''s advice'),
+  (35, 19, 'Dog', 'Choco', 'Under veterinary treatment'),
+  (36, 20, 'Gamecock', 'Bulik', 'Returned to owner'),
+  (37, 20, 'Gamecock', 'Sagpro', 'Returned to owner'),
+  (38, 21, 'Parrot', NULL, 'Deceased'),
+  (39, 21, 'Python', NULL, 'Under veterinary observation'),
+  (40, 21, 'Long-tailed Macaque', NULL, 'Under veterinary observation'),
+  (41, 21, 'Turtle', NULL, 'Deceased'),
+  (42, 22, 'Goat', 'Bining', 'No injury found'),
+  (43, 22, 'Goat', 'Bining', 'No injury found'),
+  (44, 22, 'Dog', 'Kiko', 'Healthy - no action needed'),
+  (45, 23, 'Dog', 'Brownie', 'Recovered - returned to rescuer'),
+  (46, 23, 'Dog', 'Kiko', 'Recovered - returned to rescuer'),
+  (47, 24, 'Pig', NULL, 'Recovered - returned to rescuer'),
+  (48, 24, 'Dog', 'Brownie', 'Euthanized on veterinarian''s advice'),
+  (49, 25, 'Dog', 'Rocky', 'Recovered - returned to rescuer'),
+  (50, 25, 'Cat', NULL, 'Euthanized on veterinarian''s advice'),
+  (51, 25, 'Cat', NULL, 'Euthanized on veterinarian''s advice'),
+  (52, 26, 'Cat', 'Mingming', 'Returned to owner'),
+  (53, 26, 'Dog', NULL, 'Returned to owner'),
+  (54, 27, 'Gamecock', 'Agila', 'Recovered - adopted'),
+  (55, 27, 'Gamecock', 'Talisik', 'Rescued - shelter care'),
+  (56, 28, 'Dog', 'Bantay', 'Recovered - adopted'),
+  (57, 29, 'Monitor Lizard', NULL, 'Released after rehabilitation'),
+  (58, 29, 'Python', NULL, 'Turned over to wildlife authority'),
+  (59, 30, 'Dog', 'Bantay', 'Deceased'),
+  (60, 30, 'Dog', 'Bella', 'Recovered - adopted'),
+  (61, 31, 'Cat', 'Mimi', 'Deceased'),
+  (62, 32, 'Dog', 'Lucky', 'Under veterinary treatment'),
+  (63, 33, 'Pig', NULL, 'Euthanized on veterinarian''s advice'),
+  (64, 34, 'Cat', 'Mingming', 'Recovered - returned to rescuer'),
+  (65, 34, 'Cat', 'Mimi', 'Recovered - adopted'),
+  (66, 35, 'Goat', NULL, 'Euthanized on veterinarian''s advice'),
+  (67, 35, 'Goat', 'Bining', 'Euthanized on veterinarian''s advice'),
+  (68, 36, 'Parrot', NULL, 'Under veterinary observation'),
+  (69, 36, 'Turtle', NULL, 'Released after rehabilitation'),
+  (70, 36, 'Monitor Lizard', NULL, 'Turned over to wildlife authority'),
+  (71, 37, 'Python', NULL, 'Turned over to wildlife authority'),
+  (72, 37, 'Long-tailed Macaque', NULL, 'Released after rehabilitation'),
+  (73, 37, 'Python', NULL, 'Released after rehabilitation'),
+  (74, 37, 'Turtle', NULL, 'Under veterinary observation'),
+  (75, 38, 'Dog', 'Tagpi', 'Returned to owner'),
+  (76, 38, 'Cat', NULL, 'No injury found'),
+  (77, 39, 'Cat', 'Pusa', 'Deceased'),
+  (78, 39, 'Dog', NULL, NULL),
+  (79, 39, 'Dog', 'Rocky', 'Deceased'),
+  (80, 41, 'Dog', 'Bella', 'Under veterinary treatment'),
+  (81, 41, 'Cat', NULL, 'Deceased'),
+  (82, 41, 'Rabbit', NULL, 'Under veterinary treatment'),
+  (83, 42, 'Dog', 'Bruno', 'Returned to owner'),
+  (84, 42, 'Horse', NULL, 'No injury found'),
+  (85, 42, 'Dog', 'Spike', 'Healthy - no action needed'),
+  (86, 43, 'Cat', 'Oreo', 'Under veterinary observation'),
+  (87, 43, 'Dog', NULL, 'Rescued - temporary shelter care'),
+  (88, 43, 'Dog', 'Whitey', NULL),
+  (89, 44, 'Cat', NULL, 'Rescued - temporary shelter care'),
+  (90, 44, 'Cat', 'Mingming', 'Under veterinary observation'),
+  (91, 45, 'Dog', NULL, 'Awaiting assessment'),
+  (92, 45, 'Horse', 'Kidlat', 'Awaiting assessment'),
+  (93, 46, 'Goat', NULL, 'Under veterinary observation'),
+  (94, 46, 'Dog', NULL, 'Under veterinary observation'),
+  (95, 46, 'Dog', 'Max', 'Rescued - temporary shelter care'),
+  (96, 47, 'Dog', 'Brownie', 'Awaiting assessment'),
+  (97, 47, 'Cat', NULL, 'Under veterinary observation'),
+  (98, 47, 'Dog', 'Coco', 'Awaiting assessment'),
+  (99, 48, 'Dog', NULL, 'Under veterinary observation'),
+  (100, 48, 'Dog', 'Coco', 'Rescued - temporary shelter care'),
+  (101, 49, 'Dog', 'Bruno', 'Under veterinary observation'),
+  (102, 50, 'Dog', NULL, 'Under veterinary observation'),
+  (103, 51, 'Dog', 'Tagpi', 'Under veterinary observation'),
+  (104, 52, 'Cat', 'Oreo', 'Under veterinary treatment'),
+  (105, 54, 'Cat', NULL, 'Rescued - shelter care'),
+  (106, 55, 'Dog', 'Choco', 'Rescued - shelter care'),
+  (107, 55, 'Pig', NULL, 'Under veterinary observation'),
+  (108, 56, 'Goat', NULL, 'Under veterinary treatment'),
+  (109, 56, 'Dog', NULL, 'Under veterinary observation'),
+  (110, 57, 'Rabbit', NULL, 'Under veterinary treatment'),
+  (111, 57, 'Dog', NULL, 'Under veterinary observation'),
+  (112, 57, 'Dog', 'Bella', NULL),
+  (113, 58, 'Dog', 'Rocky', 'Under veterinary treatment'),
+  (114, 58, 'Dog', 'Whitey', 'Under veterinary observation'),
+  (115, 59, 'Dog', NULL, NULL),
+  (116, 59, 'Cat', 'Mimi', 'Under veterinary observation'),
+  (117, 59, 'Cat', 'Kitkat', 'Under veterinary treatment'),
+  (118, 60, 'Cat', 'Mimi', 'Under veterinary observation'),
+  (119, 60, 'Cat', 'Oreo', 'Under veterinary treatment'),
+  (120, 60, 'Dog', 'Bruno', 'Rescued - shelter care');
+
+-- 7. evidence (106)
+INSERT INTO evidence (evidence_id, incident_id, uploaded_by, source_link, media_type, caption, uploaded_at) VALUES
+  (1, 1, 12, 'private/evidence/INC-2026-0001/EV-0001.jpg', 'image/jpeg', NULL, '2026-01-15 00:09:07'),
+  (2, 1, 12, 'private/evidence/INC-2026-0001/EV-0002.pdf', 'application/pdf', 'Witness affidavit (scanned)', '2026-01-15 22:59:07'),
+  (3, 3, 7, 'private/evidence/INC-2026-0003/EV-0003.pdf', 'application/pdf', 'Rescue and turnover form', '2026-01-18 11:44:37'),
+  (4, 3, 7, 'private/evidence/INC-2026-0003/EV-0004.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-01-19 17:38:37'),
+  (5, 5, 8, 'private/evidence/INC-2026-0005/EV-0005.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-02-06 14:23:37'),
+  (6, 5, 8, 'private/evidence/INC-2026-0005/EV-0006.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-02-08 14:01:37'),
+  (7, 6, 9, 'private/evidence/INC-2026-0006/EV-0007.pdf', 'application/pdf', 'Witness affidavit (scanned)', '2026-02-16 10:41:34'),
+  (8, 7, 5, 'private/evidence/INC-2026-0007/EV-0008.png', 'image/png', 'Scanned photo from the complainant', '2026-02-18 20:40:01'),
+  (9, 7, 11, 'private/evidence/INC-2026-0007/EV-0009.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-02-21 09:47:01'),
+  (10, 8, 7, 'private/evidence/INC-2026-0008/EV-0010.mp4', 'video/mp4', 'Phone video taken by a witness', '2026-02-23 01:47:05'),
+  (11, 9, 11, 'private/evidence/INC-2026-0009/EV-0011.png', 'image/png', 'Scanned photo from the complainant', '2026-02-24 17:08:53'),
+  (12, 10, 7, 'private/evidence/INC-2026-0010/EV-0012.jpg', 'image/jpeg', 'Scene photo at Brgy. Santolan, Pasig', '2026-03-09 05:50:23'),
+  (13, 10, 7, 'private/evidence/INC-2026-0010/EV-0013.jpg', 'image/jpeg', 'Scene photo at Brgy. Santolan, Pasig', '2026-03-09 06:11:23'),
+  (14, 11, 8, 'private/evidence/INC-2026-0011/EV-0014.jpg', 'image/jpeg', 'Scene photo at Brgy. Manggahan, Pasig', '2026-03-10 10:39:35'),
+  (15, 12, 12, 'private/evidence/INC-2026-0012/EV-0015.pdf', 'application/pdf', 'Rescue and turnover form', '2026-03-22 01:42:57'),
+  (16, 12, 12, 'private/evidence/INC-2026-0012/EV-0016.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-03-22 17:10:57'),
+  (17, 13, 9, 'private/evidence/INC-2026-0013/EV-0017.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-03-20 07:40:34'),
+  (18, 13, 9, 'private/evidence/INC-2026-0013/EV-0018.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-03-20 14:30:34'),
+  (19, 13, 6, 'private/evidence/INC-2026-0013/EV-0019.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-03-20 22:50:34'),
+  (20, 14, 4, 'private/evidence/INC-2026-0014/EV-0020.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-03-28 13:24:36'),
+  (21, 14, 4, 'private/evidence/INC-2026-0014/EV-0021.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-03-28 21:13:36'),
+  (22, 14, 4, 'private/evidence/INC-2026-0014/EV-0022.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-03-29 19:47:36'),
+  (23, 14, 3, 'private/evidence/INC-2026-0014/EV-0023.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-03-30 14:17:36'),
+  (24, 15, 6, 'private/evidence/INC-2026-0015/EV-0024.jpg', 'image/jpeg', NULL, '2026-04-07 20:23:46'),
+  (25, 15, 11, 'private/evidence/INC-2026-0015/EV-0025.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-04-08 06:13:46'),
+  (26, 15, 11, 'private/evidence/INC-2026-0015/EV-0026.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-04-10 02:35:46'),
+  (27, 16, 7, 'private/evidence/INC-2026-0016/EV-0027.pdf', 'application/pdf', 'Rescue and turnover form', '2026-04-15 12:35:34'),
+  (28, 17, 9, 'private/evidence/INC-2026-0017/EV-0028.jpg', 'image/jpeg', NULL, '2026-04-18 07:02:51'),
+  (29, 18, 11, 'private/evidence/INC-2026-0018/EV-0029.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-04-19 00:19:56'),
+  (30, 18, 6, 'private/evidence/INC-2026-0018/EV-0030.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-04-19 10:33:56'),
+  (31, 20, 5, 'private/evidence/INC-2026-0020/EV-0031.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-04-24 13:13:53'),
+  (32, 20, 3, 'private/evidence/INC-2026-0020/EV-0032.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-04-25 16:52:53'),
+  (33, 21, 12, 'private/evidence/INC-2026-0021/EV-0033.pdf', 'application/pdf', 'Rescue and turnover form', '2026-05-05 20:50:31'),
+  (34, 21, 3, 'private/evidence/INC-2026-0021/EV-0034.jpg', 'image/jpeg', NULL, '2026-05-07 05:21:31'),
+  (35, 23, 7, 'private/evidence/INC-2026-0023/EV-0035.pdf', 'application/pdf', 'Veterinary examination report', '2026-05-17 09:19:35'),
+  (36, 23, 7, 'private/evidence/INC-2026-0023/EV-0036.jpg', 'image/jpeg', 'Scene photo at Tondo, Manila', '2026-05-18 08:52:35'),
+  (37, 25, 6, 'private/evidence/INC-2026-0025/EV-0037.jpg', 'image/jpeg', 'Scene photo at Brgy. San Antonio, Makati', '2026-05-23 15:44:47'),
+  (38, 25, 3, 'private/evidence/INC-2026-0025/EV-0038.png', 'image/png', 'Screenshot of the online listing', '2026-05-24 13:19:47'),
+  (39, 27, 11, 'private/evidence/INC-2026-0027/EV-0039.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-06-06 06:20:49'),
+  (40, 27, 11, 'private/evidence/INC-2026-0027/EV-0040.pdf', 'application/pdf', 'Veterinary examination report', '2026-06-06 15:39:49'),
+  (41, 27, 11, 'private/evidence/INC-2026-0027/EV-0041.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-06-06 22:07:49'),
+  (42, 28, 12, 'private/evidence/INC-2026-0028/EV-0042.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-06-09 21:57:45'),
+  (43, 28, 12, 'private/evidence/INC-2026-0028/EV-0043.jpg', 'image/jpeg', 'Scene photo at Brgy. Signal Village, Taguig', '2026-06-10 02:23:45'),
+  (44, 29, 8, 'private/evidence/INC-2026-0029/EV-0044.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-06-08 19:16:41'),
+  (45, 30, 5, 'private/evidence/INC-2026-0030/EV-0045.pdf', 'application/pdf', 'Veterinary examination report', '2026-06-23 18:56:37'),
+  (46, 30, 5, 'private/evidence/INC-2026-0030/EV-0046.jpg', 'image/jpeg', 'Scene photo at Brgy. Sagad, Pasig', '2026-06-24 18:17:37'),
+  (47, 30, 5, 'private/evidence/INC-2026-0030/EV-0047.pdf', 'application/pdf', 'Barangay blotter copy', '2026-06-26 01:01:37'),
+  (48, 31, 10, 'private/evidence/INC-2026-0031/EV-0048.mp4', 'video/mp4', 'CCTV footage from a nearby establishment', '2026-07-04 02:43:42'),
+  (49, 32, 6, 'private/evidence/INC-2026-0032/EV-0049.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-07-05 21:44:44'),
+  (50, 33, 7, 'private/evidence/INC-2026-0033/EV-0050.jpg', 'image/jpeg', NULL, '2026-07-05 12:59:43'),
+  (51, 33, 4, 'private/evidence/INC-2026-0033/EV-0051.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-07-05 17:24:43'),
+  (52, 34, 6, 'private/evidence/INC-2026-0034/EV-0052.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-07-20 02:49:17'),
+  (53, 34, 4, 'private/evidence/INC-2026-0034/EV-0053.jpg', 'image/jpeg', NULL, '2026-07-21 16:05:17'),
+  (54, 35, 11, 'private/evidence/INC-2026-0035/EV-0054.mp4', 'video/mp4', 'Phone video taken by a witness', '2026-07-26 15:07:21'),
+  (55, 35, 11, 'private/evidence/INC-2026-0035/EV-0055.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-07-26 16:43:21'),
+  (56, 36, 10, 'private/evidence/INC-2026-0036/EV-0056.jpg', 'image/jpeg', 'Photo of the animal''s living area', '2026-07-29 19:40:31'),
+  (57, 36, 10, 'private/evidence/INC-2026-0036/EV-0057.png', 'image/png', 'Screenshot of the online listing', '2026-07-31 00:23:31'),
+  (58, 36, 10, 'private/evidence/INC-2026-0036/EV-0058.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-07-31 10:22:31'),
+  (59, 38, 6, 'private/evidence/INC-2026-0038/EV-0059.mp4', 'video/mp4', 'CCTV footage from a nearby establishment', '2026-08-10 05:10:32'),
+  (60, 39, 4, 'private/evidence/INC-2026-0039/EV-0060.mp4', 'video/mp4', 'Video recorded by the complainant', '2026-08-18 15:01:21'),
+  (61, 39, 7, 'private/evidence/INC-2026-0039/EV-0061.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-08-21 08:23:21'),
+  (62, 40, 11, 'private/evidence/INC-2026-0040/EV-0062.mp4', 'video/mp4', 'CCTV footage from a nearby establishment', '2026-08-20 00:04:59'),
+  (63, 40, 11, 'private/evidence/INC-2026-0040/EV-0063.jpg', 'image/jpeg', 'Close-up photo of the animal''s injuries', '2026-08-20 03:04:59'),
   (64, 40, 11, 'private/evidence/INC-2026-0040/EV-0064.mp4', 'video/mp4', 'CCTV footage from a nearby establishment', '2026-08-20 23:12:59'),
   (65, 40, 11, 'private/evidence/INC-2026-0040/EV-0065.jpg', 'image/jpeg', 'Photo of the animal upon rescue', '2026-08-21 16:23:59'),
   (66, 41, 10, 'private/evidence/INC-2026-0041/EV-0066.png', 'image/png', 'Screenshot of social media post', '2026-08-24 12:37:50'),
@@ -178,66 +447,339 @@ Kˆ
   (106, 60, 7, 'private/evidence/INC-2026-0060/EV-0106.jpg', 'image/jpeg', 'Scene photo at Brgy. Bambang, Pasig', '2026-11-23 14:37:55');
 
 -- 8. disputes (14)
-INSERT INTO disputes (dispute_id, incident_offender_id, submitted_by, reviewed_by, dispute_statusYªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíóM5N‹Z–‹­¦ëeŠw¬Ô°É•…Í½¸°É•Í½±ÕÑ¥½¸°ÍÕ‰µ¥ÑÑ•‘}…Ð°É•Ù¥•Ý•‘}…Ð¤Y1UL(€€ Ä°€Ä°€È°€ÄÐ°€I•©•Ñ•œ°€MÕ‰©•Ð‘¥ÍÁÕÑ•ÌÑ¡”¹…ÉÉ…Ñ¥Ù”…¹Í…åÌÑ¡”¥¹©ÕÉ¥•ÌÝ•É”™É½´…¸…¥‘•¹Ð¸œ°€ÁÁ•…°É•©•Ñ•ì¹¼¹•Ü•Ù¥‘•¹”Ý…ÌÁÉ½Ù¥‘•¸œ°€œÈÀÈØ´ÀÈ´ÈÀ€ÄÀèÌäèÔÄœ°€œÈÀÈØ´ÀÌ´ÀÐ€ÄÈèÐØèÐÀœ¤°(€€ È°€Ô°€Ì°€ÄÐ°€µ•¹‘•œ°€	…É…¹…ä•ÉÑ¥™¥…Ñ¥½¸ÍÕ‰µ¥ÑÑ•Í¡½Ý¥¹œÍÕ‰©•ÐÝ…Ì½ÕÐ½˜Ñ¡”¥Ñä½¸Ñ¡”É•Á½ÉÑ•‘…Ñ”¸œ°€I•½É…µ•¹‘•è¥¹¥‘•¹Ð‘•Ñ…¥±Ì½ÉÉ•Ñ•ì…ÍÍ½¥…Ñ¥½¸É•µ…¥¹Ì¸œ°€œÈÀÈØ´ÀÈ´ÈÈ€ÀàèÄàèÐÔœ°€œÈÀÈØ´ÀÌ´ÀØ€ÄÀèÄàèÔÌœ¤°(€€ Ì°€ÄÌ°€Ä°€ÄÌ°€UÁ¡•±œ°€MÕ‰©•Ð…ÍÍ•ÉÑÌÑ¡”•Ù¥‘•¹”Á¡½Ñ½ÌÝ•É”Ñ…­•¸…Ð„‘¥™™•É•¹Ð…‘‘É•ÍÌ¸œ°€ÁÁ•…°ÕÁ¡•±ìÍÕÁÁ½ÉÑ¥¹œ‘½Õµ•¹ÑÌ½¹™¥É´Ñ¡”ÍÕ‰©•ÐÝ…Ì•±Í•Ý¡•É”¸ÍÍ½¥…Ñ¥½¸±•…É•¸œ°€œÈÀÈØ´ÀÐ´ÄÌ€ÄØèÈÔèÐÜœ°€œÈÀÈØ´ÀÐ´ÈÌ€ÄÌèÔÄèÀàœ¤°(€€ Ð°€Äà°€È°€ÄÌ°€UÁ¡•±œ°€MÕ‰©•ÐÍÑ…Ñ•ÌÑ¡”…¹¥µ…°Ý…Ì…±É•…‘äÍ¥¬…¹É••¥Ù•Ù•Ñ•É¥¹…Éä…É”¸œ°€ÁÁ•…°ÕÁ¡•±ìÍÕÁÁ½ÉÑ¥¹œ‘½Õµ•¹ÑÌ½¹™¥É´Ñ¡”ÍÕ‰©•ÐÝ…Ì•±Í•Ý¡•É”¸ÍÍ½¥…Ñ¥½¸±•…É•¸œ°€œÈÀÈØ´ÀÔ´ÀÜ€ÄÈèÔÈèÀÜœ°€œÈÀÈØ´ÀÔ´Ää€ÀäèÌØèÀÄœ¤°(€€ Ô°€ÄØ°€Ä°€ÄÐ°€µ•¹‘•œ°€MÕ‰©•Ð‘¥ÍÁÕÑ•ÌÑ¡”¹…ÉÉ…Ñ¥Ù”…¹Í…åÌÑ¡”¥¹©ÕÉ¥•ÌÝ•É”™É½´…¸…¥‘•¹Ð¸œ°€I•½É…µ•¹‘•è¥¹¥‘•¹Ð‘•Ñ…¥±Ì½ÉÉ•Ñ•ì…ÍÍ½¥…Ñ¥½¸É•µ…¥¹Ì¸œ°€œÈÀÈØ´ÀÔ´ÈÐ€ÄÀèÄÄèÄÌœ°€œÈÀÈØ´ÀØ´ÀÈ€ÄÔèÔÀèÔÜœ¤°(€€ Ø°€ÈÐ°€Ì°€ÄÌ°€U¹‘•ÈI•Ù¥•Üœ°€MÕ‰©•ÐÍÑ…Ñ•ÌÑ¡”…¹¥µ…°‰•±½¹•Ñ¼„É•±…Ñ¥Ù”…¹Ý…Ì¹•Ù•ÈÕ¹‘•ÈÑ¡•¥È…É”¸œ°9U10°€œÈÀÈØ´ÀØ´ÀÐ€ÄÄèÀØèÈÐœ°9U10¤°(€€ Ü°€ÈÔ°€Ô°9U10°€MÕ‰µ¥ÑÑ•œ°€MÕ‰©•Ð±…¥µÌµ¥ÍÑ…­•¸¥‘•¹Ñ¥Ñä…¹ÍÕ‰µ¥ÑÑ•…¸…±¥‰¤ÍÑ…Ñ•µ•¹Ð¸œ°9U10°€œÈÀÈØ´ÀØ´ÈÀ€ÄÄèÄÔèÐÀœ°9U10¤°(€€ à°€ÌÌ°€Ì°9U10°€MÕ‰µ¥ÑÑ•œ°€	…É…¹…ä•ÉÑ¥™¥…Ñ¥½¸ÍÕ‰µ¥ÑÑ•Í¡½Ý¥¹œÍÕ‰©•ÐÝ…Ì½ÕÐ½˜Ñ¡”¥Ñä½¸Ñ¡”É•Á½ÉÑ•‘…Ñ”¸œ°9U10°€œÈÀÈØ´ÀÜ´ÈÈ€ÄÌèÌÔèÈÌœ°9U10¤°(€€ ä°€ÌÄ°€Ì°€ÄÌ°€U¹‘•ÈI•Ù¥•Üœ°€I•ÅÕ•ÍÐÑ¼½ÉÉ•ÐÑ¡”É•½É‘•É½±”ìÍÕ‰©•ÐÝ…Ì½¹±ä„‰åÍÑ…¹‘•È…ÐÑ¡”Í•¹”¸œ°9U10°€œÈÀÈØ´ÀÜ´ÈÌ€ÄàèÈØèÌÐœ°9U10¤°(€€ ÄÀ°€ÌÈ°€Ô°€ÄÌ°€U¹‘•ÈI•Ù¥•Üœ°€MÕ‰©•ÐÍÑ…Ñ•ÌÑ¡”…¹¥µ…°‰•±½¹•Ñ¼„É•±…Ñ¥Ù”…¹Ý…Ì¹•Ù•ÈÕ¹‘•ÈÑ¡•¥È…É”¸œ°9U10°€œÈÀÈØ´ÀÜ´ÈØ€ÀàèÀäèÄÄœ°9U10¤°(€€ ÄÄ°€ÌÔ°€Ì°€ÄÐ°€UÁ¡•±œ°€	…É…¹…ä•ÉÑ¥™¥…Ñ¥½¸ÍÕ‰µ¥ÑÑ•Í¡½Ý¥¹œÍÕ‰©•ÐÝ…Ì½ÕÐ½˜Ñ¡”¥Ñä½¸Ñ¡”É•Á½ÉÑ•‘…Ñ”¸œ°€ÁÁ•…°ÕÁ¡•±ìÍÕÁÁ½ÉÑ¥¹œ‘½Õµ•¹ÑÌ½¹™¥É´Ñ¡”ÍÕ‰©•ÐÝ…Ì•±Í•Ý¡•É”¸ÍÍ½¥…Ñ¥½¸±•…É•¸œ°€œÈÀÈØ´Àä´ÀÔ€ÄÌèÔÌèÄÀœ°€œÈÀÈØ´Àä´ÄÄ€ÀäèÄÜèÌÐœ¤°(€€ ÄÈ°€ÐÈ°€Ì°9U10°€MÕ‰µ¥ÑÑ•œ°€MÕ‰©•ÐÍÑ…Ñ•ÌÑ¡”…¹¥µ…°‰•±½¹•Ñ¼„É•±…Ñ¥Ù”…¹Ý…Ì¹•Ù•ÈÕ¹‘•ÈÑ¡•¥È…É”¸œ°9U10°€œÈÀÈØ´Àä´ÄÐ€ÄÔèÀÐèÐÄœ°9U10¤°(€€ ÄÌ°€ÐÄ°€Ð°€ÄÐ°€I•©•Ñ•œ°€MÕ‰©•Ð…ÍÍ•ÉÑÌÑ¡”•Ù¥‘•¹”Á¡½Ñ½ÌÝ•É”Ñ…­•¸…Ð„‘¥™™•É•¹Ð…‘‘É•ÍÌ¸œ°€ÁÁ•…°É•©•Ñ•ìÑ¡”•Ù¥‘•¹”½¸™¥±”ÍÕÁÁ½ÉÑÌÑ¡”Ù•É¥™¥•É•½É¸œ°€œÈÀÈØ´Àä´ÄÔ€ÄÌèÄàèÐÌœ°€œÈÀÈØ´Àä´ÈÈ€ÄÔèÈÜèÄÜœ¤°(€€ ÄÐ°€ÐÈ°€Ä°€ÄÐ°€I•©•Ñ•œ°€MÕ‰©•Ð…ÍÍ•ÉÑÌÑ¡”•Ù¥‘•¹”Á¡½Ñ½ÌÝ•É”Ñ…­•¸…Ð„‘¥™™•É•¹Ð…‘‘É•ÍÌ¸œ°€ÁÁ•…°É•©•Ñ•ì¹¼¹•Ü•Ù¥‘•¹”Ý…ÌÁÉ½Ù¥‘•¸œ°€œÈÀÈØ´Àä´Ää€ÀàèÄÜèÔÌœ°€œÈÀÈØ´Àä´ÈÐ€ÄÄèÌäèÄÐœ¤ì((´´€ä¸…Õ‘¥Ñ}±½Ì€ ÐÜÜ¤)%9MIP%9Q<…Õ‘¥Ñ}±½Ì€¡±½}¥°ÕÍ•É}¥°…Ñ¥½¸°•¹Ñ¥Ñå}ÑåÁ”°•¹Ñ¥Ñå}¥°±½•‘}…Ð°É•ÅÕ•ÍÑ}¥°‘•Ñ…¥±Í}©Í½¸¤Y1UL(€€ Ä°€Ü°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÈœ°€œÈÀÈØ´ÀÄ´ÄÄ€ÄÐèÔØèÀÄœ°€œÍ•…Ñ˜Ìå˜ÀÈÙ…”äàœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÀÈˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Éôœ¤°(€€ È°€ÄÈ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÄœ°€œÈÀÈØ´ÀÄ´ÄÌ€ÄàèÔØèÀÜœ°€œÉ…ŒÜÌÜÝˆÔääØÅˆœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÀÄˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Õôœ¤°(€€ Ì°€ÄÈ°€IQœ°€•Ù¥‘•¹”œ°€œÄœ°€œÈÀÈØ´ÀÄ´ÄÔ€ÀÀèÀäèÀÜœ°€œÅá•ˆäÀÑˆåÄÜÁ˜Àœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ä°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ Ð°€ÄÈ°€IQœ°€•Ù¥‘•¹”œ°€œÈœ°€œÈÀÈØ´ÀÄ´ÄÔ€ÈÈèÔäèÀÜœ°€•‰ˆÝ”äÔÁ”ÐÈÙˆàÄÀœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ä°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ Ô°€Ü°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÈœ°€œÈÀÈØ´ÀÄ´ÄØ€ÀàèÌØèÀÄœ°€œÙŒÐÔÙ‘•”àÔá”Ý•Œœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ Ø°€Ü°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÌœ°€œÈÀÈØ´ÀÄ´ÄÜ€ÄÐèÈÀèÌÜœ°€ˆÄÈÑˆäÜÐÅŒÕ‘˜äÌÀœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÀÌˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Ùôœ¤°(€€ Ü°€Ü°€IQœ°€•Ù¥‘•¹”œ°€œÌœ°€œÈÀÈØ´ÀÄ´Äà€ÄÄèÐÐèÌÜœ°€œØÑ”ÄÁ˜ÌÝ”ÀàÜá‰•Œœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ì°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ à°€Ü°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÌœ°€œÈÀÈØ´ÀÄ´Ää€ÀÜèÐÀèÌÜœ°€œÁ‰”ÈÈäÅ”ÀÔÀÀàÕˆœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ä°€Ü°€IQœ°€•Ù¥‘•¹”œ°€œÐœ°€œÈÀÈØ´ÀÄ´Ää€ÄÜèÌàèÌÜœ°€œÐÍ˜å”ääÈá”Ù˜ÈÄÀœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ì°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÄÀ°€ÄÀ°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÄœ°€œÈÀÈØ´ÀÄ´ÈÈ€ÀÄèÔØèÀÜœ°€œÔäØáÌäÍ‘ˆÕ˜Õ˜Ùœ°9U10¤°(€€ ÄÄ°€Ì°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÄœ°€œÈÀÈØ´ÀÄ´ÈÈ€ÄÄèÌØèÀÜœ°€œÙŒÝ„ÔÙ‰”äÅˆÁ•„ÕŒœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÄÈ°€Ô°€YI%dœ°€¥¹¥‘•¹ÑÌœ°€œÌœ°€œÈÀÈØ´ÀÄ´ÈÈ€ÄàèÈÀèÌÜœ°€œÁŒÈäÑ™ŒÌÜàåÅˆÜœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰YI%%‰ôœ¤°(€€ ÄÌ°€Ø°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÐœ°€œÈÀÈØ´ÀÄ´ÈÌ€ÄÜèÀÜèÀÜœ°€…„Õ„å•˜àÜÌÍ…‰™„œ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÀÐˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Õôœ¤°(€€ ÄÐ°€Ø°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÐœ°€œÈÀÈØ´ÀÄ´ÈÔ€ÄÜèÈÜèÀÜœ°€œØáˆäá…Ù˜äÔÔÁ˜ØÈœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÄÔ°€Ô°€%M5%MLœ°€¥¹¥‘•¹ÑÌœ°€œÈœ°€œÈÀÈØ´ÀÄ´ÈÔ€ÄäèÔØèÀÄœ°€œÔäÈÌÔÜØàÌÜÉ„Í•äœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰%M5%MM‰ôœ¤°(€€ ÄØ°€ÄÐ°€YI%dœ°€¥¹¥‘•¹ÑÌœ°€œÐœ°€œÈÀÈØ´ÀÄ´Èä€ÄàèÀÜèÀÜœ°€ˆäàÌÉ•ŒÄÄØÄá”Øá”œ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰YI%%‰ôœ¤°(€€ ÄÜ°€ÄÐ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÐœ°€œÈÀÈØ´ÀÈ´ÀÈ€ÄÄèÈàèÀÜœ°€ŒÝ…ŒØå™˜ØÙ™ŒäÑŒœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ Äà°€à°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔœ°€œÈÀÈØ´ÀÈ´ÀØ€ÀàèÈÜèÌÜœ°€œÝˆÄÑ‘ˆØäÍŒÈÙ…”Ñ˜œ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÀÔˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Åôœ¤°(€€ Ää°€à°€IQœ°€•Ù¥‘•¹”œ°€œÔœ°€œÈÀÈØ´ÀÈ´ÀØ€ÄÐèÈÌèÌÜœ°€œÔåˆÅˆÑ„äÐá„ÌäÑˆÌœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ô°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÈÀ°€à°€1=%8œ°€ÕÍ•ÉÌœ°€œàœ°€œÈÀÈØ´ÀÈ´ÀÜ€ÄÄèÔØèÀàœ°€œØÌäÕ˜ÜÕ˜ÌÁ˜ÄÐÁ”Àœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÈÄ°€Ô°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔœ°€œÈÀÈØ´ÀÈ´Àà€ÄÈèÈÜèÌÜœ°€œå˜ÜÈÐÙˆàÐÅ˜É‘…ˆÜœ°9U10¤°(€€ ÈÈ°€à°€IQœ°€•Ù¥‘•¹”œ°€œØœ°€œÈÀÈØ´ÀÈ´Àà€ÄÐèÀÄèÌÜœ°€œáÜÌÄá…ŒÔäÈÜÍ˜ÀÌœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ô°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÈÌ°€Ì°€YI%dœ°€¥¹¥‘•¹ÑÌœ°€œÄœ°€œÈÀÈØ´ÀÈ´Àà€ÈÀèÔØèÀÜœ°€œÙ™…ŒÁ…™„Ý„Õ˜ÙÈÐœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰YK4ÖÚ$z{-®éÜj×#bÓBÓ2c£#S£CrrÂvcC3#SCsf&3brÂw²&–æ6–FVçEööffVæFW%ö–B#¢7Òr’À¢ƒ#Â2Âud”UrrÂv–æ6–FVçG2rÂsrÂs##bÓBÓ2s£CS£#2rÂs“FSF3SFsS6#†rÂåTÄÂ’À¢ƒ#"ÂbÂtÄôt”ârÂwW6W'2rÂsbrÂs##bÓBÓBs£#3£3RrÂvVvV3&CC†&rrÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒ#2Â2Âud”UrrÂvF—7WFW2rÂs2rÂs##bÓBÓBƒ£#S£CrrÂscFScc#3FCc†#"rÂåTÄÂ’À¢ƒ#BÂÂud”UrrÂv–æ6–FVçG2rÂsBrÂs##bÓBÓB“£“£3brÂv6C3Sƒ3SSc&&SV2rÂåTÄÂ’À¢ƒ#RÂrÂt5$TDRrÂvWf–FVæ6RrÂs#rrÂs##bÓBÓR#£3S£3BrÂsvC3S6SVF&6ScbrÂw²&–æ6–FVçEö–B#¢bÂ&ÖVF–÷G—R#¢&Æ–6F–öâ÷Fb'Òr’À¢ƒ#bÂRÂtÄôt”ârÂwW6W'2rÂsRrÂs##bÓBÓRC£C£‚rÂsCcssssf&3“–#&RrÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒ#rÂbÂud”UrrÂvöffVæFW'2rÂs#BrÂs##bÓBÓb“£3s£’rÂvV†C“#–##–f3s"rÂw²'f–#¢'6V&6‚'Òr’À¢ƒ#‚ÂÂt5$TDRrÂv–æ6–FVçG2rÂs‚rÂs##bÓBÓb££SbrÂsƒsCS33“ƒ–3ƒsRrÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓ‚"Â&öffVç6U÷G—Uö–B#¢gÒr’À¢ƒ#’ÂrÂuUDDRrÂv–æ6–FVçG2rÂsbrÂs##bÓBÓrC£Sƒ£3BrÂsSS3s“S6Ffc†RrÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒ3Â’Ât5$TDRrÂv–æ6–FVçG2rÂsrrÂs##bÓBÓrC£##£SrÂs&cƒfV6C#ƒSƒfBrÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓr"Â&öffVç6U÷G—Uö–B#¢GÒr’À¢ƒ3Â’Ât5$TDRrÂvWf–FVæ6RrÂs#‚rÂs##bÓBÓ‚s£#£SrÂsC&FC“cF62rÂw²&–æ6–FVçEö–B#¢rÂ&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒ3"ÂÂt5$TDRrÂvWf–FVæ6RrÂs#’rÂs##bÓBÓ’£“£SbrÂsC3S3CFC#sƒ“†RrÂw²&–æ6–FVçEö–B#¢‚Â&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒ32ÂbÂt5$TDRrÂvWf–FVæ6RrÂs3rÂs##bÓBÓ’£33£SbrÂs†&###sS#v“#ƒc’rÂw²&–æ6–FVçEö–B#¢‚Â&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒ3BÂ2ÂtÄôt”ârÂwW6W'2rÂs2rÂs##bÓBÓ#S£S£#’rÂv3##vFCƒ#–Vƒ#rÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒ3RÂ2ÂuUDDRrÂv–æ6–FVçG2rÂsRrÂs##bÓBÓ#"£C“£CbrÂv#FSCFf3V6F632rÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒ3bÂ2Ât5$TDRrÂv–æ6–FVçG2rÂs’rÂs##bÓBÓ#"£3C£’rÂvf#Csf6V–&fRrÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓ’"Â&öffVç6U÷G—Uö–B#¢gÒr’À¢ƒ3rÂRÂt5$TDRrÂv–æ6–FVçG2rÂs#rÂs##bÓBÓ#2“£SS£S2rÂsƒƒScSVS“ƒ#Css&"rÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓ#"Â&öffVç6U÷G—Uö–B#¢WÒr’À¢ƒ3‚Â2ÂuUDDRrÂvF—7WFW2rÂs2rÂs##bÓBÓ#23£S£‚rÂvS“s“S3fC“rrÂw²&F—7WFU÷7FGW2#¢%W†VÆB'Òr’À¢ƒ3’ÂRÂt5$TDRrÂvWf–FVæ6RrÂs3rÂs##bÓBÓ#B3£3£S2rÂs“cƒ3f3ƒC3#6Vf"rÂw²&–æ6–FVçEö–B#¢#Â&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒCÂ2ÂuUDDRrÂv–æ6–FVçG2rÂs2rÂs##bÓBÓ#B3£#3£3BrÂvSVSSF6ccv3“ƒS2rÂw²'7FGW5ög&öÒ#¢%dU$”d”TB"Â'7FGW5÷Fò#¢$4Äõ4TB'Òr’À¢ƒCÂRÂuUDDRrÂv–æ6–FVçG2rÂs‚rÂs##bÓBÓ#R£#£SbrÂs&VcVcƒ#63Sf"rÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒC"Â2Ât5$TDRrÂvWf–FVæ6RrÂs3"rÂs##bÓBÓ#Rc£S#£S2rÂs“C3Sc–3†63ƒ3CrrÂw²&–æ6–FVçEö–B#¢#Â&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒC2ÂbÂuUDDRrÂv–æ6–FVçG2rÂs#rÂs##bÓBÓ#Rƒ£SS£S2rÂsS66Cf†S“&crrÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒCBÂBÂudU$”e’rÂv–æ6–FVçG2rÂsbrÂs##bÓBÓ#bC£ƒ£3BrÂsS363ƒsF&VcC#ƒrÂw²'7FGW5ög&öÒ#¢%TäDU%ô”ådU5D”tD”ôâ"Â'7FGW5÷Fò#¢%dU$”d”TB'Òr’À¢ƒCRÂÂud”UrrÂv–æ6–FVçG2rÂs#rÂs##bÓBÓ#bC£SS£S2rÂsCƒfSsCsf3ccss"rÂåTÄÂ’À¢ƒCbÂRÂuUDDRrÂv–æ6–FVçG2rÂsrrÂs##bÓBÓ#rs£C#£SrÂsƒ3cV&3svvC“†3BrÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒCrÂ2Âud”UrrÂv–æ6–FVçG2rÂs‚rÂs##bÓBÓ#’S££SbrÂsSf&f&f#Cc6SVS’rÂåTÄÂ’À¢ƒC‚ÂbÂuUDDRrÂv–æ6–FVçG2rÂs’rÂs##bÓBÓ3#£SC£’rÂvV6SC†CVV&V3“ƒ’rÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒC’Â2ÂtD•4Ô•52rÂv–æ6–FVçG2rÂs#rÂs##bÓBÓ3#£SS£S2rÂs&Sf##VF#3S–FrÂw²'7FGW5ög&öÒ#¢%TäDU%ô”ådU5D”tD”ôâ"Â'7FGW5÷Fò#¢$D•4Ô•54TB'Òr’À¢ƒSÂ’Âud”UrrÂv–æ6–FVçG2rÂsbrÂs##bÓRÓS£ƒ£3BrÂs†&f3&f363csFrÂåTÄÂ’À¢ƒSÂÂtÄôt”ârÂwW6W'2rÂsrÂs##bÓRÓ"“££’rÂv#v&6C#SƒcccFƒrÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒS"Â2ÂtÄôt”ârÂwW6W'2rÂs2rÂs##bÓRÓ23£s£3BrÂv6#F6V#“FCfV&"rÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒS2ÂBÂudU$”e’rÂv–æ6–FVçG2rÂs‚rÂs##bÓRÓB#£C£SbrÂs–3c6V#ƒV#3–CfSC"rÂw²'7FGW5ög&öÒ#¢%TäDU%ô”ådU5D”tD”ôâ"Â'7FGW5÷Fò#¢%dU$”d”TB'Òr’À¢ƒSBÂÂtÄôt”ârÂwW6W'2rÂsrÂs##bÓRÓBC£3C£rÂsCc#SVSs6f&c2rÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒSRÂRÂud”UrrÂvöffVæFW'2rÂsrrÂs##bÓRÓBc£Sc£rrÂv&3VfFSs6cCs"rÂw²'f–#¢'6V&6‚'Òr’À¢ƒSbÂ"Ât5$TDRrÂv–æ6–FVçG2rÂs#rÂs##bÓRÓRS£Sƒ£3rÂsƒ3SƒS#33CfFCbrÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓ#"Â&öffVç6U÷G—Uö–B#¢GÒr’À¢ƒSrÂ"Ât5$TDRrÂvWf–FVæ6RrÂs32rÂs##bÓRÓR#£S£3rÂs#66v3F6Sc‚rÂw²&–æ6–FVçEö–B#¢#Â&ÖVF–÷G—R#¢&Æ–6F–öâ÷Fb'Òr’À¢ƒS‚ÂbÂudU$”e’rÂv–æ6–FVçG2rÂsRrÂs##bÓRÓbƒ£#“£CbrÂs&Cc#6&fc†S#&S‚rÂw²'7FGW5ög&öÒ#¢%TäDU%ô”ådU5D”tD”ôâ"Â'7FGW5÷Fò#¢%dU$”d”TB'Òr’À¢ƒS’Â2Ât5$TDRrÂvWf–FVæ6RrÂs3BrÂs##bÓRÓrS£#£3rÂvcFfcCS#†#C3rÂw²&–æ6–FVçEö–B#¢#Â&ÖVF–÷G—R#¢&–ÖvRö§Vr'Òr’À¢ƒcÂ"Ât5$TDRrÂvF—7WFW2rÂsBrÂs##bÓRÓr#£S#£rrÂvF&C#†CƒccF3““’rÂw²&–æ6–FVçEööffVæFW%ö–B#¢‡Òr’À¢ƒcÂ’ÂtÄôt”ârÂwW6W'2rÂs’rÂs##bÓRÓrs£#£#’rÂv33S&c“cCƒvCSƒ3brÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒc"Â2Âud”UrrÂvF—7WFW2rÂsBrÂs##bÓRÓ‚C£S#£rrÂv3FC“†3s“cC“#†c"rÂåTÄÂ’À¢ƒc2Â"ÂtÄôt”ârÂwW6W'2rÂs"rÂs##bÓRÓ‚S£S£rrÂsFFcC33Sv3“v"rÂw²'&W7VÇB#¢'7V66W72'Òr’À¢ƒcBÂbÂt5$TDRrÂv–æ6–FVçG2rÂs#"rÂs##bÓRÓ“£C£C’rÂs3C†F#f#“SS66cbrÂw²&–æ6–FVçEöæò#¢$”ä2Ó##bÓ#""Â&öffVç6U÷G—Uö–B#¢wÒr’À¢ƒcRÂ’Âud”UrrÂv–æ6–FVçG2rÂs’rÂs##bÓRÓ“£3C£’rÂsv3Sc63FcSSƒ†BrÂåTÄÂ’À¢ƒcbÂ2ÂuUDDRrÂv–æ6–FVçG2rÂs#"rÂs##bÓRÓ"ƒ£C£C’rÂsVfV3&V6cfS3#&6"rÂw²'7FGW5ög&öÒ#¢%$Uõ%DTB"Â'7FGW5÷Fò#¢%TäDU%ô”ådU5D”tD”ôâ'Òr’À¢ƒcrÂRÂuUDDRrÂv–æ6–FVçG2rÂs‚rÂs##bÓRÓ2C££SbrÂvC3&3c“vCvF#&VC–"rÂw²'7FGW5ög&öÒ#¢%dU$”d”TB"Â'7FGW5÷Fò#¢$4Äõ4TB'Òr’À¢ƒc‚Â2Âud”UrrÂv–æ6–FVçG2rÂsrrÂs##bÓRÓ2c£##£SrÂsS3#33V3#CVCCRuš®x§‚ÚîÆ­yÚ.¶›­¢¸ Šv¥¶‰Ê.žß4ÓTèµ©hºÚn¶X§zÍK•S
-Kˆ
-MŽKL‹	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÌL‰Ë	ÌŒ‹LKLMMŽŒÉË	ÙM˜XÍŽŒÌ	Ë	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-MÌË	ÕTUIË	Ú[˜ÚY[ÉË	ÌŒIË	ÌŒ‹LKLMMÎŒNŒÌIË	ÌŒ™NNXÌ™IË	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-MÌKK	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÎIË	ÌŒ‹LKLMMÎŒÉË	ÌÌŽYŒØÌÙÙ™™Œ˜ÉË	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-MÌ‹LË	Õ’QUÉË	Ú[˜ÚY[ÉË	ÌŒIË	ÌŒ‹LKLMNNNŒÌIË	ÌŒÌ™L™ŒŽX˜ŒIË•S
-Kˆ
-MÌËK	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÍIË	ÌŒ‹LKLMHÎŽÉË	ÌÌLÌÎLMÎÌXÌ	Ë	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-MÍË	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	ÌŒÉË	ÌŒ‹LKLMHMŒÌŽŒÍIË	ÍÙ™Í™YYYNLYXIË	ÞÈš[˜ÚY[Û›ÈŽˆ’SËLŒ‹LŒÈ‹›Ù™™[œÙWÝ\WÚYŽˆŸIÊKˆ
-MÍKL	Õ’QUÉË	Ú[˜ÚY[ÉË	ÌŒ‰Ë	ÌŒ‹LKLMˆLŒIË	Ù˜LNŽMLL™LÌ	Ë•S
-Kˆ
-MÍ‹K	Õ‘T’Q–IË	Ú[˜ÚY[ÉË	ÌNIË	ÌŒ‹LKLMˆMNŒÍŒIË	ÍXMÌNMLÍÌÎMÙŒIË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆ‹œÝ]\×ÝÈŽˆ•‘T’Q’QQŸIÊKˆ
-MÍË‹	Õ‘T’Q–IË	Ú[˜ÚY[ÉË	ÌMÉË	ÌŒ‹LKLMˆNŒŒŽLIË	ÌÌØ™ÎMÍMYÍÍÌX‰Ë	ÞÈœÝ]\×Ùœ›ÛHŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆ‹œÝ]\×ÝÈŽˆ•‘T’Q’QQŸIÊKˆ
-MÎË	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÌÍIË	ÌŒ‹LKLMÈNŒNNŒÍIË	ÍYMYNLÙLXŽY‰Ë	ÞÈš[˜ÚY[ÚYŽˆŒË›YYXWÝ\HŽˆ˜\XØ][Û‹ÜˆŸIÊKˆ
-MÎKË	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÍÉË	ÌŒ‹LKLMÈLLŽŒL	Ë	ÎNY™XŒÎMÍÙMYÉË	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-NM	ÑTÓRTÔÉË	Ú[˜ÚY[ÉË	ÌŒ‰Ë	ÌŒ‹LKLMÈLŽŒIË	Ù˜˜ÎÙMMLYÍÉË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆ‹œÝ]\×ÝÈŽˆ‘TÓRTÔÑQŸIÊKˆ
-NKË	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÌÍ‰Ë	ÌŒ‹LKLNLŽŒÍIË	ÌÙ™NLÌLMYIË	ÞÈš[˜ÚY[ÚYŽˆŒË›YYXWÝ\HŽˆš[XYÙKÚœYÈŸIÊKˆ
-N‹LË	ÕTUIË	Ù\Ü]\ÉË	Í	Ë	ÌŒ‹LKLNHNŒÍŽŒIË	ÌYLLLMXÙÌÎIË	ÞÈ™\Ü]WÜÝ]\ÈŽˆ•\[ŸIÊKˆ
-NËL	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	Ì	Ë	ÌŒ‹LKLNHMNŒMMIË	ÌŽNML™™™™˜IË	ÞÈš[˜ÚY[Û›ÈŽˆ’SËLŒ‹L‹›Ù™™[œÙWÝ\WÚYŽˆßIÊKˆ
-N‹	ÕTUIË	Ú[˜ÚY[ÉË	ÌŒÉË	ÌŒ‹LKLŒMNŒLŽŒÍIË	ÌŒYÌŒMŒXLÍ	Ë	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-NKË	ÕTUIË	Ú[˜ÚY[ÉË	ÌMIË	ÌŒ‹LKLŒHLNŒN‰Ë	ÙNNXØÌYŽLLÙÙÌÌIË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•‘T’Q’QQ‹œÝ]\×ÝÈŽˆÓÔÑQŸIÊKˆ
-N‹	Õ’QUÉË	Ú[˜ÚY[ÉË	ÌN	Ë	ÌŒ‹LKLŒˆLÎŒNM‰Ë	ÎYLÌLÎMŒ˜LLN‰Ë•S
-Kˆ
-NËK	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	ÌIË	ÌŒ‹LKLŒÈLŒŽÉË	Ì˜ÌLŒ˜ÌMÎMMNÉË	ÞÈš[˜ÚY[Û›ÈŽˆ’SËLŒ‹LH‹›Ù™™[œÙWÝ\WÚYŽˆßIÊKˆ
-NË	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÌÉË	ÌŒ‹LKLŒÈLÎŒN	Ë	ØŒÌXØMLÌØÙLL	Ë	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-NKK	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	Ì‰Ë	ÌŒ‹LKLŒÈLÎŒMÎLÉË	ÌÌÎMMLÙŽX™XXXIË	ÞÈš[˜ÚY[Û›ÈŽˆ’SËLŒ‹Lˆ‹›Ù™™[œÙWÝ\WÚYŽˆ_IÊKˆ
-NL‹	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÌÍÉË	ÌŒ‹LKLŒÈMNÉË	ÙŒM™LNÍÎMÙLIË	ÞÈš[˜ÚY[ÚYŽˆK›YYXWÝ\HŽˆš[XYÙKÚœYÈŸIÊKˆ
-NLK	Õ‘T’Q–IË	Ú[˜ÚY[ÉË	ÌŒIË	ÌŒ‹LKLŒÈNŒÎŒÌIË	ÌMÍMŒŒ™™IË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆ‹œÝ]\×ÝÈŽˆ•‘T’Q’QQŸIÊKˆ
-NL‹K	ÐÔ‘PUIË	Ù\Ü]\ÉË	ÍIË	ÌŒ‹LKLLŒLNŒLÉË	Ì™ŒMŒÙ™LÍ˜™™™Ž	Ë	ÞÈš[˜ÚY[ÛÙ™™[™\—ÚYŽˆMŸIÊKˆ
-NLËË	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÌÎ	Ë	ÌŒ‹LKLLÎŒNNÉË	ØŽŽL˜ÎŒÌÌLIË	ÞÈš[˜ÚY[ÚYŽˆK›YYXWÝ\HŽˆš[XYÙKÜ™ÈŸIÊKˆ
-NMM	Õ’QUÉË	Ù\Ü]\ÉË	ÍIË	ÌŒ‹LKLHLŽŒLNŒLÉË	ÍM™LÌ™L	Ë•S
-Kˆ
-NMKM	Õ’QUÉË	Ú[˜ÚY[ÉË	Ì	Ë	ÌŒ‹LKLHŒNŒMMIË	ÌXÙÎŽÌ˜ÍÍÙ‰Ë•S
-Kˆ
-NM‹‹	ÓÑÒS‰Ë	Ý\Ù\œÉË	Ì‰Ë	ÌŒ‹LKLˆLNŒNŒÌIË	ÍYLÎNLYÙ	Ë	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-NMË‹	Õ’QUÉË	Ú[˜ÚY[ÉË	Ì	Ë	ÌŒ‹LKLˆNNŒMMIË	ÌXMXMMŽNÍXÍÙÉË•S
-Kˆ
-NNK	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÌIË	ÌŒ‹LKLŽLNŒÌÎŒÍ	Ë	ÙY˜ÌÍÙÎXÍÎMÌ˜ÉË	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-NNKË	ÕTUIË	Ú[˜ÚY[ÉË	Ì	Ë	ÌŒ‹LKLŽMNMMIË	ÍÙÌLL˜XY™LXÍÉË	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-ŒË	ÕTUIË	Ú[˜ÚY[ÉË	Ì‰Ë	ÌŒ‹LKLŽHŒNMÎLÉË	ÌY˜XYŒ˜XÙŒŽ	Ë	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-ŒK	Õ‘T’Q–IË	Ú[˜ÚY[ÉË	ÌŒÉË	ÌŒ‹LKLÌMŽŒÌŽŒÍIË	ØÍÙŽY™MÙŒ™ŒŒÍXÉË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆ‹œÝ]\×ÝÈŽˆ•‘T’Q’QQŸIÊKˆ
-Œ‹Ë	ÕTUIË	Ú[˜ÚY[ÉË	ÌIË	ÌŒ‹LKLÌHŒÉË	ÍÍ™LNŒÉË	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-ŒËK	Õ’QUÉË	ÛÙ™™[™\œÉË	ÌŒIË	ÌŒ‹L‹LHLÎŒŒŒMÉË	ÎMÙŒÌNXŽÉË	ÞÈšXHŽˆœÙX\˜ÚŸIÊKˆ
-ŒË	ÕTUIË	Ú[˜ÚY[ÉË	ÌŒIË	ÌŒ‹L‹LHNNNŒÌIË	ÙŒLÍÌMØŽXÎXLŽMÉË	ÞÈœÝ]\×Ùœ›ÛHŽˆ•‘T’Q’QQ‹œÝ]\×ÝÈŽˆÓÔÑQŸIÊKˆ
-ŒKM	ÕTUIË	Ù\Ü]\ÉË	ÍIË	ÌŒ‹L‹LˆMNLMÉË	ØŽMY˜MNLXMMÍØŽIË	ÞÈ™\Ü]WÜÝ]\ÈŽˆ[Y[™YŸIÊKˆ
-Œ‹M	Õ’QUÉË	ÛÙ™™[™\œÉË	ÌL	Ë	ÌŒ‹L‹LÈNŒLNŒIË	ÍÎØMÍNŽ™‰Ë	ÞÈšXHŽˆœÙX\˜ÚŸIÊKˆ
-ŒËLK	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	ÌÉË	ÌŒ‹L‹LLŒÍNIË	ØÍÍ˜MØMÍÍ‰Ë	ÞÈš[˜ÚY[Û›ÈŽˆ’SËLŒ‹LÈ‹›Ù™™[œÙWÝ\WÚYŽˆ_IÊKˆ
-ŒË	ÐÔ‘PUIË	Ù\Ü]\ÉË	Í‰Ë	ÌŒ‹L‹LLNŒŽŒ	Ë	ØÎŒNYŒLMNL	Ë	ÞÈš[˜ÚY[ÛÙ™™[™\—ÚYŽˆIÊKˆ
-ŒKK	ÓÑÒS‰Ë	Ý\Ù\œÉË	ÎIË	ÌŒ‹L‹LLŽŒNŒÌIË	ØXMŒÍÍŒÎYLÎM	Ë	ÞÈœ™\Ý[ŽˆœÝXØÙ\ÜÈŸIÊKˆ
-ŒLLË	Õ’QUÉË	Ù\Ü]\ÉË	Í‰Ë	ÌŒ‹L‹LHLÎŒŽŒ	Ë	ØLMLÎYXÙMŒLÌLŒMY‰Ë•S
-Kˆ
-ŒLKLK	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÌÎIË	ÌŒ‹L‹LˆŽŒŒIË	ÎMÌØMŒŽ˜ÙYMYIË	ÞÈš[˜ÚY[ÚYŽˆË›YYXWÝ\HŽˆš[XYÙKÚœYÈŸIÊKˆ
-ŒL‹LK	ÐÔ‘PUIË	Ù]šY[˜ÙIË	Í	Ë	ÌŒ‹L‹LˆMNŒÎNIË	ÙŽYŽ™L˜ŒLMÙ	Ë	ÞÈš[˜ÚY[ÚYŽˆË›YYXWÝ\HŽˆ˜\XØ][Û‹ÜˆŸIÊKˆ
-ŒLËL	Õ’QUÉË	Ú[˜ÚY[ÉË	Ì‰Ë	ÌŒ‹L‹LˆNNŒMÎLÉË	ÙM™ÙŒY˜L˜LMÉË•S
-Kˆ
-ŒMLK	ÐÔ‘PUIË	Ù]šY[˜ÙIË	ÍIË	ÌŒ‹L‹LˆŒŽŒÎIË	ÌYMŽŒLÌÎÉË	ÞÈš[˜ÚY[ÚYŽˆË›YYXWÝ\HŽˆšY[ËÛ\ŸIÊKˆ
-ŒMKK	ÕTUIË	Ú[˜ÚY[ÉË	ÌÉË	ÌŒ‹L‹LÈÎŒMNIË	ÌÌ˜ÌNL˜ÙŒØÌÙLIË	ÞÈœÝ]\×Ùœ›ÛHŽˆ”‘TÔ•Q‹œÝ]\×ÝÈŽˆ•S‘T—ÒS•‘TÕQÐUSÓˆŸIÊKˆ
-ŒM‹	Õ’QUÉË	Ú[˜ÚY[ÉË	ÌŒ‰Ë	ÌŒ‹L‹LLNŒIË	Ì˜ÌLMÍŒÍM™MÍMN	Ë•S
-Kˆ
-ŒMË	ÐÔ‘PUIË	Ú[˜ÚY[ÉË	ÌŽIË	ÌŒ‹L‹LMŒŒŽIË	Ì™YÌŒØŽLMLŒØ‰Ë	ÞÈš[˜ÚY[Û›ÈŽˆ’SøÓMm¢G§²ÚîÆ­yÔ7', NULL),
+INSERT INTO disputes (dispute_id, incident_offender_id, submitted_by, reviewed_by, dispute_status, reason, resolution, submitted_at, reviewed_at) VALUES
+  (1, 1, 2, 14, 'Rejected', 'Subject disputes the narrative and says the injuries were from an accident.', 'Appeal rejected; no new evidence was provided.', '2026-02-20 10:39:51', '2026-03-04 12:46:40'),
+  (2, 5, 3, 14, 'Amended', 'Barangay certification submitted showing subject was out of the city on the reported date.', 'Record amended: incident details corrected; association remains.', '2026-02-22 08:18:45', '2026-03-06 10:18:53'),
+  (3, 13, 1, 13, 'Upheld', 'Subject asserts the evidence photos were taken at a different address.', 'Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.', '2026-04-13 16:25:47', '2026-04-23 13:51:08'),
+  (4, 18, 2, 13, 'Upheld', 'Subject states the animal was already sick and received veterinary care.', 'Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.', '2026-05-07 12:52:07', '2026-05-19 09:36:01'),
+  (5, 16, 1, 14, 'Amended', 'Subject disputes the narrative and says the injuries were from an accident.', 'Record amended: incident details corrected; association remains.', '2026-05-24 10:11:13', '2026-06-02 15:50:57'),
+  (6, 24, 3, 13, 'Under Review', 'Subject states the animal belonged to a relative and was never under their care.', NULL, '2026-06-04 11:06:24', NULL),
+  (7, 25, 5, NULL, 'Submitted', 'Subject claims mistaken identity and submitted an alibi statement.', NULL, '2026-06-20 11:15:40', NULL),
+  (8, 33, 3, NULL, 'Submitted', 'Barangay certification submitted showing subject was out of the city on the reported date.', NULL, '2026-07-22 13:35:23', NULL),
+  (9, 31, 3, 13, 'Under Review', 'Request to correct the recorded role; subject was only a bystander at the scene.', NULL, '2026-07-23 18:26:34', NULL),
+  (10, 32, 5, 13, 'Under Review', 'Subject states the animal belonged to a relative and was never under their care.', NULL, '2026-07-26 08:09:11', NULL),
+  (11, 35, 3, 14, 'Upheld', 'Barangay certification submitted showing subject was out of the city on the reported date.', 'Appeal upheld; supporting documents confirm the subject was elsewhere. Association cleared.', '2026-09-05 13:53:10', '2026-09-11 09:17:34'),
+  (12, 42, 3, NULL, 'Submitted', 'Subject states the animal belonged to a relative and was never under their care.', NULL, '2026-09-14 15:04:41', NULL),
+  (13, 41, 4, 14, 'Rejected', 'Subject asserts the evidence photos were taken at a different address.', 'Appeal rejected; the evidence on file supports the verified record.', '2026-09-15 13:18:43', '2026-09-22 15:27:17'),
+  (14, 42, 1, 14, 'Rejected', 'Subject asserts the evidence photos were taken at a different address.', 'Appeal rejected; no new evidence was provided.', '2026-09-19 08:17:53', '2026-09-24 11:39:14');
+
+-- 9. audit_logs (477)
+INSERT INTO audit_logs (log_id, user_id, action, entity_type, entity_id, logged_at, request_id, details_json) VALUES
+  (1, 7, 'CREATE', 'incidents', '2', '2026-01-11 14:56:01', '3ead4f39f026ae98', '{"incident_no": "INC-2026-0002", "offense_type_id": 2}'),
+  (2, 12, 'CREATE', 'incidents', '1', '2026-01-13 18:56:07', '2ac7377b59961ccb', '{"incident_no": "INC-2026-0001", "offense_type_id": 5}'),
+  (3, 12, 'CREATE', 'evidence', '1', '2026-01-15 00:09:07', '1d8eb904b9d170f0', '{"incident_id": 1, "media_type": "image/jpeg"}'),
+  (4, 12, 'CREATE', 'evidence', '2', '2026-01-15 22:59:07', 'ebb7e950e426b810', '{"incident_id": 1, "media_type": "application/pdf"}'),
+  (5, 7, 'UPDATE', 'incidents', '2', '2026-01-16 08:36:01', '6c456dcee858e7ec', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (6, 7, 'CREATE', 'incidents', '3', '2026-01-17 14:20:37', 'b124b9741c5df930', '{"incident_no": "INC-2026-0003", "offense_type_id": 6}'),
+  (7, 7, 'CREATE', 'evidence', '3', '2026-01-18 11:44:37', '64e10f37e0878bec', '{"incident_id": 3, "media_type": "application/pdf"}'),
+  (8, 7, 'UPDATE', 'incidents', '3', '2026-01-19 07:40:37', '0be2291ce050085b', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (9, 7, 'CREATE', 'evidence', '4', '2026-01-19 17:38:37', '43f9e9928ce6f210', '{"incident_id": 3, "media_type": "image/jpeg"}'),
+  (10, 10, 'VIEW', 'incidents', '1', '2026-01-22 01:56:07', '5968d393db5f5f6d', NULL),
+  (11, 3, 'UPDATE', 'incidents', '1', '2026-01-22 11:36:07', '6c7a56be91b0ea5c', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (12, 5, 'VERIFY', 'incidents', '3', '2026-01-22 18:20:37', '0c294fc3789cd1b7', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (13, 6, 'CREATE', 'incidents', '4', '2026-01-23 17:07:07', 'caa5a9ef8733abfa', '{"incident_no": "INC-2026-0004", "offense_type_id": 5}'),
+  (14, 6, 'UPDATE', 'incidents', '4', '2026-01-25 17:27:07', '68b98ad6f9550f62', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (15, 5, 'DISMISS', 'incidents', '2', '2026-01-25 19:56:01', '59235768372a3ed9', '{"status_from": "UNDER_INVESTIGATION", "status_to": "DISMISSED"}'),
+  (16, 14, 'VERIFY', 'incidents', '4', '2026-01-29 18:07:07', 'b9832ec11618e68e', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (17, 14, 'LOGIN', 'users', '14', '2026-02-02 11:28:07', 'c7cac69ff66fc94c', '{"result": "success"}'),
+  (18, 8, 'CREATE', 'incidents', '5', '2026-02-06 08:27:37', '7b14db693c26ae4f', '{"incident_no": "INC-2026-0005", "offense_type_id": 1}'),
+  (19, 8, 'CREATE', 'evidence', '5', '2026-02-06 14:23:37', '59b1b4a948a394b3', '{"incident_id": 5, "media_type": "image/jpeg"}'),
+  (20, 8, 'LOGIN', 'users', '8', '2026-02-07 11:56:08', '6395f75f30f140e0', '{"result": "success"}'),
+  (21, 5, 'VIEW', 'incidents', '5', '2026-02-08 12:27:37', '9f7246b841f2dab7', NULL),
+  (22, 8, 'CREATE', 'evidence', '6', '2026-02-08 14:01:37', '8d7318ac59273f03', '{"incident_id": 5, "media_type": "image/jpeg"}'),
+  (23, 3, 'VERIFY', 'incidents', '1', '2026-02-08 20:56:07', '6fac0afa7a5f6d24', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (24, 14, 'VIEW', 'offenders', '13', '2026-02-09 08:45:41', 'd18cc0351da1c76a', '{"via": "search"}'),
+  (25, 5, 'UPDATE', 'incidents', '5', '2026-02-09 09:07:37', '40b2174c0b57f8ab', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (26, 5, 'VIEW', 'offenders', '5', '2026-02-10 10:43:02', '888309856bbd6bde', '{"via": "search"}'),
+  (27, 1, 'LOGIN', 'users', '1', '2026-02-15 08:19:52', '53a25662628a4b4f', '{"result": "success"}'),
+  (28, 14, 'VERIFY', 'incidents', '5', '2026-02-15 10:27:37', 'ab1ca59a990b7d85', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (29, 7, 'LOGIN', 'users', '7', '2026-02-15 14:02:38', '394a47e0187d8150', '{"result": "success"}'),
+  (30, 9, 'CREATE', 'incidents', '6', '2026-02-16 10:11:34', '7cea0d73933299e0', '{"incident_no": "INC-2026-0006", "offense_type_id": 4}'),
+  (31, 9, 'CREATE', 'evidence', '7', '2026-02-16 10:41:34', 'f019f028a02a6f50', '{"incident_id": 6, "media_type": "application/pdf"}'),
+  (32, 5, 'LOGIN', 'users', '5', '2026-02-17 07:36:03', '62536f4b89aace3d', '{"result": "success"}'),
+  (33, 11, 'CREATE', 'incidents', '7', '2026-02-18 10:14:01', 'b36b23e363b262ee', '{"incident_no": "INC-2026-0007", "offense_type_id": 5}'),
+  (34, 5, 'CREATE', 'evidence', '8', '2026-02-18 20:40:01', 'e1495c93b2119de3', '{"incident_id": 7, "media_type": "image/png"}'),
+  (35, 2, 'CREATE', 'disputes', '1', '2026-02-20 10:39:51', '6d62ab9027b3f145', '{"incident_offender_id": 1}'),
+  (36, 10, 'CREATE', 'incidents', '8', '2026-02-20 18:37:05', '06f304eea52c1eb3', '{"incident_no": "INC-2026-0008", "offense_type_id": 6}'),
+  (37, 13, 'LOGIN', 'users', '13', '2026-02-20 20:38:13', 'bed23f56cf6a1a73', '{"result": "success"}'),
+  (38, 11, 'CREATE', 'evidence', '9', '2026-02-21 09:47:01', 'a23a3dda41597ecc', '{"incident_id": 7, "media_type": "image/jpeg"}'),
+  (39, 14, 'VIEW', 'disputes', '1', '2026-02-21 12:39:51', 'bbe4a64e448e62a3', NULL),
+  (40, 3, 'CREATE', 'disputes', '2', '2026-02-22 08:18:45', '8fc25541a1953d0c', '{"incident_offender_id": 5}'),
+  (41, 11, 'CREATE', 'incidents', '9', '2026-02-22 08:42:53', '437bb90dbd99a397', '{"incident_no": "INC-2026-0009", "offense_type_id": 1}'),
+  (42, 7, 'CREATE', 'evidence', '10', '2026-02-23 01:47:05', '9fae0713117a913d', '{"incident_id": 8, "media_type": "video/mp4"}'),
+  (43, 14, 'VIEW', 'disputes', '2', '2026-02-23 10:18:45', '85c2618f1da5b96c', NULL),
+  (44, 7, 'UPDATE', 'incidents', '6', '2026-02-23 11:51:34', '65a507bc1b2b844e', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (45, 14, 'VIEW', 'incidents', '9', '2026-02-23 14:42:53', '13323337449845ca', NULL),
+  (46, 11, 'CREATE', 'evidence', '11', '2026-02-24 17:08:53', '7d0df5215492100c', '{"incident_id": 9, "media_type": "image/png"}'),
+  (47, 4, 'UPDATE', 'incidents', '7', '2026-02-25 10:54:01', '911edff14991714e', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (48, 9, 'LOGIN', 'users', '9', '2026-02-27 19:19:16', '1846012664faaad9', '{"result": "success"}'),
+  (49, 7, 'UPDATE', 'incidents', '9', '2026-03-01 02:22:53', 'd7e5d67fac7963fe', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (50, 4, 'VERIFY', 'incidents', '6', '2026-03-02 13:31:34', 'a9118537f492fab7', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (51, 6, 'UPDATE', 'incidents', '8', '2026-03-03 03:57:05', 'e3e9d8798d5c7f0b', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (52, 4, 'VERIFY', 'incidents', '7', '2026-03-04 11:34:01', 'a96a11111d63a36f', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (53, 14, 'UPDATE', 'disputes', '1', '2026-03-04 12:46:40', '099a27cc44a36440', '{"dispute_status": "Rejected"}'),
+  (54, 10, 'LOGIN', 'users', '10', '2026-03-04 20:32:52', '3c2693a1d393180d', '{"result": "success"}'),
+  (55, 9, 'VIEW', 'incidents', '6', '2026-03-05 14:11:34', '3bfd73cd190149cb', NULL),
+  (56, 14, 'UPDATE', 'disputes', '2', '2026-03-06 10:18:53', '9a18f6cb6c728a2e', '{"dispute_status": "Amended"}'),
+  (57, 10, 'CREATE', 'incidents', '10', '2026-03-06 14:45:23', 'e498ba26ce0b8550', '{"incident_no": "INC-2026-0010", "offense_type_id": 2}'),
+  (58, 4, 'VERIFY', 'incidents', '9', '2026-03-07 20:02:53', 'a93457058c005879', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (59, 9, 'VIEW', 'incidents', '9', '2026-03-08 16:42:53', '69988db819911186', NULL),
+  (60, 7, 'CREATE', 'evidence', '12', '2026-03-09 05:50:23', '8575e3800dc4ed94', '{"incident_id": 10, "media_type": "image/jpeg"}'),
+  (61, 7, 'CREATE', 'evidence', '13', '2026-03-09 06:11:23', '306ab8d1c6cefd5c', '{"incident_id": 10, "media_type": "image/jpeg"}'),
+  (62, 3, 'VIEW', 'offenders', '23', '2026-03-09 13:14:59', '57235c2d271578c3', '{"via": "search"}'),
+  (63, 7, 'UPDATE', 'incidents', '6', '2026-03-09 15:11:34', 'f6bcf70e22731398', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (64, 6, 'LOGIN', 'users', '6', '2026-03-09 17:43:08', '55e993502b0809a7', '{"result": "success"}'),
+  (65, 8, 'CREATE', 'incidents', '11', '2026-03-09 18:29:35', 'eff67b3b57b388c2', '{"incident_no": "INC-2026-0011", "offense_type_id": 7}'),
+  (66, 8, 'CREATE', 'evidence', '14', '2026-03-10 10:39:35', 'd2b53ce6463e75f7', '{"incident_id": 11, "media_type": "image/jpeg"}'),
+  (67, 6, 'LOGIN', 'users', '6', '2026-03-11 09:57:04', 'fdd20dec65678ad3', '{"result": "success"}'),
+  (68, 4, 'UPDATE', 'incidents', '7', '2026-03-11 12:14:01', 'c874e15c725d6c6a', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (69, 14, 'VIEW', 'offenders', '25', '2026-03-12 15:17:15', 'f65e4e1285b332ca', '{"via": "search"}'),
+  (70, 7, 'VERIFY', 'incidents', '8', '2026-03-13 13:17:05', '7ebb1ce6ba7b17b7', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (71, 7, 'UPDATE', 'incidents', '9', '2026-03-14 13:42:53', 'a0aad8dabe91eefe', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (72, 11, 'LOGIN', 'users', '11', '2026-03-15 10:26:48', '59e8f9e87ae03f3d', '{"result": "success"}'),
+  (73, 7, 'LOGIN', 'users', '7', '2026-03-15 12:31:01', 'fb6d83c0f0c1e572', '{"result": "success"}'),
+  (74, 8, 'LOGIN', 'users', '8', '2026-03-15 18:29:45', 'b4140d2a6e96e957', '{"result": "success"}'),
+  (75, NULL, 'LOGIN', 'users', NULL, '2026-03-16 17:10:26', 'fa0d5d8eca7eee68', '{"result": "failed", "reason": "unknown_account"}'),
+  (76, 5, 'UPDATE', 'incidents', '10', '2026-03-18 00:05:23', '5288139bb1e1e8b8', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (77, 9, 'CREATE', 'incidents', '13', '2026-03-19 12:23:34', '8dc95e54352ab72a', '{"incident_no": "INC-2026-0013", "offense_type_id": 1}'),
+  (78, 6, 'VIEW', 'offenders', '29', '2026-03-19 14:17:25', 'c4bb79a5d0fb864f', '{"via": "search"}'),
+  (79, 13, 'LOGIN', 'users', '13', '2026-03-19 15:43:17', 'edbb8832fe41c75a', '{"result": "success"}'),
+  (80, 3, 'UPDATE', 'incidents', '11', '2026-03-19 19:29:35', '41c9fe45a0ff793f', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (81, 9, 'CREATE', 'evidence', '17', '2026-03-20 07:40:34', 'ea0935c3bf579199', '{"incident_id": 13, "media_type": "image/jpeg"}'),
+  (82, 12, 'CREATE', 'incidents', '12', '2026-03-20 10:31:57', 'e9af8ea11599af98', '{"incident_no": "INC-2026-0012", "offense_type_id": 1}'),
+  (83, 9, 'CREATE', 'evidence', '18', '2026-03-20 14:30:34', 'ded3e91e977e218d', '{"incident_id": 13, "media_type": "image/jpeg"}'),
+  (84, 3, 'LOGIN', 'users', '3', '2026-03-20 16:20:57', 'ce0a0602ef960681', '{"result": "success"}'),
+  (85, 8, 'VIEW', 'incidents', '7', '2026-03-20 18:14:01', '7c623782a239927b', NULL),
+  (86, 6, 'CREATE', 'evidence', '19', '2026-03-20 22:50:34', 'f9fa514ef6cbac73', '{"incident_id": 13, "media_type": "image/jpeg"}'),
+  (87, 14, 'VIEW', 'offenders', '9', '2026-03-21 14:56:33', '9b2f02a05fa3b90a', '{"via": "search"}'),
+  (88, 12, 'CREATE', 'evidence', '15', '2026-03-22 01:42:57', '9e41841d076be08c', '{"incident_id": 12, "media_type": "application/pdf"}'),
+  (89, 12, 'CREATE', 'evidence', '16', '2026-03-22 17:10:57', '383b5f46891d2901', '{"incident_id": 12, "media_type": "image/jpeg"}'),
+  (90, 5, 'VIEW', 'incidents', '11', '2026-03-23 01:29:35', 'f5db37e7bae936f8', NULL),
+  (91, 6, 'UPDATE', 'incidents', '8', '2026-03-23 22:37:05', '568d8b4a4c258870', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (92, 11, 'LOGIN', 'users', '11', '2026-03-26 09:56:48', '7f1b9f6af2f4a1dd', '{"result": "success"}'),
+  (93, 7, 'VIEW', 'incidents', '8', '2026-03-27 02:37:05', '8771989f7d2b8335', NULL),
+  (94, 7, 'UPDATE', 'incidents', '12', '2026-03-27 03:11:57', '6c34a533703ab6f1', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (95, 4, 'CREATE', 'incidents', '14', '2026-03-27 17:19:36', '31411cd28b63dba7', '{"incident_no": "INC-2026-0014", "offense_type_id": 2}'),
+  (96, 4, 'CREATE', 'evidence', '20', '2026-03-28 13:24:36', '386b7dff4d478cf2', '{"incident_id": 14, "media_type": "image/jpeg"}'),
+  (97, 4, 'CREATE', 'evidence', '21', '2026-03-28 21:13:36', 'fe13be4aa3402bac', '{"incident_id": 14, "media_type": "image/jpeg"}'),
+  (98, 4, 'VERIFY', 'incidents', '10', '2026-03-29 09:25:23', '2a21d623220cbf61', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (99, 7, 'UPDATE', 'incidents', '14', '2026-03-29 18:19:36', 'c93817689f8af601', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (100, 4, 'CREATE', 'evidence', '22', '2026-03-29 19:47:36', '4ef48f049706dc79', '{"incident_id": 14, "media_type": "image/jpeg"}'),
+  (101, 3, 'CREATE', 'evidence', '23', '2026-03-30 14:17:36', '9f93026bef59b7ae', '{"incident_id": 14, "media_type": "video/mp4"}'),
+  (102, 3, 'UPDATE', 'incidents', '13', '2026-03-31 12:43:34', '71677372cffa01b6', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (103, 14, 'VERIFY', 'incidents', '12', '2026-04-02 19:51:57', '45644e6d0b3237f0', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (104, 5, 'VERIFY', 'incidents', '14', '2026-04-02 20:19:36', '83c43d4b629f7a07', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (105, 14, 'LOGIN', 'users', '14', '2026-04-05 11:22:47', '9fd010e4a44c8267', '{"result": "success"}'),
+  (106, 11, 'CREATE', 'incidents', '15', '2026-04-07 09:09:46', 'e3bc13dbed9cfe04', '{"incident_no": "INC-2026-0015", "offense_type_id": 1}'),
+  (107, 3, 'VIEW', 'incidents', '12', '2026-04-07 11:31:57', '032ab9ac8fec191d', NULL),
+  (108, 6, 'CREATE', 'evidence', '24', '2026-04-07 20:23:46', 'da41e82b106dac92', '{"incident_id": 15, "media_type": "image/jpeg"}'),
+  (109, 11, 'CREATE', 'evidence', '25', '2026-04-08 06:13:46', 'e8353a03a1e34369', '{"incident_id": 15, "media_type": "image/jpeg"}'),
+  (110, 4, 'VERIFY', 'incidents', '11', '2026-04-08 21:29:35', '53cf06cdc0452889', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (111, 7, 'UPDATE', 'incidents', '12', '2026-04-09 12:31:57', '4969755d32439677', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (112, 5, 'UPDATE', 'incidents', '10', '2026-04-09 18:45:23', 'a55c2440fb6f2133', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (113, 11, 'CREATE', 'evidence', '26', '2026-04-10 02:35:46', '9770a9611a258e68', '{"incident_id": 15, "media_type": "video/mp4"}'),
+  (114, 11, 'VIEW', 'incidents', '10', '2026-04-10 14:45:23', '5712bab5b85ecf1a', NULL),
+  (115, 7, 'CREATE', 'incidents', '16', '2026-04-12 12:18:34', '42fa9801041279fc', '{"incident_no": "INC-2026-0016", "offense_type_id": 1}'),
+  (116, 11, 'LOGIN', 'users', '11', '2026-04-12 12:40:20', 'fa1e59f0b9d5ccec', '{"result": "success"}'),
+  (117, 4, 'VERIFY', 'incidents', '13', '2026-04-12 13:03:34', '157410d7cb501245', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (118, 3, 'VIEW', 'incidents', '14', '2026-04-12 23:19:36', 'f039470decd1bff6', NULL),
+  (119, 12, 'LOGIN', 'users', '12', '2026-04-13 13:11:28', '76542d4c98d023bc', '{"result": "success"}'),
+  (120, 1, 'CREATE', 'disputes', '3', '2026-04-13 16:25:47', 'a1f004325476bc1f', '{"incident_offender_id": 13}'),
+  (121, 3, 'VIEW', 'incidents', '10', '2026-04-13 17:45:23', '90de4c54a753b08a', NULL),
+  (122, 6, 'LOGIN', 'users', '6', '2026-04-14 07:23:35', 'ea7ea30bad48ba17', '{"result": "success"}'),
+  (123, 13, 'VIEW', 'disputes', '3', '2026-04-14 18:25:47', '64e1662134d68ab2', NULL),
+  (124, 10, 'VIEW', 'incidents', '14', '2026-04-14 19:19:36', 'cad35835561bbe5c', NULL),
+  (125, 7, 'CREATE', 'evidence', '27', '2026-04-15 12:35:34', '7d353e5a00dbce66', '{"incident_id": 16, "media_type": "application/pdf"}'),
+  (126, 5, 'LOGIN', 'users', '5', '2026-04-15 14:14:08', '461717776bc99b2e', '{"result": "success"}'),
+  (127, 6, 'VIEW', 'offenders', '24', '2026-04-16 09:37:09', 'ea8d929b29fc70a2', '{"via": "search"}'),
+  (128, 11, 'CREATE', 'incidents', '18', '2026-04-16 10:01:56', '087453130989c875', '{"incident_no": "INC-2026-0018", "offense_type_id": 6}'),
+  (129, 7, 'UPDATE', 'incidents', '16', '2026-04-17 04:58:34', '0e5379151cdff8a5', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (130, 9, 'CREATE', 'incidents', '17', '2026-04-17 14:22:51', '2f86aa5cd0b8586d', '{"incident_no": "INC-2026-0017", "offense_type_id": 4}'),
+  (131, 9, 'CREATE', 'evidence', '28', '2026-04-18 07:02:51', '1140bdd9064caa0c', '{"incident_id": 17, "media_type": "image/jpeg"}'),
+  (132, 11, 'CREATE', 'evidence', '29', '2026-04-19 00:19:56', '4351c44ad207898e', '{"incident_id": 18, "media_type": "image/jpeg"}'),
+  (133, 6, 'CREATE', 'evidence', '30', '2026-04-19 10:33:56', '8bb227527a921869', '{"incident_id": 18, "media_type": "image/jpeg"}'),
+  (134, 3, 'LOGIN', 'users', '3', '2026-04-20 15:05:29', 'c227da480b9ea821', '{"result": "success"}'),
+  (135, 3, 'UPDATE', 'incidents', '15', '2026-04-22 01:49:46', 'b4e41a4fc05cdcc3', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (136, 3, 'CREATE', 'incidents', '19', '2026-04-22 11:34:09', 'fb476caea0a9bfa5', '{"incident_no": "INC-2026-0019", "offense_type_id": 6}'),
+  (137, 5, 'CREATE', 'incidents', '20', '2026-04-23 09:55:53', '885655e981b4772b', '{"incident_no": "INC-2026-0020", "offense_type_id": 5}'),
+  (138, 13, 'UPDATE', 'disputes', '3', '2026-04-23 13:51:08', 'e90a0aa709536d97', '{"dispute_status": "Upheld"}'),
+  (139, 5, 'CREATE', 'evidence', '31', '2026-04-24 13:13:53', '968316c843123efb', '{"incident_id": 20, "media_type": "image/jpeg"}'),
+  (140, 3, 'UPDATE', 'incidents', '13', '2026-04-24 13:23:34', 'e5e54caf67c980e3', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (141, 5, 'UPDATE', 'incidents', '18', '2026-04-25 11:21:56', '2ea65f180b3c0e6b', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (142, 3, 'CREATE', 'evidence', '32', '2026-04-25 16:52:53', '943569c8cc81c1d7', '{"incident_id": 20, "media_type": "image/jpeg"}'),
+  (143, 6, 'UPDATE', 'incidents', '20', '2026-04-25 18:55:53', '151ccd6a8ae91bf7', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (144, 4, 'VERIFY', 'incidents', '16', '2026-04-26 14:18:34', '533c874bea640b81', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (145, 10, 'VIEW', 'incidents', '20', '2026-04-26 14:55:53', '486e7476c161f772', NULL),
+  (146, 5, 'UPDATE', 'incidents', '17', '2026-04-27 07:42:51', '83615bc77a7d98c4', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (147, 13, 'VIEW', 'incidents', '18', '2026-04-29 15:01:56', '56bfbfb461ce5a59', NULL),
+  (148, 6, 'UPDATE', 'incidents', '19', '2026-04-30 12:54:09', 'ece48d15ebec9819', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (149, 3, 'DISMISS', 'incidents', '20', '2026-04-30 12:55:53', '12e6b25db13519da', '{"status_from": "UNDER_INVESTIGATION", "status_to": "DISMISSED"}'),
+  (150, 9, 'VIEW', 'incidents', '16', '2026-05-01 15:18:34', '8bfc2fc0cc11674a', NULL),
+  (151, 1, 'LOGIN', 'users', '1', '2026-05-02 19:10:09', 'b7bcd2586664a080', '{"result": "success"}'),
+  (152, 13, 'LOGIN', 'users', '13', '2026-05-03 13:17:34', 'ca024ceb914d6ebb', '{"result": "success"}'),
+  (153, 14, 'VERIFY', 'incidents', '18', '2026-05-04 12:41:56', '9c63eb85b39d6e42', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (154, 10, 'LOGIN', 'users', '10', '2026-05-04 14:34:11', '0d621a55e73fbf13', '{"result": "success"}'),
+  (155, 5, 'VIEW', 'offenders', '17', '2026-05-04 16:56:17', 'bc1efde73f47001b', '{"via": "search"}'),
+  (156, 12, 'CREATE', 'incidents', '21', '2026-05-05 15:58:31', '813585230346dad6', '{"incident_no": "INC-2026-0021", "offense_type_id": 4}'),
+  (157, 12, 'CREATE', 'evidence', '33', '2026-05-05 20:50:31', '20a1a3caa7c4ce68', '{"incident_id": 21, "media_type": "application/pdf"}'),
+  (158, 6, 'VERIFY', 'incidents', '15', '2026-05-06 18:29:46', '2d623bfaf8e1b2e8', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (159, 3, 'CREATE', 'evidence', '34', '2026-05-07 05:21:31', 'f1dff45208b1d1c1', '{"incident_id": 21, "media_type": "image/jpeg"}'),
+  (160, 2, 'CREATE', 'disputes', '4', '2026-05-07 12:52:07', 'dbd28a486164c999', '{"incident_offender_id": 18}'),
+  (161, 9, 'LOGIN', 'users', '9', '2026-05-07 17:12:29', 'c352f916487d5836', '{"result": "success"}'),
+  (162, 13, 'VIEW', 'disputes', '4', '2026-05-08 14:52:07', 'c4d98c7964928f02', NULL),
+  (163, 2, 'LOGIN', 'users', '2', '2026-05-08 15:51:17', '001ddf43357c97ab', '{"result": "success"}'),
+  (164, 6, 'CREATE', 'incidents', '22', '2026-05-10 09:04:49', '348db1a6b9553cf6', '{"incident_no": "INC-2026-0022", "offense_type_id": 7}'),
+  (165, 9, 'VIEW', 'incidents', '19', '2026-05-10 19:34:09', '7c5600cc04f5588d', NULL),
+  (166, 3, 'UPDATE', 'incidents', '22', '2026-05-12 18:04:49', '5fec2ecf6e31b2cb', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (167, 5, 'UPDATE', 'incidents', '18', '2026-05-13 14:01:56', 'd32c697d7db2ed9b', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (168, 3, 'VIEW', 'incidents', '17', '2026-05-13 16:22:51', '5312310c5c245d45', NULL),
+  (169, 12, 'LOGIN', 'users', '12', '2026-05-14 14:42:27', 'e6ab768b64630424', '{"result": "success"}'),
+  (170, 3, 'UPDATE', 'incidents', '21', '2026-05-14 17:18:31', '226d599c0b4fd025', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (171, 9, 'LOGIN', 'users', '9', '2026-05-14 17:24:43', '3069f3c3d3fff0fc', '{"result": "success"}'),
+  (172, 13, 'VIEW', 'incidents', '21', '2026-05-14 19:58:31', '0b04c0be06f29bb1', NULL),
+  (173, 5, 'LOGIN', 'users', '5', '2026-05-15 07:46:47', '3133914b78831c24', '{"result": "success"}'),
+  (174, 7, 'CREATE', 'incidents', '23', '2026-05-15 14:32:35', '7fd36d9eeda8e1ea', '{"incident_no": "INC-2026-0023", "offense_type_id": 2}'),
+  (175, 10, 'VIEW', 'incidents', '22', '2026-05-16 10:04:49', 'fa0e8db69510be30', NULL),
+  (176, 5, 'VERIFY', 'incidents', '19', '2026-05-16 15:34:09', '4ea719537394f7f1', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (177, 6, 'VERIFY', 'incidents', '17', '2026-05-16 18:22:51', '33bdc9755dc7705b', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (178, 7, 'CREATE', 'evidence', '35', '2026-05-17 09:19:35', '4ae49e93de25b8af', '{"incident_id": 23, "media_type": "application/pdf"}'),
+  (179, 7, 'LOGIN', 'users', '7', '2026-05-17 10:52:10', '989dbeb39677e5d7', '{"result": "success"}'),
+  (180, 14, 'DISMISS', 'incidents', '22', '2026-05-17 12:04:49', 'fbc83e4944891f77', '{"status_from": "UNDER_INVESTIGATION", "status_to": "DISMISSED"}'),
+  (181, 7, 'CREATE', 'evidence', '36', '2026-05-18 08:52:35', '07df6d18d93114ae', '{"incident_id": 23, "media_type": "image/jpeg"}'),
+  (182, 13, 'UPDATE', 'disputes', '4', '2026-05-19 09:36:01', '1e10115cf6708dc9', '{"dispute_status": "Upheld"}'),
+  (183, 10, 'CREATE', 'incidents', '24', '2026-05-19 15:14:55', '28e94a2f6db4bffa', '{"incident_no": "INC-2026-0024", "offense_type_id": 7}'),
+  (184, 6, 'UPDATE', 'incidents', '23', '2026-05-20 15:12:35', '205d70b614df1a34', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (185, 3, 'UPDATE', 'incidents', '15', '2026-05-21 11:09:46', 'e99cc1f913dcd331', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (186, 8, 'VIEW', 'incidents', '18', '2026-05-22 13:01:56', '9e31394226a10e86', NULL),
+  (187, 9, 'CREATE', 'incidents', '25', '2026-05-23 10:28:47', '2c122c14c949498c', '{"incident_no": "INC-2026-0025", "offense_type_id": 3}'),
+  (188, 3, 'LOGIN', 'users', '3', '2026-05-23 13:05:40', 'b0c01ca530cce090', '{"result": "success"}'),
+  (189, 5, 'CREATE', 'incidents', '26', '2026-05-23 13:17:53', '339654d53f9beaaa', '{"incident_no": "INC-2026-0026", "offense_type_id": 1}'),
+  (190, 6, 'CREATE', 'evidence', '37', '2026-05-23 15:44:47', 'f14b6e18c43943e1', '{"incident_id": 25, "media_type": "image/jpeg"}'),
+  (191, 4, 'VERIFY', 'incidents', '21', '2026-05-23 18:38:31', '0817548d222db6da', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (192, 1, 'CREATE', 'disputes', '5', '2026-05-24 10:11:13', '2d2163fe36bfff84', '{"incident_offender_id": 16}'),
+  (193, 3, 'CREATE', 'evidence', '38', '2026-05-24 13:19:47', 'b8b90bc848b330e1', '{"incident_id": 25, "media_type": "image/png"}'),
+  (194, 14, 'VIEW', 'disputes', '5', '2026-05-25 12:11:13', '4416e272d464b504', NULL),
+  (195, 14, 'VIEW', 'incidents', '24', '2026-05-25 21:14:55', '1cf678f8c26c77d6', NULL),
+  (196, 2, 'LOGIN', 'users', '2', '2026-05-26 11:18:31', '4ee0c99244d1d43d', '{"result": "success"}'),
+  (197, 6, 'VIEW', 'incidents', '24', '2026-05-26 19:14:55', '1a5a41698345c7dc', NULL),
+  (198, 1, 'LOGIN', 'users', '1', '2026-05-28 11:33:34', 'efc37df785c7972c', '{"result": "success"}'),
+  (199, 7, 'UPDATE', 'incidents', '24', '2026-05-28 15:54:55', '7d31250bb5afe1c7', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (200, 3, 'UPDATE', 'incidents', '26', '2026-05-29 21:57:53', '1d6aaf6266acf284', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (201, 4, 'VERIFY', 'incidents', '23', '2026-05-30 16:32:35', 'c7df9d6e7f2f235c', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (202, 3, 'UPDATE', 'incidents', '25', '2026-05-31 04:08:47', '44766e18b0644887', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (203, 5, 'VIEW', 'offenders', '21', '2026-06-01 13:20:17', '947f6031880eb8b7', '{"via": "search"}'),
+  (204, 3, 'UPDATE', 'incidents', '21', '2026-06-01 19:58:31', 'f10c717b9c9a28a7', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (205, 14, 'UPDATE', 'disputes', '5', '2026-06-02 15:50:57', 'b95fa5909a577b8a', '{"dispute_status": "Amended"}'),
+  (206, 14, 'VIEW', 'offenders', '10', '2026-06-03 18:11:05', '783a427418f8466f', '{"via": "search"}'),
+  (207, 11, 'CREATE', 'incidents', '27', '2026-06-04 10:35:49', 'c766a7a64344b766', '{"incident_no": "INC-2026-0027", "offense_type_id": 5}'),
+  (208, 3, 'CREATE', 'disputes', '6', '2026-06-04 11:06:24', 'c8b00d99f1255908', '{"incident_offender_id": 24}'),
+  (209, 9, 'LOGIN', 'users', '9', '2026-06-04 12:18:31', 'aa63746079e39404', '{"result": "success"}'),
+  (210, 13, 'VIEW', 'disputes', '6', '2026-06-05 13:06:24', 'a1539ece6131215f', NULL),
+  (211, 11, 'CREATE', 'evidence', '39', '2026-06-06 06:20:49', '973a628bb7dee4ae', '{"incident_id": 27, "media_type": "image/jpeg"}'),
+  (212, 11, 'CREATE', 'evidence', '40', '2026-06-06 15:39:49', 'f9f82e2b100f54cd', '{"incident_id": 27, "media_type": "application/pdf"}'),
+  (213, 10, 'VIEW', 'incidents', '26', '2026-06-06 19:17:53', 'e6d7f01fb50fa143', NULL),
+  (214, 11, 'CREATE', 'evidence', '41', '2026-06-06 22:07:49', '05dd4e4f86130c83', '{"incident_id": 27, "media_type": "video/mp4"}'),
+  (215, 5, 'UPDATE', 'incidents', '27', '2026-06-07 03:15:49', '32c1812cdf3c3de1', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (216, 4, 'VIEW', 'incidents', '22', '2026-06-08 11:04:49', '0d6c1176356e7558', NULL),
+  (217, 8, 'CREATE', 'incidents', '29', '2026-06-08 14:22:41', '2edc23b91523b4d6', '{"incident_no": "INC-2026-0029", "offense_type_id": 4}'),
+  (218, 8, 'CREATE', 'evidence', '44', '2026-06-08 19:16:41', 'e295592a5698c04a', '{"incident_id": 29, "media_type": "video/mp4"}'),
+  (219, 12, 'CREATE', 'incidents', '28', '2026-06-09 08:35:45', 'daf600f5cef3fd84', '{"incident_no": "INC-2026-0028", "offense_type_id": 6}'),
+  (220, 14, 'VIEW', 'incidents', '24', '2026-06-09 17:14:55', '230f3c01bddb082f', NULL),
+  (221, 11, 'LOGIN', 'users', '11', '2026-06-09 18:42:12', 'd0e3046efc6d0638', '{"result": "success"}'),
+  (222, 12, 'CREATE', 'evidence', '42', '2026-06-09 21:57:45', 'acfc87b058204668', '{"incident_id": 28, "media_type": "image/jpeg"}'),
+  (223, 12, 'CREATE', 'evidence', '43', '2026-06-10 02:23:45', '3b9639eee1a33974', '{"incident_id": 28, "media_type": "image/jpeg"}'),
+  (224, 5, 'LOGIN', 'users', '5', '2026-06-11 09:31:18', '39fb5bb3f9139eba', '{"result": "success"}'),
+  (225, 7, 'DISMISS', 'incidents', '26', '2026-06-11 15:17:53', '187790608da4b335', '{"status_from": "UNDER_INVESTIGATION", "status_to": "DISMISSED"}'),
+  (226, 5, 'VIEW', 'incidents', '26', '2026-06-11 21:17:53', '79845e5930f22158', NULL),
+  (227, 4, 'VERIFY', 'incidents', '27', '2026-06-12 12:35:49', '65f7ef3471889bab', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (228, 3, 'UPDATE', 'incidents', '28', '2026-06-14 10:15:45', 'fc165712082c00e1', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (229, 7, 'VIEW', 'incidents', '22', '2026-06-15 15:04:49', 'b36c78adf2827bc5', NULL),
+  (230, 5, 'VERIFY', 'incidents', '25', '2026-06-15 15:28:47', 'd3e313e1db36cd43', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (231, 14, 'VERIFY', 'incidents', '24', '2026-06-15 17:14:55', 'ecf8c470a585bea1', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (232, 13, 'VIEW', 'offenders', '26', '2026-06-17 14:47:05', '45fca4612e7ab5f8', '{"via": "search"}'),
+  (233, 3, 'VIEW', 'offenders', '19', '2026-06-17 14:48:16', 'ce1b49562d37cf3d', '{"via": "search"}'),
+  (234, 10, 'LOGIN', 'users', '10', '2026-06-19 08:23:13', '1a6db53f2e338a1e', '{"result": "success"}'),
+  (235, 5, 'CREATE', 'disputes', '7', '2026-06-20 11:15:40', 'e45586a85b56e44d', '{"incident_offender_id": 25}'),
+  (236, 7, 'VIEW', 'incidents', '29', '2026-06-20 18:22:41', '046343fbcc051239', NULL),
+  (237, 3, 'UPDATE', 'incidents', '29', '2026-06-22 06:22:41', '611642feb1f2bb07', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (238, 5, 'CREATE', 'incidents', '30', '2026-06-23 10:21:37', '029ea36ad6518bc6', '{"incident_no": "INC-2026-0030", "offense_type_id": 1}'),
+  (239, 6, 'LOGIN', 'users', '6', '2026-06-23 18:06:31', '67c18e8d2815bcc2', '{"result": "success"}'),
+  (240, 5, 'CREATE', 'evidence', '45', '2026-06-23 18:56:37', '08349befbf68017c', '{"incident_id": 30, "media_type": "application/pdf"}'),
+  (241, 3, 'VERIFY', 'incidents', '28', '2026-06-24 13:35:45', '294d8005e6cb8e59', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (242, 12, 'LOGIN', 'users', '12', '2026-06-24 16:05:12', '0f23c2c623b51dc2', '{"result": "success"}'),
+  (243, 12, 'LOGIN', 'users', '12', '2026-06-24 16:05:12', '9c62fec26d46c628', '{"result": "success"}'),
+  (244, 5, 'CREATE', 'evidence', '46', '2026-06-24 18:17:37', '90fb094910983c42', '{"incident_id": 30, "media_type": "image/jpeg"}'),
+  (245, 5, 'CREATE', 'evidence', '47', '2026-06-26 01:01:37', 'd66af0741a9c4504', '{"incident_id": 30, "media_type": "application/pdf"}'),
+  (246, 4, 'VIEW', 'offenders', '28', '2026-06-26 11:54:42', 'fc4e125bee3f36c5', '{"via": "search"}'),
+  (247, 4, 'VIEW', 'incidents', '25', '2026-07-01 13:28:47', '9d62cd2f0d6d3c49', NULL),
+  (248, 10, 'CREATE', 'incidents', '31', '2026-07-01 18:07:42', '26e1e31bb4b9f5ef', '{"incident_no": "INC-2026-0031", "offense_type_id": 1}'),
+  (249, 8, 'VIEW', 'incidents', '27', '2026-07-03 16:35:49', '566b49ea01af3dbd', NULL),
+  (250, 10, 'CREATE', 'evidence', '48', '2026-07-04 02:43:42', 'c8c2146e95ce48c2', '{"incident_id": 31, "media_type": "video/mp4"}'),
+  (251, 6, 'CREATE', 'incidents', '32', '2026-07-04 09:35:44', 'bf4f9832ac1f1e7c', '{"incident_no": "INC-2026-0032", "offense_type_id": 2}'),
+  (252, 4, 'CREATE', 'incidents', '33', '2026-07-05 11:38:43', '10605cbc6ac0afa2', '{"incident_no": "INC-2026-0033", "offense_type_id": 1}'),
+  (253, 7, 'CREATE', 'evidence', '50', '2026-07-05 12:59:43', '0f08d75524c86e07', '{"incident_id": 33, "media_type": "image/jpeg"}'),
+  (254, 4, 'CREATE', 'evidence', '51', '2026-07-05 17:24:43', '3f47c2290abca6f9', '{"incident_id": 33, "media_type": "image/jpeg"}'),
+  (255, 6, 'CREATE', 'evidence', '49', '2026-07-05 21:44:44', '50c0bdee63880df3', '{"incident_id": 32, "media_type": "image/jpeg"}'),
+  (256, 6, 'VERIFY', 'incidents', '29', '2026-07-05 22:22:41', '6d9fe7d9e4fdb913', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (257, 7, 'UPDATE', 'incidents', '31', '2026-07-06 02:47:42', '54aba8b221be953e', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (258, 3, 'UPDATE', 'incidents', '32', '2026-07-08 02:55:44', '4056303916ea86af', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (259, 13, 'VIEW', 'incidents', '30', '2026-07-08 15:21:37', '4fa4f5086e2833fb', NULL),
+  (260, 4, 'UPDATE', 'incidents', '33', '2026-07-08 21:18:43', 'e45a7b0cf591d7de', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (261, 7, 'VIEW', 'offenders', '1', '2026-07-09 14:20:38', '676b460cceaf2949', '{"via": "search"}'),
+  (262, 1, 'LOGIN', 'users', '1', '2026-07-09 16:51:02', '96a093b984f9c9c8', '{"result": "success"}'),
+  (263, 10, 'LOGIN', 'users', '10', '2026-07-10 07:42:47', 'a3efd077e735959d', '{"result": "success"}'),
+  (264, 2, 'LOGIN', 'users', '2', '2026-07-11 10:55:21', '8f3206934fb4a29a', '{"result": "success"}'),
+  (265, 1, 'LOGIN', 'users', '1', '2026-07-11 14:49:11', '2b679d1eb3b6dcd8', '{"result": "success"}'),
+  (266, 11, 'VIEW', 'incidents', '28', '2026-07-12 13:35:45', 'df9d5a17bd699152', NULL),
+  (267, 5, 'UPDATE', 'incidents', '30', '2026-07-13 03:21:37', '55d32a8cfdd2bab5', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (268, 7, 'VIEW', 'incidents', '30', '2026-07-13 11:21:37', 'e6bbc358ba997599', NULL),
+  (269, 14, 'VERIFY', 'incidents', '31', '2026-07-14 20:07:42', '7e48df0e057047ca', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (270, 6, 'VERIFY', 'incidents', '32', '2026-07-15 13:35:44', '722980145d2e3dfd', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (271, 6, 'VERIFY', 'incidents', '33', '2026-07-15 16:38:43', 'b30064465afcc5c9', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (272, 7, 'VIEW', 'offenders', '19', '2026-07-16 11:51:16', '329fbc3a1b0eb00c', '{"via": "search"}'),
+  (273, 6, 'LOGIN', 'users', '6', '2026-07-16 13:28:47', '5bd50c24cb263435', '{"result": "success"}'),
+  (274, 13, 'VIEW', 'offenders', '4', '2026-07-16 16:39:29', 'dc73da96ae30e167', '{"via": "search"}'),
+  (275, 13, 'VIEW', 'offenders', '30', '2026-07-18 12:59:43', '15097f5e641224e2', '{"via": "search"}'),
+  (276, 4, 'CREATE', 'incidents', '34', '2026-07-19 09:01:17', '4015dfac2268868a', '{"incident_no": "INC-2026-0034", "offense_type_id": 1}'),
+  (277, 3, 'UPDATE', 'incidents', '29', '2026-07-19 14:22:41', '25bcd9031d73f334', '{"status_from": "VERIFIED", "status_to": "CLOSED"}'),
+  (278, 6, 'CREATE', 'evidence', '52', '2026-07-20 02:49:17', '4b652603a466091b', '{"incident_id": 34, "media_type": "image/jpeg"}'),
+  (279, 3, 'LOGIN', 'users', '3', '2026-07-20 17:12:47', 'dab838fc9bd5b9d8', '{"result": "success"}'),
+  (280, 4, 'CREATE', 'evidence', '53', '2026-07-21 16:05:17', '86fc27ef66555112', '{"incident_id": 34, "media_type": "image/jpeg"}'),
+  (281, 3, 'CREATE', 'disputes', '8', '2026-07-22 13:35:23', 'd1052c9cb238922b', '{"incident_offender_id": 33}'),
+  (282, 8, 'LOGIN', 'users', '8', '2026-07-23 16:26:44', '0b12868a60fb37cf', '{"result": "success"}'),
+  (283, 3, 'CREATE', 'disputes', '9', '2026-07-23 18:26:34', 'aa5cc4c56aa0eba9', '{"incident_offender_id": 31}'),
+  (284, 11, 'CREATE', 'incidents', '35', '2026-07-24 18:42:21', '1f3c9acc198d71eb', '{"incident_no": "INC-2026-0035", "offense_type_id": 7}'),
+  (285, 13, 'VIEW', 'disputes', '9', '2026-07-24 20:26:34', 'b39b1ac0ac0429c8', NULL),
+  (286, 7, 'UPDATE', 'incidents', '34', '2026-07-25 09:01:17', '33d0260616e35dd0', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (287, 5, 'CREATE', 'disputes', '10', '2026-07-26 08:09:11', '92dbccda7caf0683', '{"incident_offender_id": 32}'),
+  (288, 11, 'CREATE', 'evidence', '54', '2026-07-26 15:07:21', '27a0dac146243f1d', '{"incident_id": 35, "media_type": "video/mp4"}'),
+  (289, 11, 'CREATE', 'evidence', '55', '2026-07-26 16:43:21', 'ea2a98e8009181ab', '{"incident_id": 35, "media_type": "image/jpeg"}'),
+  (290, 11, 'VIEW', 'incidents', '34', '2026-07-26 17:01:17', '155cdee3bac505c4', NULL),
+  (291, 13, 'VIEW', 'disputes', '10', '2026-07-27 10:09:11', '5c0913d69531bb08', NULL),
+  (292, 9, 'VIEW', 'incidents', '33', '2026-07-27 13:38:43', 'b573b29bd78da636', NULL),
+  (293, 9, 'VIEW', 'incidents', '35', '2026-07-27 18:42:21', '1e300f064f9c4546', NULL),
+  (294, 2, 'LOGIN', 'users', '2', '2026-07-28 19:37:45', '00c34ddcc870376a', '{"result": "success"}'),
+  (295, 10, 'CREATE', 'incidents', '36', '2026-07-29 08:41:31', '2c4d8ecac25f6dd7', '{"incident_no": "INC-2026-0036", "offense_type_id": 4}'),
+  (296, 10, 'CREATE', 'evidence', '56', '2026-07-29 19:40:31', '4fa5804133a78631', '{"incident_id": 36, "media_type": "image/jpeg"}'),
+  (297, 10, 'CREATE', 'evidence', '57', '2026-07-31 00:23:31', 'c0017970085b5e52', '{"incident_id": 36, "media_type": "image/png"}'),
+  (298, 10, 'CREATE', 'evidence', '58', '2026-07-31 10:22:31', '61c54fba75cca9ee', '{"incident_id": 36, "media_type": "video/mp4"}'),
+  (299, 8, 'CREATE', 'incidents', '37', '2026-07-31 13:17:32', '81ba7b52f8812255', '{"incident_no": "INC-2026-0037", "offense_type_id": 4}'),
+  (300, 7, 'VERIFY', 'incidents', '30', '2026-08-01 20:21:37', 'c5ccfdeca205210f', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (301, 7, 'LOGIN', 'users', '7', '2026-08-02 08:25:38', 'e198a91260d9e44b', '{"result": "success"}'),
+  (302, 4, 'LOGIN', 'users', '4', '2026-08-02 12:46:48', 'fa20e65e1d11f6f4', '{"result": "success"}'),
+  (303, 4, 'LOGIN', 'users', '4', '2026-08-04 09:21:15', 'ce7f0fe794cb4382', '{"result": "success"}'),
+  (304, 2, 'LOGIN', 'users', '2', '2026-08-04 16:08:09', '70f17cabcf59b7d9', '{"result": "success"}'),
+  (305, 13, 'VERIFY', 'incidents', '34', '2026-08-06 09:01:17', '8d69a647a6d3f4a3', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (306, 5, 'UPDATE', 'incidents', '35', '2026-08-07 11:22:21', 'fd9ebe54b7e5c0d8', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (307, 3, 'UPDATE', 'incidents', '36', '2026-08-07 16:41:31', '2b17ab8835059b06', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (308, 6, 'CREATE', 'incidents', '38', '2026-08-07 18:42:32', 'fcbf0173600059ca', '{"incident_no": "INC-2026-0038", "offense_type_id": 1}'),
+  (309, 13, 'VIEW', 'offenders', '20', '2026-08-08 12:29:25', '89a6007a9f58fb71', '{"via": "search"}'),
+  (310, 7, 'UPDATE', 'incidents', '37', '2026-08-09 22:17:32', 'a519574e3e84f97b', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (311, 6, 'CREATE', 'evidence', '59', '2026-08-10 05:10:32', '197047884929e2d7', '{"incident_id": 38, "media_type": "video/mp4"}'),
+  (312, 8, 'LOGIN', 'users', '8', '2026-08-10 11:59:28', '73fc32a6983b13a8', '{"result": "success"}'),
+  (313, 11, 'LOGIN', 'users', '11', '2026-08-11 08:28:19', '7f98fdb4c0a86402', '{"result": "success"}'),
+  (314, NULL, 'LOGIN', 'users', NULL, '2026-08-12 01:19:13', 'c718c8b498f6211a', '{"result": "failed", "reason": "unknown_account"}'),
+  (315, 6, 'VIEW', 'incidents', '36', '2026-08-13 08:41:31', '5e7055a24a265947', NULL),
   (316, 4, 'UPDATE', 'incidents', '38', '2026-08-15 03:22:32', 'dae8f1ad3426cb92', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
   (317, 14, 'VERIFY', 'incidents', '36', '2026-08-17 00:41:31', '56670f05eb3085da', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
   (318, 4, 'LOGIN', 'users', '4', '2026-08-17 07:20:31', 'c3095db08593848b', '{"result": "success"}'),
@@ -282,4 +824,128 @@ Kˆ
   (357, 11, 'CREATE', 'incidents', '45', '2026-09-08 10:11:44', 'b71784cce53b8cd4', '{"incident_no": "INC-2026-0045", "offense_type_id": 2}'),
   (358, 5, 'VIEW', 'incidents', '38', '2026-09-08 21:42:32', 'e076500823fbb10a', NULL),
   (359, 11, 'CREATE', 'evidence', '73', '2026-09-09 01:42:44', '7136ace2db1ee7a1', '{"incident_id": 45, "media_type": "image/png"}'),
-  (360, 5, 'CREATE', 'evidence', '74', '2026-09-10 02:42:44', 'f5a51fa152d01f30', '{"incident_id": 45, "media_type": "image/jpeg"}YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíãÝ=N‹Z–‹­¦ëeŠw¬Ôœ¤°(€€ ÌØÄ°€ÄÄ°€IQœ°€•Ù¥‘•¹”œ°€œÜÔœ°€œÈÀÈØ´Àä´ÄÀ€ÀäèÌÐèÐÐœ°€œÁˆÄÔÌàÀÜÌå‰Øääœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐÔ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌØÈ°€ÄÐ°€UAQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÄœ°€œÈÀÈØ´Àä´ÄÄ€ÀäèÄÜèÌÐœ°€œÙŒÔÍˆÔÜäÐØÐàÈÝŒÜœ°€ì‰‘¥ÍÁÕÑ•}ÍÑ…ÑÕÌˆè€‰UÁ¡•±‰ôœ¤°(€€ ÌØÌ°€Ô°€YI%dœ°€¥¹¥‘•¹ÑÌœ°€œÐÀœ°€œÈÀÈØ´Àä´ÄÈ€ÄäèÀØèÔäœ°€™‘ˆÝŒÕÈá˜Ñ™ŒÐÔœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰YI%%‰ôœ¤°(€€ ÌØÐ°€Ì°€IQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÈœ°€œÈÀÈØ´Àä´ÄÐ€ÄÔèÀÐèÐÄœ°€œÍ”ÐÈÐÕ”ÜÑˆÜÐÄáÌœ°€ì‰¥¹¥‘•¹Ñ}½™™•¹‘•É}¥ˆè€ÐÉôœ¤°(€€ ÌØÔ°€ÄÄ°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÐœ°€œÈÀÈØ´Àä´ÄÐ€ÄÔèÀàèÄÜœ°€œØÄÐØÍ‰ŒÜäÈá‘”àäÐœ°9U10¤°(€€ ÌØØ°€Ð°€IQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÌœ°€œÈÀÈØ´Àä´ÄÔ€ÄÌèÄàèÐÌœ°€œÈÁ…„áŒàÁ•ŒÈÙÔÅ„œ°€ì‰¥¹¥‘•¹Ñ}½™™•¹‘•É}¥ˆè€ÐÅôœ¤°(€€ ÌØÜ°€ÄÐ°€Y%\œ°€‘¥ÍÁÕÑ•Ìœ°€œÄÌœ°€œÈÀÈØ´Àä´ÄØ€ÄÔèÄàèÐÌœ°€ˆäÅ„àÀØÀÅŒØÜÔÄÑ„œ°9U10¤°(€€ ÌØà°€Ì°€Y%\œ°€½™™•¹‘•ÉÌœ°€œÔœ°€œÈÀÈØ´Àä´ÄÜ€ÄÌèÄÈèÌÔœ°€œÉ…„ÜÑ‰˜ÅÕ™‰‘˜ÜÔœ°€ì‰Ù¥„ˆè€‰Í•…É ‰ôœ¤°(€€ ÌØä°€Ð°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÀœ°€œÈÀÈØ´Àä´Äà€ÄäèÀØèÔäœ°€œÀÌÐÔÈÐÁˆÀØàåäÔÄœ°9U10¤°(€€ ÌÜÀ°€à°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÄœ°€œÈÀÈØ´Àä´Äà€ÈÈèÄÌèÔÀœ°€œàÑŒÜäääÄÌÄàÅ…”Ý”œ°9U10¤°(€€ ÌÜÄ°€Ä°€IQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÐœ°€œÈÀÈØ´Àä´Ää€ÀàèÄÜèÔÌœ°€œÜÝÈÔÀÍÄÙ•ŒÌäÜœ°€ì‰¥¹¥‘•¹Ñ}½™™•¹‘•É}¥ˆè€ÐÉôœ¤°(€€ ÌÜÈ°€ÄÌ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÌœ°€œÈÀÈØ´Àä´Ää€ÄàèÔàèÔÈœ°€œÑ„ÄäÉ…˜ÀÜÝÜÑ”á˜œ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÌÜÌ°€ÄÐ°€Y%\œ°€‘¥ÍÁÕÑ•Ìœ°€œÄÐœ°€œÈÀÈØ´Àä´ÈÀ€ÄÀèÄÜèÔÌœ°€™˜ÈÑ™ÜÕ˜Ý˜ØÄÐÔÔœ°9U10¤°(€€ ÌÜÐ°€Ì°€%M5%MLœ°€¥¹¥‘•¹ÑÌœ°€œÐÈœ°€œÈÀÈØ´Àä´ÈÀ€ÈÌèÈÔèÌÐœ°€„ÈÔÕˆÜÅ˜ÄØàØÄàÀœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰U9I}%9YMQ%Q%=8ˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰%M5%MM‰ôœ¤°(€€ ÌÜÔ°€ÄÐ°€UAQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÌœ°€œÈÀÈØ´Àä´ÈÈ€ÄÔèÈÜèÄÜœ°€œÝ™ˆÌÐÜÈÜÁ„ÔÅ™ˆÜœ°€ì‰‘¥ÍÁÕÑ•}ÍÑ…ÑÕÌˆè€‰I•©•Ñ•‰ôœ¤°(€€ ÌÜØ°€ÄÐ°€aA=IPœ°€¥¹¥‘•¹ÑÌœ°9U10°€œÈÀÈØ´Àä´ÈÈ€ÄàèÌÌèÈØœ°€œÍŒÍˆÌÈÜÈÀäÁ™ˆÀÀäœ°€ì‰É•Á½ÉÐˆè€‰¥¹¥‘•¹ÑÍ}‰å}ÑåÁ•}µ½¹Ñ ˆ°€‰™½Éµ…Ðˆè€‰ÍØ‰ôœ¤°(€€ ÌÜÜ°€ÄÐ°€UAQœ°€‘¥ÍÁÕÑ•Ìœ°€œÄÐœ°€œÈÀÈØ´Àä´ÈÐ€ÄÄèÌäèÄÐœ°€ˆÍ‰…”Á˜ÈÁÝÐÔØœ°€ì‰‘¥ÍÁÕÑ•}ÍÑ…ÑÕÌˆè€‰I•©•Ñ•‰ôœ¤°(€€ ÌÜà°€ä°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÐàœ°€œÈÀÈØ´Àä´ÈÐ€ÄØèÀÈèÌÀœ°€œäÀÉŒÔÉ˜ÙŒÁ™„Õ…ˆØœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÐàˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Íôœ¤°(€€ ÌÜä°€ÄÄ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÐÜœ°€œÈÀÈØ´Àä´ÈÐ€ÄØèÀÔèÈäœ°€‰‘ŒÉ„ÜääÜÌÑ™˜É”Èœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÐÜˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Íôœ¤°(€€ ÌàÀ°€Ì°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÐØœ°€œÈÀÈØ´Àä´ÈÐ€ÄàèÌäèÌÄœ°€œÔÔÄØÌÔØÉŒäÜÔÝ‘ŒÄœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÐØˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Ýôœ¤°(€€ ÌàÄ°€ÄÄ°€IQœ°€•Ù¥‘•¹”œ°€œàÀœ°€œÈÀÈØ´Àä´ÈÔ€ÄÌèÔàèÈäœ°€„ÔÌÌÑ‘„Í™ˆÜÐàÀÜäœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐÜ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌàÈ°€ÄÄ°€IQœ°€•Ù¥‘•¹”œ°€œàÄœ°€œÈÀÈØ´Àä´ÈÔ€ÄÜèÄÌèÈäœ°€œÔàÌÌÌàÁ˜ÅÄÌÜÈÝŒœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐÜ°€‰µ•‘¥…}ÑåÁ”ˆè€‰Ù¥‘•¼½µÀÐ‰ôœ¤°(€€ ÌàÌ°€Ì°€IQœ°€•Ù¥‘•¹”œ°€œÜØœ°€œÈÀÈØ´Àä´ÈØ€ÀÐèÄÈèÌÄœ°€˜ÄØÕˆäÌÀÝ™„àäÙ•Œœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌàÐ°€Ì°€IQœ°€•Ù¥‘•¹”œ°€œÜÜœ°€œÈÀÈØ´Àä´ÈØ€ÀäèÌÔèÌÄœ°€ŒÅ„ÔØÕ”ÐÀÌÁ”ÜÈÀÄœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌàÔ°€Ø°€IQœ°€•Ù¥‘•¹”œ°€œàÈœ°€œÈÀÈØ´Àä´ÈØ€ÄÄèÀÐèÌÀœ°€œÌÜÌÄØÈÀÁˆÀàÄÈÜÜäœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ðà°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌàØ°€Ô°€IQœ°€•Ù¥‘•¹”œ°€œàÌœ°€œÈÀÈØ´Àä´ÈØ€ÄÌèÌÈèÌÀœ°€œå…ààÔá˜Ý˜ÐÌàØÜØœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ðà°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÌàÜ°€Ì°€IQœ°€•Ù¥‘•¹”œ°€œÜàœ°€œÈÀÈØ´Àä´ÈØ€ÄÌèÔÄèÌÄœ°€ŒäÙ„àÌäÁˆÀäÅäÌÌœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½Á¹œ‰ôœ¤°(€€ Ìàà°€à°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÜœ°€œÈÀÈØ´Àä´ÈØ€ÈÌèÀÔèÈäœ°€œÉ„ØØÝŒÕˆÄå„ÜÙŒØÈœ°9U10¤°(€€ Ìàä°€ä°€IQœ°€•Ù¥‘•¹”œ°€œàÐœ°€œÈÀÈØ´Àä´ÈÜ€ÀØèÌÄèÌÀœ°€™™ŒàÔÐÉ‘ØÝ•”ÌÀœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ðà°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½Á¹œ‰ôœ¤°(€€ ÌäÀ°€Ø°€IQœ°€•Ù¥‘•¹”œ°€œÜäœ°€œÈÀÈØ´Àä´ÈÜ€ÀàèÐÈèÌÄœ°€ˆÜåÈÀÅŒÀÌÄàÝ˜ÀÐœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÐØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½Á¹œ‰ôœ¤°(€€ ÌäÄ°€Ø°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐàœ°€œÈÀÈØ´Àä´Èà€ÄØèÀÈèÌÀœ°€œÐÕ‰ÀÔÍ•‰…‘ÌÐÁœ°9U10¤°(€€ ÌäÈ°€Ì°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÐäœ°€œÈÀÈØ´ÄÀ´ÀÄ€ÄÌèÐàèÀÄœ°€œäÌÔÄÀäå…ŒÅ™˜ÈÉœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÐäˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Éôœ¤°(€€ ÌäÌ°€Ø°€IQœ°€•Ù¥‘•¹”œ°€œàÔœ°€œÈÀÈØ´ÄÀ´ÀÈ€ÄÈèÐØèÀÄœ°€œÄäÀÝ‰™˜å”ÉäàäÝ˜œ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ðä°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÌäÐ°€à°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐØœ°€œÈÀÈØ´ÄÀ´ÀÐ€ÀÀèÌäèÌÄœ°€œÄÙ•ŒÉŒá•‰„ÐÀÜÜÈœ°9U10¤°(€€ ÌäÔ°€Ð°€1=%8œ°€ÕÍ•ÉÌœ°€œÐœ°€œÈÀÈØ´ÄÀ´ÀÜ€ÄäèÐÜèÔÔœ°€œÜäÉ˜Ðäá„äÔÜÄá•˜œ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÌäØ°€Ü°€Y%\œ°€½™™•¹‘•ÉÌœ°€œÈÀœ°€œÈÀÈØ´ÄÀ´Àà€ÄÈèÔÄèÀÜœ°€œÍŒÔåŒÉ˜äÀäÈÜäá™˜œ°€ì‰Ù¥„ˆè€‰Í•…É ‰ôœ¤°(€€ ÌäÜ°€ä°€1=%8œ°€ÕÍ•ÉÌœ°€œäœ°€œÈÀÈØ´ÄÀ´Àà€ÄÐèÈÄèÄÜœ°€œÜÔàÀáˆàÕ‰••ˆÐÑŒœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ Ìäà°€à°€1=%8œ°€ÕÍ•ÉÌœ°€œàœ°€œÈÀÈØ´ÄÀ´Àà€ÄÐèÈÜèÌÈœ°€…„Ù˜ÀÜÕŒäÑˆÈÔÔäÔœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ Ìää°€ÄÐ°€aA=IPœ°€¥¹¥‘•¹ÑÌœ°9U10°€œÈÀÈØ´ÄÀ´ÄÀ€ÄÀèÐØèÌÀœ°€œÝÑ˜áŒÅ˜Õ‘ŒäÌÁ™ˆœ°€ì‰É•Á½ÉÐˆè€‰É•Á•…Ñ}½™™•¹‘•ÉÌˆ°€‰™½Éµ…Ðˆè€‰ÍØ‰ôœ¤°(€€ ÐÀÀ°€ÄÐ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÐœ°€œÈÀÈØ´ÄÀ´ÄÀ€ÄÜèÔÐèÐÜœ°€œáŒÕ‰ˆÍ™•”åŒÄàÄÐœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÀÄ°€Ô°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔÀœ°€œÈÀÈØ´ÄÀ´ÄÀ€ÄàèÈÜèÄÈœ°€”åÌÀàÝ„äÜÜå‰•™Œœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔÀˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Ùôœ¤°(€€ ÐÀÈ°€Ð°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔÀœ°€œÈÀÈØ´ÄÀ´ÄÄ€ÀÄèÈÜèÄÈœ°€œÕŒØÌØÐÜÔÌÐÙ˜ÐÀÑ”œ°9U10¤°(€€ ÐÀÌ°€Ð°€IQœ°€•Ù¥‘•¹”œ°€œàØœ°€œÈÀÈØ´ÄÀ´ÄÄ€ÄÄèÔÔèÄÈœ°€œÄá„ÜÌÔÁˆÀÌÔÝ˜ÉŒÈœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔÀ°€‰µ•‘¥…}ÑåÁ”ˆè€‰Ù¥‘•¼½µÀÐ‰ôœ¤°(€€ ÐÀÐ°€Ì°€1=%8œ°€ÕÍ•ÉÌœ°€œÌœ°€œÈÀÈØ´ÄÀ´ÄÔ€ÄÀèÀÀèÐÄœ°€œÜÈå„ØØÉ„Í˜Á‘‘™Œœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÀÔ°€ÄÐ°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÔœ°€œÈÀÈØ´ÄÀ´ÄØ€ÄØèÄÄèÐÐœ°€œÍŒÔÌÄÄÔàÄÌÐÌÌÌÌäœ°9U10¤°(€€ ÐÀØ°€Ü°€1=%8œ°€ÕÍ•ÉÌœ°€œÜœ°€œÈÀÈØ´ÄÀ´ÄÜ€ÄàèÈÈèÌÐœ°€œäÌàÉ„ÑŒÍŒÝ…Ñ˜Ôœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÀÜ°€Ô°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔÄœ°€œÈÀÈØ´ÄÀ´Äà€ÄÌèÄÀèÌÐœ°€œØÕŒÝ„àá‘Ðá˜äàœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔÄˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Éôœ¤°(€€ ÐÀà°€ÄÌ°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÐÜœ°€œÈÀÈØ´ÄÀ´Äà€ÈÀèÀÔèÈäœ°€œÔÀåˆäÕåˆÝ…˜ØÜÄäœ°9U10¤°(€€ ÐÀä°€Ô°€IQœ°€•Ù¥‘•¹”œ°€œàÜœ°€œÈÀÈØ´ÄÀ´Ää€ÀÐèÔØèÌÐœ°€œÈÈÀÙˆÍˆØÜÍÉŒØÙ„œ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔÄ°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÄÀ°€ÄÀ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔÈœ°€œÈÀÈØ´ÄÀ´Ää€ÄàèÐÜèÈàœ°€ˆÌÙÀÔåäÄÉ˜Èäàœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔÈˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Åôœ¤°(€€ ÐÄÄ°€Ì°€IQœ°€•Ù¥‘•¹”œ°€œààœ°€œÈÀÈØ´ÄÀ´ÈÀ€ÀØèÐØèÌÐœ°€œÝ…„áãÝ=¶‰žËkºwµça…•˜ÐÜÅÈÐÈœ°9U10¤°(€€ ÐÌÌ°€ÄÀ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔØœ°€œÈÀÈØ´ÄÄ´ÀØ€ÄÌèÈäèÈÐœ°€œÈÍ‘…ŒÁ™‘ˆÄØäàÀÕœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔØˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Ýôœ¤°(€€ ÐÌÐ°€ÄÀ°€IQœ°€•Ù¥‘•¹”œ°€œäØœ°€œÈÀÈØ´ÄÄ´ÀÜ€ÀÄèÈÔèÈÐœ°€ŒÈå•”Éˆå‘˜äÐÕ˜ÌÔœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÌÔ°€ÄÀ°€IQœ°€•Ù¥‘•¹”œ°€œäÜœ°€œÈÀÈØ´ÄÄ´Àà€ÀÌèÄÌèÈÐœ°€œÐÜÅ„ÐÑ˜ÜÁ”ØÔÔÑÜœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔØ°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÌØ°€ÄÄ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔàœ°€œÈÀÈØ´ÄÄ´Àà€ÀàèÀÔèÌÜœ°€œØá˜ÌÀäÑ”Ñ‘˜ÀÈÑœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔàˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Íôœ¤°(€€ ÐÌÜ°€Ì°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔÜœ°€œÈÀÈØ´ÄÄ´Àà€ÄàèÀÔèÈäœ°€œÀá™ˆåŒÜÐÌÜÈÈàÄÐœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔÜˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Íôœ¤°(€€ ÐÌà°€ÄÄ°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÀœ°€œÈÀÈØ´ÄÄ´Àä€ÀÌèÀØèÌÜœ°€„ÜÈÔÄÑ”ÐÍ•ŒÐá•„àœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ôà°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÌä°€Ô°€IQœ°€•Ù¥‘•¹”œ°€œäàœ°€œÈÀÈØ´ÄÄ´Àä€ÀÌèÔÔèÈäœ°€œÈÐÍˆÍŒÔäÕ™ŒÐÄÕ”Ìœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔÜ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÐÐÀ°€Ø°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÔàœ°€œÈÀÈØ´ÄÄ´Àä€ÀàèÀÔèÌÜœ°€œÅˆÄØáŒÔÀÉ•˜ÕˆØÄÄœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÐÄ°€Ø°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÔÔœ°€œÈÀÈØ´ÄÄ´Àä€ÄÀèÌÀèÌÌœ°€œÝŒàÁ”ÁÈàÈÝäÌØàœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÐÈ°€Ì°€IQœ°€•Ù¥‘•¹”œ°€œääœ°€œÈÀÈØ´ÄÄ´Àä€ÄÔèÔäèÈäœ°€ˆÙÄÔÈÐäÄàÐÄÀÐäœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ÔÜ°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÐÌ°€ÄÌ°€aA=IPœ°€¥¹¥‘•¹ÑÌœ°9U10°€œÈÀÈØ´ÄÄ´ÄÈ€ÄÈèÀÄèÌÐœ°€•„ÜÌàÔÔå˜å”Á‰˜ØÀœ°€ì‰É•Á½ÉÐˆè€‰É•Á•…Ñ}½™™•¹‘•ÉÌˆ°€‰™½Éµ…Ðˆè€‰ÍØ‰ôœ¤°(€€ ÐÐÐ°€Ø°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔÀœ°€œÈÀÈØ´ÄÄ´ÄÈ€ÈÌèÈÜèÄÈœ°€œÔÔÉÙÑ”å…ÔÝ”ÌÜœ°9U10¤°(€€ ÐÐÔ°€ä°€1=%8œ°€ÕÍ•ÉÌœ°€œäœ°€œÈÀÈØ´ÄÄ´ÄÔ€ÄÜèÄÐèÐäœ°€•‘ˆÌÔØÌÌá˜Á‰„ÙŒäœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÐØ°€ÄÀ°€IQœ°€¥¹¥‘•¹ÑÌœ°€œÔäœ°€œÈÀÈØ´ÄÄ´ÄØ€ÄÜèÌÀèÌÐœ°€œÙŒÔáˆÙ™•‘™„Ñ…˜ÀÔœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀÔäˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Íôœ¤°(€€ ÐÐÜ°€Ü°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÔØœ°€œÈÀÈØ´ÄÄ´ÄØ€ÄàèÈäèÈÐœ°€œÔÍ‰•ˆÑ”å„ÈÍ•ŒÜÈÄœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÐà°€Ì°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÔÜœ°€œÈÀÈØ´ÄÄ´ÄØ€ÈÀèÀÔèÈäœ°€œÔÈÄÐÈàÌÙˆÑˆÙ™•„Ðœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÐä°€Ü°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÄœ°€œÈÀÈØ´ÄÄ´ÄÜ€ÀÀèÐÄèÌÐœ°€ŒäÈÔÝ”ÍÄØáŒäÁŒÀœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ôä°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÐÔÀ°€ÄÀ°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÈœ°€œÈÀÈØ´ÄÄ´ÄÜ€ÀÄèÌÔèÌÐœ°€œÄÜÝˆÅ˜ÐÌÀÑ”ØÄØäœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ôä°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÐÔÄ°€Ì°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œÔäœ°€œÈÀÈØ´ÄÄ´ÄÜ€ÄàèÌÀèÌÐœ°€å˜ÝŒÐÌÜÄÉ‰™„ÌÑ„œ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÔÈ°€Ä°€1=%8œ°€ÕÍ•ÉÌœ°€œÄœ°€œÈÀÈØ´ÄÄ´Äà€ÄÄèÔÜèÌàœ°€œÉ‰ÀÔÐàØàÕ…ˆÅ‘Œäœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÔÌ°€Ü°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÌœ°€œÈÀÈØ´ÄÄ´Äà€ÄÌèÀÐèÌÐœ°€œäÌÄàÔÌÙÌÈÉääàØœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ôä°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÐÔÐ°€ÄÀ°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÐœ°€œÈÀÈØ´ÄÄ´Äà€ÄÔèÌäèÌÐœ°€œÀÝ„á„ØÍ˜àÄÔØÈÔÜœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€Ôä°€‰µ•‘¥…}ÑåÁ”ˆè€‰…ÁÁ±¥…Ñ¥½¸½Á‘˜‰ôœ¤°(€€ ÐÔÔ°€ÄÀ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÀœ°€œÈÀÈØ´ÄÄ´Ää€ÄÔèÔØèÄÐœ°€ŒÄáŒÕ‰ÉˆÔÅŒÐÝ™„œ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÔØ°€Ì°€Y%\œ°€½™™•¹‘•ÉÌœ°€œÄØœ°€œÈÀÈØ´ÄÄ´ÈÄ€ÀàèÀÐèÐÜœ°€œÔÁ„ÈÉ„á˜ÈÈÀÅ„ÕŒœ°€ì‰Ù¥„ˆè€‰Í•…É ‰ôœ¤°(€€ ÐÔÜ°€à°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔØœ°€œÈÀÈØ´ÄÄ´ÈÄ€ÄÜèÈäèÈÐœ°€œÙ”Ñ„ÜÜäàÑ„ÙÅ”ÐÜœ°9U10¤°(€€ ÐÔà°€à°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔÐœ°€œÈÀÈØ´ÄÄ´ÈÄ€ÄàèÔÜèÈÜœ°€œÕàäÙˆÍ‘‰ŒÙ‘‰Œàœ°9U10¤°(€€ ÐÔä°€Ô°€IQœ°€¥¹¥‘•¹ÑÌœ°€œØÀœ°€œÈÀÈØ´ÄÄ´ÈÈ€ÄÀèÌÐèÔÔœ°€…å”áàÜÉ˜ÔÀääàØœ°€ì‰¥¹¥‘•¹Ñ}¹¼ˆè€‰%9´ÈÀÈØ´ÀÀØÀˆ°€‰½™™•¹Í•}ÑåÁ•}¥ˆè€Éôœ¤°(€€ ÐØÀ°€Ô°€IQœ°€•Ù¥‘•¹”œ°€œÄÀÔœ°€œÈÀÈØ´ÄÄ´ÈÈ€ÄÈèÔÐèÔÔœ°€ˆÁ…•‘ŒÅ„ÀÄÐàÜá„Èœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ØÀ°€‰µ•‘¥…}ÑåÁ”ˆè€‰Ù¥‘•¼½µÀÐ‰ôœ¤°(€€ ÐØÄ°€à°€1=%8œ°€ÕÍ•ÉÌœ°€œàœ°€œÈÀÈØ´ÄÄ´ÈÌ€ÄÐèÌØèÔäœ°€œÙ˜äÌá˜É”ÍŒÔÅŒÔœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐØÈ°€Ü°€IQœ°€•Ù¥‘•¹”œ°€œÄÀØœ°€œÈÀÈØ´ÄÄ´ÈÌ€ÄÐèÌÜèÔÔœ°€ˆàÔÍ•ŒÝ‰„ÔÀÑ…„ØÈœ°€ì‰¥¹¥‘•¹Ñ}¥ˆè€ØÀ°€‰µ•‘¥…}ÑåÁ”ˆè€‰¥µ…”½©Á•œ‰ôœ¤°(€€ ÐØÌ°€Ø°€Y%\œ°€½™™•¹‘•ÉÌœ°€œÄÐœ°€œÈÀÈØ´ÄÄ´ÈÐ€ÀàèÄÐèÀÈœ°€œàÍ„å„ÐäÌÐÝ˜Í…ŒÌÄœ°€ì‰Ù¥„ˆè€‰Í•…É ‰ôœ¤°(€€ ÐØÐ°€Ô°€1=%8œ°€ÕÍ•ÉÌœ°€œÔœ°€œÈÀÈØ´ÄÄ´ÈÐ€ÄÈèÈäèÀäœ°€œÁ‰‰ŒàÄÔÜÅ”äÌØÔäØœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐØÔ°€Ì°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔÐœ°€œÈÀÈØ´ÄÄ´ÈÐ€ÄÜèÔÜèÈÜœ°€…™ˆÈÑ‘˜ÁŒÔÄÜÙ‘ˆÈœ°9U10¤°(€€ ÐØØ°€ÄÌ°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔàœ°€œÈÀÈØ´ÄÄ´ÈÔ€ÄØèÀÔèÌÜœ°€‘ˆÐàÜÁˆÀÔÉŒàÀáˆÄœ°9U10¤°(€€ ÐØÜ°€ä°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔäœ°€œÈÀÈØ´ÄÄ´ÈÔ€ÄàèÌÀèÌÐœ°€œÈäÑŒÜØÀÅ™•™„ØÕäœ°9U10¤°(€€ ÐØà°€Ø°€1=%8œ°€ÕÍ•ÉÌœ°€œØœ°€œÈÀÈØ´ÄÄ´ÈØ€ÄÌèÈäèÈÜœ°€œÄØÝˆÔÜÁ‰ˆØÄäå”ÀÄœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐØä°€Ð°€1=%8œ°€ÕÍ•ÉÌœ°€œÐœ°€œÈÀÈØ´ÄÄ´ÈØ€ÄÐèÐÜèÌÈœ°€ˆÁ•ŒÔÌÍ”ÔÌÜÔá•‰˜œ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜÀ°€Ì°€UAQœ°€¥¹¥‘•¹ÑÌœ°€œØÀœ°€œÈÀÈØ´ÄÄ´ÈÜ€ÄÀèÌÐèÔÔœ°€ŒàÄÉ••É˜ÑˆÌÑˆÐœ°€ì‰ÍÑ…ÑÕÍ}™É½´ˆè€‰IA=IQˆ°€‰ÍÑ…ÑÕÍ}Ñ¼ˆè€‰U9I}%9YMQ%Q%=8‰ôœ¤°(€€ ÐÜÄ°€ÄÌ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÌœ°€œÈÀÈØ´ÄÄ´Èä€ÄØèÔäèÌÄœ°€œØÀÄÐÀÀØÔåŒØÌäØÔÈœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜÈ°€Ü°€1=%8œ°€ÕÍ•ÉÌœ°€œÜœ°€œÈÀÈØ´ÄÄ´ÌÀ€ÀäèÈÜèÌÈœ°€˜àäÁ˜ÌÐÌÝ‰„Å‰Œáˆœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜÌ°€ÄÄ°€1=%8œ°€ÕÍ•ÉÌœ°€œÄÄœ°€œÈÀÈØ´ÄÄ´ÌÀ€ÄØèÄØèÌÔœ°€‰„ÝˆÝ˜Ù˜ÈÁ˜ÔÉ”àÔœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜÐ°€È°€1=%8œ°€ÕÍ•ÉÌœ°€œÈœ°€œÈÀÈØ´ÄÄ´ÌÀ€ÄÜèÈàèÄÔœ°€œÔääÙ™ˆÅ„äÐäÑ„ÈÄœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜÔ°€Ì°€1=%8œ°€ÕÍ•ÉÌœ°€œÌœ°€œÈÀÈØ´ÄÄ´ÌÀ€ÄàèÈÀèÄÌœ°€œÈÑ„ØÜÌå˜ÕÐÐÔàÀäœ°€ì‰É•ÍÕ±Ðˆè€‰ÍÕ•ÍÌ‰ôœ¤°(€€ ÐÜØ°€Ì°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔàœ°€œÈÀÈØ´ÄÈ´ÀÈ€ÄàèÀÀèÀÀœ°€œÜÝ‘„Í™˜ÜÝ‘…„ÐäØàœ°9U10¤°(€€ ÐÜÜ°€Ø°€Y%\œ°€¥¹¥‘•¹ÑÌœ°€œÔØœ°€œÈÀÈØ´ÄÈ´ÀÈ€ÄàèÀÀèÀÀœ°€œØÁ™™•™„Ñ‘ŒÀáŒá„Üœ°9U10¤ì((´´I½Ü½Õ¹ÑÌ™½È„ÅÕ¥¬Í…¹¥Ñä¡•¬)M1P€ÕÍ•ÉÌœLÑ‰°°=U9P ¨¤L¸I=4ÕÍ•ÉÌU9%=810M1P€½™™•¹Í•}ÑåÁ•Ìœ°=U9P ¨¤I=4½™™•¹Í•}ÑåÁ•Ì)U9%=810M1P€½™™•¹‘•ÉÌœ°=U9P ¨¤I=4½™™•¹‘•ÉÌU9%=810M1P€¥¹¥‘•¹ÑÌœ°=U9P ¨¤I=4¥¹¥‘•¹ÑÌ)U9%=810M1P€¥¹¥‘•¹Ñ}½™™•¹‘•ÉÌœ°=U9P ¨¤I=4¥¹¥‘•¹Ñ}½™™•¹‘•ÉÌU9%=810M1P€¥¹¥‘•¹Ñ}…¹¥µ…±Ìœ°=U9P ¨¤I=4¥¹¥‘•¹Ñ}…¹¥µ…±Ì)U9%=810M1P€•Ù¥‘•¹”œ°=U9P ¨¤I=4•Ù¥‘•¹”U9%=810M1P€‘¥ÍÁÕÑ•Ìœ°=U9P ¨¤I=4‘¥ÍÁÕÑ•Ì)U9%=810M1P€…Õ‘¥Ñ}±½Ìœ°=U9P ¨¤I=4…Õ‘¥Ñ}±½Ìì(
+  (360, 5, 'CREATE', 'evidence', '74', '2026-09-10 02:42:44', 'f5a51fa152d01f30', '{"incident_id": 45, "media_type": "image/jpeg"}'),
+  (361, 11, 'CREATE', 'evidence', '75', '2026-09-10 09:34:44', '0b15380739bcd699', '{"incident_id": 45, "media_type": "image/jpeg"}'),
+  (362, 14, 'UPDATE', 'disputes', '11', '2026-09-11 09:17:34', '6c53b579464827c7', '{"dispute_status": "Upheld"}'),
+  (363, 5, 'VERIFY', 'incidents', '40', '2026-09-12 19:06:59', 'fdb7c5cd28f4fc45', '{"status_from": "UNDER_INVESTIGATION", "status_to": "VERIFIED"}'),
+  (364, 3, 'CREATE', 'disputes', '12', '2026-09-14 15:04:41', '3e4245e74b7418d3', '{"incident_offender_id": 42}'),
+  (365, 11, 'VIEW', 'incidents', '44', '2026-09-14 15:08:17', '61463bc7928de894', NULL),
+  (366, 4, 'CREATE', 'disputes', '13', '2026-09-15 13:18:43', '20aa8c80ec26d51a', '{"incident_offender_id": 41}'),
+  (367, 14, 'VIEW', 'disputes', '13', '2026-09-16 15:18:43', 'b91a80601c67514a', NULL),
+  (368, 3, 'VIEW', 'offenders', '5', '2026-09-17 13:12:35', '2aa74bf1d5fbdf75', '{"via": "search"}'),
+  (369, 4, 'VIEW', 'incidents', '40', '2026-09-18 19:06:59', '0345240b0689d951', NULL),
+  (370, 8, 'VIEW', 'incidents', '41', '2026-09-18 22:13:50', '84c799913181ae7e', NULL),
+  (371, 1, 'CREATE', 'disputes', '14', '2026-09-19 08:17:53', '77cd2503d16ec397', '{"incident_offender_id": 42}'),
+  (372, 13, 'LOGIN', 'users', '13', '2026-09-19 18:58:52', '4a192af077d74e8f', '{"result": "success"}'),
+  (373, 14, 'VIEW', 'disputes', '14', '2026-09-20 10:17:53', 'ff24fd75f7f61455', NULL),
+  (374, 3, 'DISMISS', 'incidents', '42', '2026-09-20 23:25:34', 'ca255b71f1686180', '{"status_from": "UNDER_INVESTIGATION", "status_to": "DISMISSED"}'),
+  (375, 14, 'UPDATE', 'disputes', '13', '2026-09-22 15:27:17', '7fb347270a51fcb7', '{"dispute_status": "Rejected"}'),
+  (376, 14, 'EXPORT', 'incidents', NULL, '2026-09-22 18:33:26', '3c3b3272090fb009', '{"report": "incidents_by_type_month", "format": "csv"}'),
+  (377, 14, 'UPDATE', 'disputes', '14', '2026-09-24 11:39:14', 'b3cbae0f20d7d456', '{"dispute_status": "Rejected"}'),
+  (378, 9, 'CREATE', 'incidents', '48', '2026-09-24 16:02:30', '902c52f6c0fa5ab6', '{"incident_no": "INC-2026-0048", "offense_type_id": 3}'),
+  (379, 11, 'CREATE', 'incidents', '47', '2026-09-24 16:05:29', 'bdc2a799734ff2e2', '{"incident_no": "INC-2026-0047", "offense_type_id": 3}'),
+  (380, 3, 'CREATE', 'incidents', '46', '2026-09-24 18:39:31', '55163562c9757dc1', '{"incident_no": "INC-2026-0046", "offense_type_id": 7}'),
+  (381, 11, 'CREATE', 'evidence', '80', '2026-09-25 13:58:29', 'a5334da3fb748079', '{"incident_id": 47, "media_type": "image/jpeg"}'),
+  (382, 11, 'CREATE', 'evidence', '81', '2026-09-25 17:13:29', '5833380f1d13727c', '{"incident_id": 47, "media_type": "video/mp4"}'),
+  (383, 3, 'CREATE', 'evidence', '76', '2026-09-26 04:12:31', 'f165b9307fa896ec', '{"incident_id": 46, "media_type": "image/jpeg"}'),
+  (384, 3, 'CREATE', 'evidence', '77', '2026-09-26 09:35:31', 'c1a565e4030e7201', '{"incident_id": 46, "media_type": "image/jpeg"}'),
+  (385, 6, 'CREATE', 'evidence', '82', '2026-09-26 11:04:30', '37316200b0812779', '{"incident_id": 48, "media_type": "image/jpeg"}'),
+  (386, 5, 'CREATE', 'evidence', '83', '2026-09-26 13:32:30', '9ad8858f7f438676', '{"incident_id": 48, "media_type": "application/pdf"}'),
+  (387, 3, 'CREATE', 'evidence', '78', '2026-09-26 13:51:31', 'c96a8390b091d933', '{"incident_id": 46, "media_type": "image/png"}'),
+  (388, 8, 'VIEW', 'incidents', '47', '2026-09-26 23:05:29', '2a667c5b19a76c62', NULL),
+  (389, 9, 'CREATE', 'evidence', '84', '2026-09-27 06:31:30', 'ffcc8542dd67ee30', '{"incident_id": 48, "media_type": "image/png"}'),
+  (390, 6, 'CREATE', 'evidence', '79', '2026-09-27 08:42:31', 'b79d201c03187f04', '{"incident_id": 46, "media_type": "image/png"}'),
+  (391, 6, 'VIEW', 'incidents', '48', '2026-09-28 16:02:30', '45bd053ebadd340d', NULL),
+  (392, 3, 'CREATE', 'incidents', '49', '2026-10-01 13:48:01', '9351099ac1cff22d', '{"incident_no": "INC-2026-0049", "offense_type_id": 2}'),
+  (393, 6, 'CREATE', 'evidence', '85', '2026-10-02 12:46:01', '1907bff9e2d9897f', '{"incident_id": 49, "media_type": "image/jpeg"}'),
+  (394, 8, 'VIEW', 'incidents', '46', '2026-10-04 00:39:31', '16cec2c8eba40772', NULL),
+  (395, 4, 'LOGIN', 'users', '4', '2026-10-07 19:47:55', '792cf498a95718ef', '{"result": "success"}'),
+  (396, 7, 'VIEW', 'offenders', '20', '2026-10-08 12:51:07', '3c59c2f9092798ff', '{"via": "search"}'),
+  (397, 9, 'LOGIN', 'users', '9', '2026-10-08 14:21:17', '75808b85beceb44c', '{"result": "success"}'),
+  (398, 8, 'LOGIN', 'users', '8', '2026-10-08 14:27:32', 'aa6f075c94b25595', '{"result": "success"}'),
+  (399, 14, 'EXPORT', 'incidents', NULL, '2026-10-10 10:46:30', '7d4f8c1f5dc930fb', '{"report": "repeat_offenders", "format": "csv"}'),
+  (400, 14, 'LOGIN', 'users', '14', '2026-10-10 17:54:47', '8c5bb3cfee9c1814', '{"result": "success"}'),
+  (401, 5, 'CREATE', 'incidents', '50', '2026-10-10 18:27:12', 'e9d3087a9779befc', '{"incident_no": "INC-2026-0050", "offense_type_id": 6}'),
+  (402, 4, 'VIEW', 'incidents', '50', '2026-10-11 01:27:12', '5c636475346f404e', NULL),
+  (403, 4, 'CREATE', 'evidence', '86', '2026-10-11 11:55:12', '18a7350b0357f2c2', '{"incident_id": 50, "media_type": "video/mp4"}'),
+  (404, 3, 'LOGIN', 'users', '3', '2026-10-15 10:00:41', '729a662a3f0ddcfc', '{"result": "success"}'),
+  (405, 14, 'VIEW', 'incidents', '45', '2026-10-16 16:11:44', '3c53115813433339', NULL),
+  (406, 7, 'LOGIN', 'users', '7', '2026-10-17 18:22:34', '9382a4c3c7acd4f5', '{"result": "success"}'),
+  (407, 5, 'CREATE', 'incidents', '51', '2026-10-18 13:10:34', '65c7ca88dcd48f98', '{"incident_no": "INC-2026-0051", "offense_type_id": 2}'),
+  (408, 13, 'VIEW', 'incidents', '47', '2026-10-18 20:05:29', '509b95d9b7af6719', NULL),
+  (409, 5, 'CREATE', 'evidence', '87', '2026-10-19 04:56:34', '2206b3b673d2c66a', '{"incident_id": 51, "media_type": "application/pdf"}'),
+  (410, 10, 'CREATE', 'incidents', '52', '2026-10-19 18:47:28', 'b36d059cd912f298', '{"incident_no": "INC-2026-0052", "offense_type_id": 1}'),
+  (411, 3, 'CREATE', 'evidence', '88', '2026-10-20 06:46:34', '7aa8d87ee5f71813', '{"incident_id": 51, "media_type": "image/jpeg"}'),
+  (412, 10, 'CREATE', 'evidence', '89', '2026-10-21 22:12:28', 'c05522701fb53342', '{"incident_id": 52, "media_type": "video/mp4"}'),
+  (413, 5, 'CREATE', 'evidence', '90', '2026-10-22 07:51:28', '2b2d204477dfeb73', '{"incident_id": 52, "media_type": "application/pdf"}'),
+  (414, 6, 'VIEW', 'incidents', '48', '2026-10-22 16:02:30', 'a65aea433d6d8b37', NULL),
+  (415, 3, 'UPDATE', 'incidents', '51', '2026-10-25 18:10:34', '9c888cfcf8cc237b', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (416, 4, 'LOGIN', 'users', '4', '2026-10-26 18:11:51', '791da11f57c7f4d3', '{"result": "success"}'),
+  (417, 4, 'CREATE', 'incidents', '53', '2026-10-27 09:48:05', 'dbdbe6fc99340c1e', '{"incident_no": "INC-2026-0053", "offense_type_id": 2}'),
+  (418, 4, 'CREATE', 'evidence', '91', '2026-10-28 07:36:05', '4d767c3a21b00417', '{"incident_id": 53, "media_type": "image/jpeg"}'),
+  (419, NULL, 'LOGIN', 'users', NULL, '2026-10-28 08:19:00', '26201f7df4d69606', '{"result": "failed", "reason": "unknown_account"}'),
+  (420, 5, 'UPDATE', 'incidents', '52', '2026-10-28 22:47:28', '0d808fa631977ed0', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (421, 7, 'CREATE', 'evidence', '92', '2026-10-30 00:18:05', '519a8c8bbc26eaa5', '{"incident_id": 53, "media_type": "image/jpeg"}'),
+  (422, 7, 'CREATE', 'incidents', '55', '2026-11-01 08:30:33', '1cdbe823c75f9b37', '{"incident_no": "INC-2026-0055", "offense_type_id": 1}'),
+  (423, 5, 'CREATE', 'incidents', '54', '2026-11-01 11:57:27', '1e3efc9bfcac50d0', '{"incident_no": "INC-2026-0054", "offense_type_id": 2}'),
+  (424, 6, 'VIEW', 'offenders', '23', '2026-11-02 11:11:53', '68e6ec110e109f40', '{"via": "search"}'),
+  (425, 7, 'CREATE', 'evidence', '94', '2026-11-02 11:23:33', '9354ac97cf53de0f', '{"incident_id": 55, "media_type": "image/png"}'),
+  (426, 5, 'UPDATE', 'incidents', '53', '2026-11-02 14:48:05', '24b43ca45c84dbcf', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (427, 3, 'UPDATE', 'incidents', '54', '2026-11-02 15:57:27', '15155ce7c54e84dd', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (428, 7, 'VIEW', 'incidents', '49', '2026-11-02 19:48:01', '24dab0e2a36463b1', NULL),
+  (429, 5, 'CREATE', 'evidence', '93', '2026-11-02 20:52:27', '950af19dd4292eb0', '{"incident_id": 54, "media_type": "image/jpeg"}'),
+  (430, 7, 'CREATE', 'evidence', '95', '2026-11-03 13:47:33', '9057571148904c5b', '{"incident_id": 55, "media_type": "image/jpeg"}'),
+  (431, 5, 'VIEW', 'offenders', '20', '2026-11-03 17:31:37', '0a681cfe17940f7e', '{"via": "search"}'),
+  (432, 11, 'VIEW', 'incidents', '53', '2026-11-05 15:48:05', 'f8f8f8aef471d242', NULL),
+  (433, 10, 'CREATE', 'incidents', '56', '2026-11-06 13:29:24', '23dac0fdb169805d', '{"incident_no": "INC-2026-0056", "offense_type_id": 7}'),
+  (434, 10, 'CREATE', 'evidence', '96', '2026-11-07 01:25:24', 'c29ee2b9df945f35', '{"incident_id": 56, "media_type": "application/pdf"}'),
+  (435, 10, 'CREATE', 'evidence', '97', '2026-11-08 03:13:24', '471a44f70e6554d7', '{"incident_id": 56, "media_type": "application/pdf"}'),
+  (436, 11, 'CREATE', 'incidents', '58', '2026-11-08 08:05:37', '68cf3094e4df024d', '{"incident_no": "INC-2026-0058", "offense_type_id": 3}'),
+  (437, 3, 'CREATE', 'incidents', '57', '2026-11-08 18:05:29', '08fcb9c743722814', '{"incident_no": "INC-2026-0057", "offense_type_id": 3}'),
+  (438, 11, 'CREATE', 'evidence', '100', '2026-11-09 03:06:37', 'a72514e43ec48ea8', '{"incident_id": 58, "media_type": "application/pdf"}'),
+  (439, 5, 'CREATE', 'evidence', '98', '2026-11-09 03:55:29', '243b3c595fc415e3', '{"incident_id": 57, "media_type": "image/jpeg"}'),
+  (440, 6, 'UPDATE', 'incidents', '58', '2026-11-09 08:05:37', '1b168c502ef5b611', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (441, 6, 'UPDATE', 'incidents', '55', '2026-11-09 10:30:33', '7c80e0d2827d9368', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (442, 3, 'CREATE', 'evidence', '99', '2026-11-09 15:59:29', 'b6cd152491841049', '{"incident_id": 57, "media_type": "application/pdf"}'),
+  (443, 13, 'EXPORT', 'incidents', NULL, '2026-11-12 12:01:34', 'ea738559f9e0bf60', '{"report": "repeat_offenders", "format": "csv"}'),
+  (444, 6, 'VIEW', 'incidents', '50', '2026-11-12 23:27:12', '552d6d4e9ad57e37', NULL),
+  (445, 9, 'LOGIN', 'users', '9', '2026-11-15 17:14:49', 'edb356338f0ba6c9', '{"result": "success"}'),
+  (446, 10, 'CREATE', 'incidents', '59', '2026-11-16 17:30:34', '6c58b6fedfa4af05', '{"incident_no": "INC-2026-0059", "offense_type_id": 3}'),
+  (447, 7, 'UPDATE', 'incidents', '56', '2026-11-16 18:29:24', '53beb4e9a23ec721', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (448, 3, 'UPDATE', 'incidents', '57', '2026-11-16 20:05:29', '52142836b4b6fea4', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (449, 7, 'CREATE', 'evidence', '101', '2026-11-17 00:41:34', 'c9257e3d168c90c0', '{"incident_id": 59, "media_type": "image/jpeg"}'),
+  (450, 10, 'CREATE', 'evidence', '102', '2026-11-17 01:35:34', '177b1cf4304e6169', '{"incident_id": 59, "media_type": "image/jpeg"}'),
+  (451, 3, 'UPDATE', 'incidents', '59', '2026-11-17 18:30:34', 'd9f7c43712bfa34a', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (452, 1, 'LOGIN', 'users', '1', '2026-11-18 11:57:38', '2bd0548685ab1dc9', '{"result": "success"}'),
+  (453, 7, 'CREATE', 'evidence', '103', '2026-11-18 13:04:34', '9318536d322d9986', '{"incident_id": 59, "media_type": "image/jpeg"}'),
+  (454, 10, 'CREATE', 'evidence', '104', '2026-11-18 15:39:34', '07ca8a63f8156257', '{"incident_id": 59, "media_type": "application/pdf"}'),
+  (455, 10, 'LOGIN', 'users', '10', '2026-11-19 15:56:14', 'c18c5bd2b51c47fa', '{"result": "success"}'),
+  (456, 3, 'VIEW', 'offenders', '16', '2026-11-21 08:04:47', '50a22a8f2201ca5c', '{"via": "search"}'),
+  (457, 8, 'VIEW', 'incidents', '56', '2026-11-21 17:29:24', '6e4a77984a6d1e47', NULL),
+  (458, 8, 'VIEW', 'incidents', '54', '2026-11-21 18:57:27', '5d896b3dcbc6dbc8', NULL),
+  (459, 5, 'CREATE', 'incidents', '60', '2026-11-22 10:34:55', 'ad9e8d872f509986', '{"incident_no": "INC-2026-0060", "offense_type_id": 2}'),
+  (460, 5, 'CREATE', 'evidence', '105', '2026-11-22 12:54:55', 'b0aedc1a014878a2', '{"incident_id": 60, "media_type": "video/mp4"}'),
+  (461, 8, 'LOGIN', 'users', '8', '2026-11-23 14:36:59', '6f938ccf2e3c51c5', '{"result": "success"}'),
+  (462, 7, 'CREATE', 'evidence', '106', '2026-11-23 14:37:55', 'b853ec7ba504aa62', '{"incident_id": 60, "media_type": "image/jpeg"}'),
+  (463, 6, 'VIEW', 'offenders', '14', '2026-11-24 08:14:02', '83a9a49347f3ac31', '{"via": "search"}'),
+  (464, 5, 'LOGIN', 'users', '5', '2026-11-24 12:29:09', '0bbc81571e936596', '{"result": "success"}'),
+  (465, 3, 'VIEW', 'incidents', '54', '2026-11-24 17:57:27', 'afb24df0c5176db2', NULL),
+  (466, 13, 'VIEW', 'incidents', '58', '2026-11-25 16:05:37', 'db4870b052c808b1', NULL),
+  (467, 9, 'VIEW', 'incidents', '59', '2026-11-25 18:30:34', '294c7601fefa65d9', NULL),
+  (468, 6, 'LOGIN', 'users', '6', '2026-11-26 13:29:27', '167b570bb6199e01', '{"result": "success"}'),
+  (469, 4, 'LOGIN', 'users', '4', '2026-11-26 14:47:32', 'b0ec533e53758ebf', '{"result": "success"}'),
+  (470, 3, 'UPDATE', 'incidents', '60', '2026-11-27 10:34:55', 'c812eed2f4cb34b4', '{"status_from": "REPORTED", "status_to": "UNDER_INVESTIGATION"}'),
+  (471, 13, 'LOGIN', 'users', '13', '2026-11-29 16:59:31', '601400659c639652', '{"result": "success"}'),
+  (472, 7, 'LOGIN', 'users', '7', '2026-11-30 09:27:32', 'f890f3437ba1bc8b', '{"result": "success"}'),
+  (473, 11, 'LOGIN', 'users', '11', '2026-11-30 16:16:35', 'ba7b7f6f20f52e85', '{"result": "success"}'),
+  (474, 2, 'LOGIN', 'users', '2', '2026-11-30 17:28:15', '5996cfb1a9494a21', '{"result": "success"}'),
+  (475, 3, 'LOGIN', 'users', '3', '2026-11-30 18:20:13', '24a6739f5d445809', '{"result": "success"}'),
+  (476, 3, 'VIEW', 'incidents', '58', '2026-12-02 18:00:00', '77da3ff77daa4968', NULL),
+  (477, 6, 'VIEW', 'incidents', '56', '2026-12-02 18:00:00', '60ffefa4dc08c8a7', NULL);
+
+-- Row counts for a quick sanity check
+SELECT 'users' AS tbl, COUNT(*) AS n FROM users UNION ALL SELECT 'offense_types', COUNT(*) FROM offense_types
+UNION ALL SELECT 'offenders', COUNT(*) FROM offenders UNION ALL SELECT 'incidents', COUNT(*) FROM incidents
+UNION ALL SELECT 'incident_offenders', COUNT(*) FROM incident_offenders UNION ALL SELECT 'incident_animals', COUNT(*) FROM incident_animals
+UNION ALL SELECT 'evidence', COUNT(*) FROM evidence UNION ALL SELECT 'disputes', COUNT(*) FROM disputes
+UNION ALL SELECT 'audit_logs', COUNT(*) FROM audit_logs;
