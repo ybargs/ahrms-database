@@ -1,16 +1,5 @@
 -- Group XI AHRMS: problem statements, code, output
--- ############################################################################
 -- 5.1 Outer Join / Inner Join
--- ############################################################################
-
-USE ahrms;
-
--- PROBLEM STATEMENT
--- The Review Board needs a list of every Verified or Closed incident that has no uploaded evidence. 
--- Each row should show the incident number, date, location, offense type, severity, and the staff member 
--- and agency that reported it, so the Board knows who to ask for the missing files. 
--- The most severe offenses should come first.
-
 SELECT  i.incident_no, i.incident_date, i.location,
         ot.name AS offense_type, ot.severity_level, u.full_name AS reported_by,
         u.organization_name, i.status
@@ -24,8 +13,24 @@ ORDER BY ot.severity_level DESC, i.incident_date;
 
 -- 5.2 Intersect / Union / Except
 
--- 5.3 Subquery
 
+-- ############################################################################
+-- 5.3 SUBQUERY
+-- ############################################################################
+
+-- List the offenders who are linked to more incidents than the average number of incidents per
+-- offender. Display the offender id, full name, and number of incidents, with the highest count first.
+SELECT o.offender_id,
+       CONCAT(o.first_name, ' ', o.last_name) AS offender,
+       COUNT(io.incident_id) AS total_incidents
+FROM offenders o
+JOIN incident_offenders io ON io.offender_id = o.offender_id
+GROUP BY o.offender_id, o.first_name, o.last_name
+HAVING COUNT(io.incident_id) > (SELECT AVG(t.c)
+                                  FROM (SELECT COUNT(*) AS c
+                                          FROM incident_offenders
+                                         GROUP BY offender_id) t)
+ORDER BY total_incidents DESC, o.last_name;
 -- ############################################################################
 -- 5.4 STORED PROCEDURE
 -- ############################################################################
@@ -43,7 +48,7 @@ USE ahrms;
 
 DROP PROCEDURE IF EXISTS sp_check_duplicate_offender;
 
-DELIMITER |
+DELIMITER $$
 CREATE PROCEDURE sp_check_duplicate_offender (
     IN p_first_name VARCHAR(100),
     IN p_last_name  VARCHAR(100),
@@ -58,24 +63,28 @@ BEGIN
       AND o.last_name  = p_last_name
       AND o.birth_date = p_birth_date
     GROUP BY o.offender_id;
-END |
+END$$
 DELIMITER ;
-
+-- OUTPUT: run the procedure (Rogelio Mercado exists twice in the data)
 CALL sp_check_duplicate_offender('Rogelio', 'Mercado', '1978-03-14');
 
 -- ############################################################################
 -- 5.5 TRIGGER
 -- ############################################################################
+
 -- PROBLEM STATEMENT
--- A case may only be marked VERIFIED when it is backed by evidence. Records are
--- shared with other agencies after verification, so an unsupported record must
--- never reach that state. Create a trigger on incidents that blocks any update
--- changing an incident's status to VERIFIED when no evidence has been uploaded
--- for it, and stops the update with a clear error message. The rule must hold
--- no matter which screen or query makes the change.
+-- The system must keep an audit trail of every edit. Whenever an incident moves
+-- through the workflow (Reported > Under Investigation > Verified or Dismissed
+-- > Closed), the change must be recorded automatically in audit_logs: who made
+-- it, the old status, and the new status. Verification and dismissal must be
+-- logged with their own action codes (VERIFY / DISMISS).
+-- Create a trigger on incidents that does this without relying on the
+-- application to remember to write the log.
 -- ----------------------------------------------------------------------------
 
-DELIMITER |
+DROP TRIGGER IF EXISTS trg_incidents_status_audit;
+
+DELIMITER $$
 CREATE TRIGGER trg_incidents_require_evidence
 BEFORE UPDATE ON incidents
 FOR EACH ROW
@@ -86,50 +95,7 @@ BEGIN
                 SET MESSAGE_TEXT = 'Cannot verify incident: no evidence has been uploaded for it.';
         END IF;
     END IF;
-END |
+END$$
 DELIMITER ;
-
--- ===== DEMO STEPS (run one at a time) ======================================
--- Incident INC-2026-0043 was reported and has NO evidence yet.
-
--- Step 1. Show the incident and its evidence count
-SELECT i.incident_no, i.status,
-       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
-FROM   incidents i
-WHERE  i.incident_no = 'INC-2026-0043';
-
--- Step 2. Start the investigation 
-UPDATE incidents SET status = 'UNDER_INVESTIGATION', updated_at = NOW()
-WHERE  incident_no = 'INC-2026-0043';
-
--- Step 3. Try to verify it with no evidence 
---         Expected: Error Code 1644. Cannot verify incident: no evidence has been uploaded for it.
-UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
-WHERE  incident_no = 'INC-2026-0043';
-
--- Step 4. A police officer uploads evidence for the incident
-INSERT INTO evidence (incident_id, uploaded_by, source_link, media_type, caption)
-SELECT incident_id, 3, 'private/evidence/INC-2026-0043/photo_scene.jpg', 'image/jpeg', 'Scene photo'
-FROM   incidents
-WHERE  incident_no = 'INC-2026-0043';
-
--- Step 5. Verify again 
-UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
-WHERE  incident_no = 'INC-2026-0043';
-
--- OUTPUT: Final state
-SELECT i.incident_no, i.status,
-       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
-FROM   incidents i
-WHERE  i.incident_no = 'INC-2026-0043';
-
-
-
-
-
-
-
-
-
 
 -- 5.6 Views
