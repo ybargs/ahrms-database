@@ -22,78 +22,93 @@ USE ahrms;
 
 DROP PROCEDURE IF EXISTS sp_check_duplicate_offender;
 
-DELIMITER $$
+DELIMITER |
 CREATE PROCEDURE sp_check_duplicate_offender (
     IN p_first_name VARCHAR(100),
     IN p_last_name  VARCHAR(100),
     IN p_birth_date DATE
 )
 BEGIN
-    SELECT  o.offender_id,
-            CONCAT_WS(' ', o.first_name, o.middle_name, o.last_name) AS full_name,
-            o.alias,
-            o.birth_date,
-            CASE
-                WHEN o.birth_date = p_birth_date
-                    THEN 'Name + birth date match'
-                ELSE 'Name match (birth date missing)'
-            END AS match_type,
-            COUNT(io.incident_offender_id) AS linked_incidents
-    FROM    offenders o
-            LEFT JOIN incident_offenders io ON io.offender_id = o.offender_id
-    WHERE   o.first_name = p_first_name
-      AND   o.last_name  = p_last_name
-      AND  (o.birth_date = p_birth_date
-            OR o.birth_date IS NULL
-            OR p_birth_date IS NULL)
-    GROUP BY o.offender_id
-    ORDER BY linked_incidents DESC, o.offender_id;
-END$$
+    SELECT o.offender_id, o.first_name, o.last_name, o.alias, o.birth_date,
+           COUNT(io.incident_offender_id) AS linked_incidents
+    FROM offenders o
+    LEFT JOIN incident_offenders io ON io.offender_id = o.offender_id
+    WHERE o.first_name = p_first_name
+      AND o.last_name  = p_last_name
+      AND o.birth_date = p_birth_date
+    GROUP BY o.offender_id;
+END |
 DELIMITER ;
--- OUTPUT: run the procedure (Rogelio Mercado exists twice in the data)
+
 CALL sp_check_duplicate_offender('Rogelio', 'Mercado', '1978-03-14');
 
 -- ############################################################################
 -- 5.5 TRIGGER
 -- ############################################################################
-
 -- PROBLEM STATEMENT
--- The system must keep an audit trail of every edit. Whenever an incident moves
--- through the workflow (Reported > Under Investigation > Verified or Dismissed
--- > Closed), the change must be recorded automatically in audit_logs: who made
--- it, the old status, and the new status. Verification and dismissal must be
--- logged with their own action codes (VERIFY / DISMISS).
--- Create a trigger on incidents that does this without relying on the
--- application to remember to write the log.
+-- A case may only be marked VERIFIED when it is backed by evidence. Records are
+-- shared with other agencies after verification, so an unsupported record must
+-- never reach that state. Create a trigger on incidents that blocks any update
+-- changing an incident's status to VERIFIED when no evidence has been uploaded
+-- for it, and stops the update with a clear error message. The rule must hold
+-- no matter which screen or query makes the change.
 -- ----------------------------------------------------------------------------
 
-DROP TRIGGER IF EXISTS trg_incidents_status_audit;
-
-DELIMITER $$
-CREATE TRIGGER trg_incidents_status_audit
-AFTER UPDATE ON incidents
+DELIMITER |
+CREATE TRIGGER trg_incidents_require_evidence
+BEFORE UPDATE ON incidents
 FOR EACH ROW
 BEGIN
-    IF NOT (OLD.status <=> NEW.status) THEN
-        INSERT INTO audit_logs (user_id, action, entity_type, entity_id, details_json)
-        VALUES (
-            @app_user_id,                       -- set by the application at login
-            CASE NEW.status
-                WHEN 'VERIFIED'  THEN 'VERIFY'
-                WHEN 'DISMISSED' THEN 'DISMISS'
-                ELSE 'UPDATE'
-            END,
-            'incidents',
-            CAST(NEW.incident_id AS CHAR),
-            JSON_OBJECT('incident_no', NEW.incident_no,
-                        'status_from', OLD.status,
-                        'status_to',   NEW.status)
-        );
+    IF NEW.status = 'VERIFIED' AND NOT (OLD.status <=> 'VERIFIED') THEN
+        IF NOT EXISTS (SELECT 1 FROM evidence WHERE incident_id = NEW.incident_id) THEN
+            SIGNAL SQLSTATE '45000'
+                SET MESSAGE_TEXT = 'Cannot verify incident: no evidence has been uploaded for it.';
+        END IF;
     END IF;
-END$$
+END |
 DELIMITER ;
 
--- 5.5 Trigger
+-- ===== DEMO STEPS (run one at a time) ======================================
+-- Incident INC-2026-0043 was reported and has NO evidence yet.
+
+-- Step 1. Show the incident and its evidence count
+SELECT i.incident_no, i.status,
+       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
+FROM   incidents i
+WHERE  i.incident_no = 'INC-2026-0043';
+
+-- Step 2. Start the investigation 
+UPDATE incidents SET status = 'UNDER_INVESTIGATION', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 3. Try to verify it with no evidence 
+--         Expected: Error Code 1644. Cannot verify incident: no evidence has been uploaded for it.
+UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 4. A police officer uploads evidence for the incident
+INSERT INTO evidence (incident_id, uploaded_by, source_link, media_type, caption)
+SELECT incident_id, 3, 'private/evidence/INC-2026-0043/photo_scene.jpg', 'image/jpeg', 'Scene photo'
+FROM   incidents
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 5. Verify again 
+UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- OUTPUT: Final state
+SELECT i.incident_no, i.status,
+       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
+FROM   incidents i
+WHERE  i.incident_no = 'INC-2026-0043';
+
+
+
+
+
+
+
+
+
 
 -- 5.6 Views
-
