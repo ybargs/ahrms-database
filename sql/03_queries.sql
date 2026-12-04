@@ -1,5 +1,26 @@
 -- Group XI AHRMS: problem statements, code, output
+-- ############################################################################
 -- 5.1 Outer Join / Inner Join
+-- ############################################################################
+
+USE ahrms;
+
+-- PROBLEM STATEMENT
+-- The Review Board needs a list of every Verified or Closed incident that has no uploaded evidence. 
+-- Each row should show the incident number, date, location, offense type, severity, and the staff member 
+-- and agency that reported it, so the Board knows who to ask for the missing files. 
+-- The most severe offenses should come first.
+
+SELECT  i.incident_no, i.incident_date, i.location,
+        ot.name AS offense_type, ot.severity_level, u.full_name AS reported_by,
+        u.organization_name, i.status
+FROM incidents i
+JOIN offense_types ot ON ot.offense_type_id = i.offense_type_id
+JOIN users u ON u.user_id = i.reported_by
+LEFT JOIN evidence e ON e.incident_id = i.incident_id
+WHERE e.evidence_id IS NULL
+	AND i.status IN ('VERIFIED', 'CLOSED')
+ORDER BY ot.severity_level DESC, i.incident_date;
 
 -- 5.2 Intersect / Union / Except
 
