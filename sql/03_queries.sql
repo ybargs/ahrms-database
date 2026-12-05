@@ -1,5 +1,14 @@
 -- Group XI AHRMS: problem statements, code, output
+
+-- ############################################################################
 -- 5.1 Outer Join / Inner Join
+-- ############################################################################
+
+-- The Review Board needs a list of every Verified or Closed incident that has no uploaded evidence. 
+-- Each row should show the incident number, date, location, offense type, severity, and the staff member 
+-- and agency that reported it, so the Board knows who to ask for the missing files. 
+-- The most severe offenses should come first.
+
 SELECT  i.incident_no, i.incident_date, i.location,
         ot.name AS offense_type, ot.severity_level, u.full_name AS reported_by,
         u.organization_name, i.status
@@ -11,8 +20,42 @@ WHERE e.evidence_id IS NULL
 	AND i.status IN ('VERIFIED', 'CLOSED')
 ORDER BY ot.severity_level DESC, i.incident_date;
 
+-- ############################################################################
 -- 5.2 Intersect / Union / Except
+-- ############################################################################
 
+-- The Review Board wants a priority watch list of offenders. An offender 
+-- is placed on the list if they were recorded as both an alleged offender 
+-- in one incident and an accomplice in another, or if they are linked to 
+-- our or more incidents. Anyone with a "Case dismissed - insufficient 
+-- evidence" or "Cleared on appeal" outcome is then removed, so the list 
+-- only contains people whose cases still stand. Display the offender id, 
+-- full name, and number of linked incidents, with the highest count first. 
+
+-- UNION / INTERSECT
+SELECT o.offender_id,
+       CONCAT(o.first_name, ' ', o.last_name) AS offender,
+       COUNT(io.incident_id) AS total_incidents
+FROM offenders o
+JOIN incident_offenders io ON io.offender_id = o.offender_id
+WHERE o.offender_id IN (
+
+    (SELECT offender_id FROM incident_offenders WHERE role = 'ALLEGED_OFFENDER'
+     INTERSECT
+     SELECT offender_id FROM incident_offenders WHERE role = 'ACCOMPLICE')
+
+    UNION
+    (SELECT offender_id FROM incident_offenders
+     GROUP BY offender_id
+     HAVING COUNT(*) >= 4)
+
+    EXCEPT
+    (SELECT offender_id FROM incident_offenders	
+     WHERE outcome IN ('Case dismissed - insufficient evidence',
+                       'Cleared on appeal'))
+)
+GROUP BY o.offender_id, o.first_name, o.last_name
+ORDER BY total_incidents DESC, o.last_name;
 
 -- ############################################################################
 -- 5.3 SUBQUERY
@@ -98,4 +141,29 @@ BEGIN
 END$$
 DELIMITER ;
 
+-- ############################################################################
 -- 5.6 Views
+-- ############################################################################
+
+-- Provide a secure, reusable way to view verified and closed incidents with their 
+-- offense details, affected animals, and linked offenders without exposing unverified 
+-- cases, offender home addresses, or internal system columns.
+
+CREATE VIEW verified_incident AS
+SELECT i.incident_no, i.incident_date, i.location, ot.name AS offense_type,
+	ot.severity_level, i.status, u.organization_name AS reporting_agency,
+    CONCAT(o.first_name, ' ', o.last_name) AS offender_name,
+    o.alias AS offender_alias, io.role AS offender_role, ia.species AS animal_species,
+    ia.condition_outcome AS animal_outcome
+FROM incidents i JOIN offense_types ot 
+	ON ot.offense_type_id = i.offense_type_id
+	JOIN users u ON u.user_id = i.reported_by
+	LEFT JOIN incident_offenders io ON io.incident_id = i.incident_id
+	LEFT JOIN offenders o ON o.offender_id = io.offender_id
+	LEFT JOIN incident_animals ia ON ia.incident_id = i.incident_id
+WHERE i.status IN ('VERIFIED', 'CLOSED');
+
+SELECT * 
+FROM verified_incident
+ORDER BY severity_level DESC, incident_date DESC;
+
