@@ -91,7 +91,7 @@ USE ahrms;
 
 DROP PROCEDURE IF EXISTS sp_check_duplicate_offender;
 
-DELIMITER $$
+DELIMITER |
 CREATE PROCEDURE sp_check_duplicate_offender (
     IN p_first_name VARCHAR(100),
     IN p_last_name  VARCHAR(100),
@@ -106,7 +106,7 @@ BEGIN
       AND o.last_name  = p_last_name
       AND o.birth_date = p_birth_date
     GROUP BY o.offender_id;
-END$$
+END |
 DELIMITER ;
 -- OUTPUT: run the procedure (Rogelio Mercado exists twice in the data)
 CALL sp_check_duplicate_offender('Rogelio', 'Mercado', '1978-03-14');
@@ -114,20 +114,16 @@ CALL sp_check_duplicate_offender('Rogelio', 'Mercado', '1978-03-14');
 -- ############################################################################
 -- 5.5 TRIGGER
 -- ############################################################################
-
 -- PROBLEM STATEMENT
--- The system must keep an audit trail of every edit. Whenever an incident moves
--- through the workflow (Reported > Under Investigation > Verified or Dismissed
--- > Closed), the change must be recorded automatically in audit_logs: who made
--- it, the old status, and the new status. Verification and dismissal must be
--- logged with their own action codes (VERIFY / DISMISS).
--- Create a trigger on incidents that does this without relying on the
--- application to remember to write the log.
+-- A case may only be marked VERIFIED when it is backed by evidence. Records are
+-- shared with other agencies after verification, so an unsupported record must
+-- never reach that state. Create a trigger on incidents that blocks any update
+-- changing an incident's status to VERIFIED when no evidence has been uploaded
+-- for it, and stops the update with a clear error message. The rule must hold
+-- no matter which screen or query makes the change.
 -- ----------------------------------------------------------------------------
 
-DROP TRIGGER IF EXISTS trg_incidents_status_audit;
-
-DELIMITER $$
+DELIMITER |
 CREATE TRIGGER trg_incidents_require_evidence
 BEFORE UPDATE ON incidents
 FOR EACH ROW
@@ -138,7 +134,7 @@ BEGIN
                 SET MESSAGE_TEXT = 'Cannot verify incident: no evidence has been uploaded for it.';
         END IF;
     END IF;
-END$$
+END |
 DELIMITER ;
 
 -- LOCAL ADDITION: evidence verification requirement and demo
