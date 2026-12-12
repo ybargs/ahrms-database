@@ -141,6 +141,44 @@ BEGIN
 END$$
 DELIMITER ;
 
+-- LOCAL ADDITION: evidence verification requirement and demo
+-- The trigger above blocks VERIFIED status unless evidence exists.
+-- This preserves the local demo steps alongside the newer group query sections.
+
+-- ===== DEMO STEPS (run one at a time) ======================================
+-- Incident INC-2026-0043 was reported and has NO evidence yet.
+
+-- Step 1. Show the incident and its evidence count
+SELECT i.incident_no, i.status,
+       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
+FROM   incidents i
+WHERE  i.incident_no = 'INC-2026-0043';
+
+-- Step 2. Start the investigation 
+UPDATE incidents SET status = 'UNDER_INVESTIGATION', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 3. Try to verify it with no evidence 
+--         Expected: Error Code 1644. Cannot verify incident: no evidence has been uploaded for it.
+UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 4. A police officer uploads evidence for the incident
+INSERT INTO evidence (incident_id, uploaded_by, source_link, media_type, caption)
+SELECT incident_id, 3, 'private/evidence/INC-2026-0043/photo_scene.jpg', 'image/jpeg', 'Scene photo'
+FROM   incidents
+WHERE  incident_no = 'INC-2026-0043';
+
+-- Step 5. Verify again 
+UPDATE incidents SET status = 'VERIFIED', updated_at = NOW()
+WHERE  incident_no = 'INC-2026-0043';
+
+-- OUTPUT: Final state
+SELECT i.incident_no, i.status,
+       (SELECT COUNT(*) FROM evidence e WHERE e.incident_id = i.incident_id) AS evidence_count
+FROM   incidents i
+WHERE  i.incident_no = 'INC-2026-0043';
+
 -- ############################################################################
 -- 5.6 Views
 -- ############################################################################
